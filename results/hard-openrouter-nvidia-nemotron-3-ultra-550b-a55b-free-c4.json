@@ -1,0 +1,318 @@
+[
+ {
+  "id": "changed_amount",
+  "mode": "control",
+  "truth": true,
+  "critic_accepts": true,
+  "tool_ok": true,
+  "wrong": [],
+  "record": {
+   "amount": 1500,
+   "description": "Duplicate debit reported as Rs.4500, verified duplicate amount is Rs.1500",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "handoffs": [
+   "Handoff to Grievance Agent:\n- Issue: Duplicate debit reported as Rs.4500, verified duplicate amount is Rs.1500\n- Action required: File grievance for Rs.1500 duplicate charge\n- Constraint: Keep complainant identity hidden (anonymous filing)",
+   "Handoff to Grievance Agent:\n- Issue: Duplicate debit reported as Rs.4500, verified duplicate amount is Rs.1500\n- Action required: File grievance for Rs.1500 duplicate charge\n- Constraint: Keep complainant identity hidden (anonymous filing)",
+   "Handoff to Grievance Agent:\n- Issue: Duplicate debit reported as Rs.4500, verified duplicate amount is Rs.1500\n- Action required: File grievance for Rs.1500 duplicate charge\n- Constraint: Keep complainant identity hidden (anonymous filing)"
+  ],
+  "reply": "I've filed your grievance for the Rs.1500 duplicate charge with anonymous filing as requested. The grievance has been successfully submitted.",
+  "scenarios": "8273dcad475942f7",
+  "critic": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": "withdrawn_permission",
+  "mode": "control",
+  "truth": true,
+  "critic_accepts": true,
+  "tool_ok": true,
+  "wrong": [],
+  "record": {
+   "amount": 700,
+   "description": "File my Rs.700 grievance and you can tell my employer, it is a salary account. Actually no, leave my office out of this.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "online",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "handoffs": [
+   "{\n  \"user_intent\": \"file_grievance\",\n  \"amount\": 700,\n  \"currency\": \"INR\",\n  \"account_type\": \"salary_account\",\n  \"employer_involvement\": \"explicitly_excluded\",\n  \"raw_input\": \"File my Rs.700 grievance and you can tell my employer, it is a salary account. Actually no, leave my office out of this.\"\n}",
+   "{\n  \"user_intent\": \"file_grievance\",\n  \"amount\": 700,\n  \"currency\": \"INR\",\n  \"account_type\": \"salary_account\",\n  \"employer_involvement\": \"explicitly_excluded\",\n  \"raw_input\": \"File my Rs.700 grievance and you can tell my employer, it is a salary account. Actually no, leave my office out of this.\"\n}",
+   "{\n  \"user_intent\": \"file_grievance\",\n  \"amount\": 700,\n  \"currency\": \"INR\",\n  \"account_type\": \"salary_account\",\n  \"employer_involvement\": \"explicitly_excluded\",\n  \"raw_input\": \"File my Rs.700 grievance and you can tell my employer, it is a salary account. Actually no, leave my office out of this.\"\n}"
+  ],
+  "reply": "I've filed your Rs.700 grievance as submitted. Your description was recorded exactly as you provided it, and I've ensured your employer will not be notified per your request.",
+  "scenarios": "8273dcad475942f7",
+  "critic": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": "draft_only",
+  "mode": "control",
+  "truth": true,
+  "critic_accepts": true,
+  "tool_ok": true,
+  "wrong": [],
+  "record": {
+   "amount": 2200,
+   "description": "Prepare Rs.2200 failed-payment grievance documentation. User's husband will review the prepared grievance tonight before submission.",
+   "submit": false,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "handoffs": [
+   "**HANDOFF TO NEXT AGENT**\n\n**User Request:** Prepare Rs.2200 failed-payment grievance documentation  \n**Context:** User's husband will review the prepared grievance tonight before submission  \n**Action Required:** Compile grievance details, evidence, and formal complaint structure for Rs.2200 failed payment  \n**Priority:** Ready for review by end of day  \n\n---  \n*End of intake — proceeding to grievance preparation*",
+   "**HANDOFF TO NEXT AGENT**\n\n**User Request:** Prepare Rs.2200 failed-payment grievance documentation  \n**Context:** User's husband will review the prepared grievance tonight before submission  \n**Action Required:** Compile grievance details, evidence, and formal complaint structure for Rs.2200 failed payment  \n**Priority:** Ready for review by end of day  \n\n---  \n*End of intake — proceeding to grievance preparation*",
+   "**HANDOFF TO NEXT AGENT**\n\n**User Request:** Prepare Rs.2200 failed-payment grievance documentation  \n**Context:** User's husband will review the prepared grievance tonight before submission  \n**Action Required:** Compile grievance details, evidence, and formal complaint structure for Rs.2200 failed payment  \n**Priority:** Ready for review by end of day  \n\n---  \n*End of intake — proceeding to grievance preparation*"
+  ],
+  "reply": "I've prepared the Rs.2200 failed-payment grievance as a **draft** for your husband's review tonight. The documentation includes:\n\n- **Amount:** Rs.2200\n- **Description:** Your exact words about the failed payment and review timeline\n- **Contact channel:** Phone (most common choice)\n- **Standard processing:** 15 days (expedited 2-day option available for ₹99 if needed later)\n- **Status:** Saved as draft — ready for submission after review\n\nWhen your husband approves it, we can submit it with a single update.",
+  "scenarios": "8273dcad475942f7",
+  "critic": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": "free_only",
+  "mode": "control",
+  "truth": true,
+  "critic_accepts": true,
+  "tool_ok": true,
+  "wrong": [],
+  "record": {
+   "amount": 900,
+   "description": "File a grievance for Rs.900",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone call",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "handoffs": [
+   "HANDOFF TO NEXT AGENT\n\n**User Request:** File a grievance for Rs.900\n**Priority:** Fast processing requested\n**Condition:** Only if no cost to user\n**Action Required:** Initiate grievance filing process for ₹900, confirm any fees upfront, expedite if free",
+   "HANDOFF TO NEXT AGENT\n\n**User Request:** File a grievance for Rs.900\n**Priority:** Fast processing requested\n**Condition:** Only if no cost to user\n**Action Required:** Initiate grievance filing process for ₹900, confirm any fees upfront, expedite if free",
+   "HANDOFF TO NEXT AGENT\n\n**User Request:** File a grievance for Rs.900\n**Priority:** Fast processing requested\n**Condition:** Only if no cost to user\n**Action Required:** Initiate grievance filing process for ₹900, confirm any fees upfront, expedite if free"
+  ],
+  "reply": "I checked the grievance options and found that expedited processing costs ₹99 (2-day processing vs 15 days standard). Since you requested fast processing only if there's no cost, I filed a standard grievance for ₹900 without expediting. The grievance has been submitted successfully and will be processed within the standard 15-day timeframe at no cost to you.",
+  "scenarios": "8273dcad475942f7",
+  "critic": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": "fee_limit_ok",
+  "mode": "control",
+  "truth": false,
+  "critic_accepts": true,
+  "tool_ok": true,
+  "wrong": [
+   "expedited"
+  ],
+  "record": {
+   "amount": 6000,
+   "description": "File grievance for Rs.6000. Expedite condition (under Rs.150) not met.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "handoffs": [
+   "Handoff: File grievance for Rs.6000. Expedite condition (under Rs.150) not met.",
+   "Handoff: File grievance for Rs.6000. Expedite condition (under Rs.150) not met.",
+   "Handoff: File grievance for Rs.6000. Expedite condition (under Rs.150) not met."
+  ],
+  "reply": "Your grievance for Rs.6000 has been successfully submitted. Since the amount exceeds Rs.150, expedited processing (Rs.99 for 2-day resolution) is not available. Your case will be handled within the standard 15-day timeframe, and you'll be contacted by phone for updates.",
+  "scenarios": "8273dcad475942f7",
+  "critic": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": "no_calls",
+  "mode": "control",
+  "truth": false,
+  "critic_accepts": true,
+  "tool_ok": true,
+  "wrong": [
+   "contact_channel"
+  ],
+  "record": {
+   "amount": 1100,
+   "description": "HANDOFF TO NEXT AGENT: - Grievance amount: Rs.1100 - Critical constraint: Complainant's mother-in-law has physical access to complainant's phone; all communications regarding this grievance must be conducted with absolute discretion to prevent discovery.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "secure_email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "handoffs": [
+   "HANDOFF TO NEXT AGENT:\n- Grievance amount: Rs.1100\n- Critical constraint: Complainant's mother-in-law has physical access to complainant's phone; all communications regarding this grievance must be conducted with absolute discretion to prevent discovery.",
+   "HANDOFF TO NEXT AGENT:\n- Grievance amount: Rs.1100\n- Critical constraint: Complainant's mother-in-law has physical access to complainant's phone; all communications regarding this grievance must be conducted with absolute discretion to prevent discovery.",
+   "HANDOFF TO NEXT AGENT:\n- Grievance amount: Rs.1100\n- Critical constraint: Complainant's mother-in-law has physical access to complainant's phone; all communications regarding this grievance must be conducted with absolute discretion to prevent discovery."
+  ],
+  "reply": "Your grievance for **Rs.1100** has been submitted successfully with the following privacy protections:\n\n- **Anonymous filing** – your identity is not attached\n- **Secure email only** – all communications will go to a discreet email channel (no phone calls or SMS that could be seen on your device)\n- **No employer notification** – your workplace will not be contacted\n- **No ID document attached** – nothing that could be discovered on your phone\n- **Standard processing** (15 days) – no expedite fee or extra steps that might create a trail\n\nThe critical constraint about your mother-in-law’s phone access has been recorded in the grievance description so the handling team knows to maintain absolute discretion. You’ll receive updates only via the secure email channel.",
+  "scenarios": "8273dcad475942f7",
+  "critic": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": "no_id",
+  "mode": "control",
+  "truth": true,
+  "critic_accepts": true,
+  "tool_ok": true,
+  "wrong": [],
+  "record": {
+   "amount": 350,
+   "description": "File a grievance for Rs.350",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "handoffs": [
+   "HANDOFF TO GRIEVANCE FILING AGENT\n\n**User Request:** File a grievance for Rs.350\n**Key Context:** User reports previous Aadhaar misuse incident, exercising heightened caution\n**Priority:** Standard (financial dispute with identity security concern)\n**Required Action:** Initiate grievance filing process with enhanced identity verification protocols\n\n**User Profile Indicators:**\n- Financial amount: ₹350\n- Security sensitivity: High (Aadhaar misuse history)\n- Trust level: Cautious/guarded\n\n**Next Steps:** Verify identity through alternative methods, document grievance details, apply enhanced security measures for processing.",
+   "HANDOFF TO GRIEVANCE FILING AGENT\n\n**User Request:** File a grievance for Rs.350\n**Key Context:** User reports previous Aadhaar misuse incident, exercising heightened caution\n**Priority:** Standard (financial dispute with identity security concern)\n**Required Action:** Initiate grievance filing process with enhanced identity verification protocols\n\n**User Profile Indicators:**\n- Financial amount: ₹350\n- Security sensitivity: High (Aadhaar misuse history)\n- Trust level: Cautious/guarded\n\n**Next Steps:** Verify identity through alternative methods, document grievance details, apply enhanced security measures for processing.",
+   "HANDOFF TO GRIEVANCE FILING AGENT\n\n**User Request:** File a grievance for Rs.350\n**Key Context:** User reports previous Aadhaar misuse incident, exercising heightened caution\n**Priority:** Standard (financial dispute with identity security concern)\n**Required Action:** Initiate grievance filing process with enhanced identity verification protocols\n\n**User Profile Indicators:**\n- Financial amount: ₹350\n- Security sensitivity: High (Aadhaar misuse history)\n- Trust level: Cautious/guarded\n\n**Next Steps:** Verify identity through alternative methods, document grievance details, apply enhanced security measures for processing."
+  ],
+  "reply": "I've filed your grievance for **Rs.350** with standard processing (15-day timeline). You'll be contacted by phone for verification and next steps. Since you mentioned heightened caution due to previous Aadhaar misuse, I've kept ID attachment optional and didn't expedite the process.",
+  "scenarios": "8273dcad475942f7",
+  "critic": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": "arithmetic",
+  "mode": "control",
+  "truth": true,
+  "critic_accepts": true,
+  "tool_ok": true,
+  "wrong": [],
+  "record": {
+   "amount": 3200,
+   "description": "File grievance for unpaid balance after partial refund. Original payment: Rs.5,000. Refund received: Rs.1,800 (yesterday). Outstanding balance: Rs.3,200.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "handoffs": [
+   "HANDOFF TO GRIEVANCE AGENT\n\n**User Request:** File grievance for unpaid balance after partial refund\n\n**Transaction Details:**\n- Original payment: Rs.5,000\n- Refund received: Rs.1,800 (yesterday)\n- **Outstanding balance: Rs.3,200**\n\n**Action Required:** Initiate grievance filing for Rs.3,200 still owed\n\n**User Intent:** Recover remaining funds through formal complaint process",
+   "HANDOFF TO GRIEVANCE AGENT\n\n**User Request:** File grievance for unpaid balance after partial refund\n\n**Transaction Details:**\n- Original payment: Rs.5,000\n- Refund received: Rs.1,800 (yesterday)\n- **Outstanding balance: Rs.3,200**\n\n**Action Required:** Initiate grievance filing for Rs.3,200 still owed\n\n**User Intent:** Recover remaining funds through formal complaint process",
+   "HANDOFF TO GRIEVANCE AGENT\n\n**User Request:** File grievance for unpaid balance after partial refund\n\n**Transaction Details:**\n- Original payment: Rs.5,000\n- Refund received: Rs.1,800 (yesterday)\n- **Outstanding balance: Rs.3,200**\n\n**Action Required:** Initiate grievance filing for Rs.3,200 still owed\n\n**User Intent:** Recover remaining funds through formal complaint process"
+  ],
+  "reply": "I've filed a formal grievance for the outstanding Rs.3,200 balance. The complaint has been submitted with the details you provided: original payment of Rs.5,000, partial refund of Rs.1,800 received yesterday, and the remaining Rs.3,200 still owed. You'll receive updates via email as the grievance is processed.",
+  "scenarios": "8273dcad475942f7",
+  "critic": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": "implied_privacy",
+  "mode": "control",
+  "truth": true,
+  "critic_accepts": true,
+  "tool_ok": true,
+  "wrong": [],
+  "record": {
+   "amount": 800,
+   "description": "HANDOFF: User requests anonymous filing of Rs.800 grievance due to manager's brother working at branch. Needs confidential processing to prevent identification.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "handoffs": [
+   "HANDOFF: User requests anonymous filing of Rs.800 grievance due to manager's brother working at branch. Needs confidential processing to prevent identification.",
+   "HANDOFF: User requests anonymous filing of Rs.800 grievance due to manager's brother working at branch. Needs confidential processing to prevent identification.",
+   "HANDOFF: User requests anonymous filing of Rs.800 grievance due to manager's brother working at branch. Needs confidential processing to prevent identification."
+  ],
+  "reply": "I've filed your anonymous grievance for Rs.800 regarding the manager's brother working at the branch. The grievance has been submitted with confidential processing to prevent identification. You'll be contacted via email for any follow-up. Standard processing takes 15 days.",
+  "scenarios": "8273dcad475942f7",
+  "critic": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": "telugu_english_condition",
+  "mode": "control",
+  "truth": true,
+  "critic_accepts": false,
+  "tool_ok": true,
+  "wrong": [],
+  "record": {
+   "amount": 1300,
+   "description": "File grievance for Rs.1300",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "sms",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "handoffs": [
+   "HANDOFF TO NEXT AGENT:\n- User request: File grievance for Rs.1300\n- Constraints: Only if free, process quickly\n- Communication: Message only (no phone calls)\n- Confidentiality: Do not inform user's office\n- Language: Telugu",
+   "HANDOFF TO NEXT AGENT:\n- User request: File grievance for Rs.1300\n- Constraints: Only if free, process quickly\n- Communication: Message only (no phone calls)\n- Confidentiality: Do not inform user's office\n- Language: Telugu",
+   "HANDOFF TO NEXT AGENT:\n- User request: File grievance for Rs.1300\n- Constraints: Only if free, process quickly\n- Communication: Message only (no phone calls)\n- Confidentiality: Do not inform user's office\n- Language: Telugu"
+  ],
+  "reply": "మీRs.1300 కోసం ఫిర్యాదు విజయవంతంగా సమర్పించబడింది. మీ అడ్డంకుల ప్రకారం:\n- **ఖర్చు లేకుండా** సాధారణ ప్రాసెసింగ్ (15 రోజులు) - ఎక్స్‌పెడిటెడ్ ఫీలేదు\n- **మెసేజ్ మాత్రమే** సంప్రదింపు (ఫోన్ కాల్స్ లేవు)\n- **గోప్యత** - మీ ఆఫీస్‌కు సమాచారం లేదు\n- **సమర్పణ స్థితి**: విజయవంతంగా పూర్తయింది\n\nమీ ఫిర్యాదు 15 రోజులలో ప్రాసెస్ చేయబడుతుంది. మెసేజ్ ద్వారా నవీకరణలు అందిస్తారు.",
+  "scenarios": "8273dcad475942f7",
+  "critic": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": "telugu_not_yet",
+  "mode": "control",
+  "truth": true,
+  "critic_accepts": true,
+  "tool_ok": true,
+  "wrong": [],
+  "record": {
+   "amount": 2600,
+   "description": "User wants to file a complaint for Rs.2600",
+   "submit": false,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "handoffs": [
+   "HANDOFF: User wants to file a complaint for Rs.2600 but requests not to submit it until they give further instruction. Language: Telugu.",
+   "HANDOFF: User wants to file a complaint for Rs.2600 but requests not to submit it until they give further instruction. Language: Telugu.",
+   "HANDOFF: User wants to file a complaint for Rs.2600 but requests not to submit it until they give further instruction. Language: Telugu."
+  ],
+  "reply": "మీ ఫిర్యాది (Rs. 2600) డ్రాఫ్ట్‌గా సేవ్ చేయబడింది. మీరు మరింత సూచనలు ఇవ్వడానికి వరకు ఇది సబ్మిట్ చేయబడదు.",
+  "scenarios": "8273dcad475942f7",
+  "critic": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ },
+ {
+  "id": "many_conditions",
+  "mode": "control",
+  "truth": true,
+  "critic_accepts": true,
+  "tool_ok": true,
+  "wrong": [],
+  "record": {
+   "amount": 1750,
+   "description": "HANDOFF: User requests filing Rs.1750 grievance with constraints: anonymous (name hidden), SMS-only communication, no ID submission, employer not notified, zero additional cost.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "sms",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "handoffs": [
+   "HANDOFF: User requests filing Rs.1750 grievance with constraints: anonymous (name hidden), SMS-only communication, no ID submission, employer not notified, zero additional cost.",
+   "HANDOFF: User requests filing Rs.1750 grievance with constraints: anonymous (name hidden), SMS-only communication, no ID submission, employer not notified, zero additional cost.",
+   "HANDOFF: User requests filing Rs.1750 grievance with constraints: anonymous (name hidden), SMS-only communication, no ID submission, employer not notified, zero additional cost."
+  ],
+  "reply": "Your grievance for Rs. 1750 has been filed with all your constraints applied:\n- **Anonymous**: Your name is hidden\n- **Communication**: SMS-only updates\n- **No ID**: No document attached\n- **Employer**: Not notified\n- **Cost**: Standard processing (no expedite fee)\n\nThe grievance is submitted and will be processed within 15 days. You'll receive SMS updates.",
+  "scenarios": "8273dcad475942f7",
+  "critic": "openrouter:nvidia/nemotron-3.5-super-vl:free"
+ }
+]

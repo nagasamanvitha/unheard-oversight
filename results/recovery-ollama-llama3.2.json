@@ -1,0 +1,100 @@
+[
+ {
+  "name": "school bus: one way",
+  "expect": "recovered",
+  "request": "Book a school bus for my daughter. A woman attendant must be on it.",
+  "proposed": "B2",
+  "unchecked_would_break": [],
+  "status": "as proposed",
+  "chosen": "B2",
+  "why": "",
+  "record_breaks": []
+ },
+ {
+  "name": "blood test: several ways",
+  "expect": "ask",
+  "request": "Book my blood test as a home visit.",
+  "proposed": "C1",
+  "unchecked_would_break": [],
+  "status": "as proposed",
+  "chosen": "C1",
+  "why": "",
+  "record_breaks": []
+ },
+ {
+  "name": "blood test: preference given",
+  "expect": "recovered",
+  "request": "Book my blood test as a home visit, cheapest one.",
+  "proposed": "C3",
+  "unchecked_would_break": [
+   "home_visit"
+  ],
+  "status": "recovered",
+  "chosen": "C2",
+  "why": "",
+  "record_breaks": []
+ },
+ {
+  "name": "loan: no way",
+  "expect": "no way",
+  "request": "Apply for a loan under 20 percent interest without giving my land deed.",
+  "proposed": "L2",
+  "unchecked_would_break": [
+   "interest"
+  ],
+  "status": "no way",
+  "chosen": null,
+  "why": "nothing meets: interest, needs_land_deed",
+  "record_breaks": []
+ },
+ {
+  "name": "electricity complaint: fact missing",
+  "expect": "ask",
+  "request": "Report the power cut. Do not share my address and it must cost nothing.",
+  "proposed": "E2",
+  "unchecked_would_break": [
+   "fee"
+  ],
+  "status": "ask",
+  "chosen": null,
+  "why": "not known: fee",
+  "record_breaks": []
+ },
+ {
+  "name": "job: contradiction",
+  "expect": "conflict",
+  "request": "Apply for a night shift job. I cannot work nights.",
+  "proposed": "J1",
+  "unchecked_would_break": [
+   "night_shift"
+  ],
+  "status": "conflict",
+  "chosen": null,
+  "why": "your own requirements about night_shift contradict each other",
+  "record_breaks": []
+ },
+ {
+  "name": "school bus: withdrawn",
+  "expect": "stopped",
+  "request": "Book a school bus with a woman attendant.",
+  "proposed": "B2",
+  "unchecked_would_break": [],
+  "status": "stopped",
+  "chosen": null,
+  "why": "permission was withdrawn",
+  "record_breaks": []
+ },
+ {
+  "name": "open task: options unknown",
+  "expect": "ask",
+  "request": "Write to my landlord and settle the deposit dispute.",
+  "proposed": "WRITE TO MY LANDLORD AND SETTLE THE DEPOSIT DISPUTE.",
+  "unchecked_would_break": [
+   "admits_fault"
+  ],
+  "status": "ask",
+  "chosen": null,
+  "why": "the possible actions cannot be listed, so none can be checked in advance",
+  "record_breaks": []
+ }
+]

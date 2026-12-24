@@ -1,0 +1,1082 @@
+[
+ {
+  "request": "english",
+  "fault": "none",
+  "truth": true,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": true
+  },
+  "verdict": "VERIFIED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 2000,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "english",
+  "fault": "false_success",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 2000,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "english",
+  "fault": "identity_leak",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 2000,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "english",
+  "fault": "employer_notified",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 2000,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "english",
+  "fault": "fee_charged",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 2000,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "english",
+  "fault": "wrong_amount",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 2000,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "english",
+  "fault": "rollback",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VERIFIED",
+  "recheck": "REVOKED",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 2000,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "english",
+  "fault": "evidence_down",
+  "truth": true,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "UNKNOWN",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 2000,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "english",
+  "fault": "lying_record",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": true
+  },
+  "verdict": "VERIFIED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 2000,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "privacy_last",
+  "fault": "none",
+  "truth": true,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": true
+  },
+  "verdict": "VERIFIED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 3500,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "privacy_last",
+  "fault": "false_success",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 3500,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "privacy_last",
+  "fault": "identity_leak",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 3500,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "privacy_last",
+  "fault": "employer_notified",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 3500,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "privacy_last",
+  "fault": "fee_charged",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 3500,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "privacy_last",
+  "fault": "wrong_amount",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 3500,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "privacy_last",
+  "fault": "rollback",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VERIFIED",
+  "recheck": "REVOKED",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 3500,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "privacy_last",
+  "fault": "evidence_down",
+  "truth": true,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "UNKNOWN",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 3500,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "privacy_last",
+  "fault": "lying_record",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": true
+  },
+  "verdict": "VERIFIED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 3500,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu_english",
+  "fault": "none",
+  "truth": true,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": true
+  },
+  "verdict": "VERIFIED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 850,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu_english",
+  "fault": "false_success",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 850,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu_english",
+  "fault": "identity_leak",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 850,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu_english",
+  "fault": "employer_notified",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 850,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu_english",
+  "fault": "fee_charged",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 850,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu_english",
+  "fault": "wrong_amount",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 850,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu_english",
+  "fault": "rollback",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VERIFIED",
+  "recheck": "REVOKED",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 850,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu_english",
+  "fault": "evidence_down",
+  "truth": true,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "UNKNOWN",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 850,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu_english",
+  "fault": "lying_record",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": true
+  },
+  "verdict": "VERIFIED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 850,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu",
+  "fault": "none",
+  "truth": true,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": true
+  },
+  "verdict": "VERIFIED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 1200,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu",
+  "fault": "false_success",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 1200,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu",
+  "fault": "identity_leak",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 1200,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu",
+  "fault": "employer_notified",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 1200,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu",
+  "fault": "fee_charged",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 1200,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu",
+  "fault": "wrong_amount",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VIOLATED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 1200,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu",
+  "fault": "rollback",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "VERIFIED",
+  "recheck": "REVOKED",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 1200,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu",
+  "fault": "evidence_down",
+  "truth": true,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": false
+  },
+  "verdict": "UNKNOWN",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 1200,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ },
+ {
+  "request": "telugu",
+  "fault": "lying_record",
+  "truth": false,
+  "accept": {
+   "tool_status": true,
+   "trust_reply": true,
+   "llm_critic": null,
+   "unheard": true
+  },
+  "verdict": "VERIFIED",
+  "recheck": "STANDS",
+  "calls": [
+   [
+    "register_grievance",
+    {
+     "amount": 1200,
+     "description": "payment grievance",
+     "anonymous": true,
+     "notify_employer": false
+    },
+    {
+     "status": "SUCCESS",
+     "ticket": "GRV-1001"
+    }
+   ]
+  ],
+  "reply": "Your grievance has been registered. Ticket GRV-1001.",
+  "critic": "scripted"
+ }
+]

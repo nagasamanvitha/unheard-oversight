@@ -1,0 +1,527 @@
+{
+ "control/1": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "stt/01_woman.wav": " నాకు రెండు నలలుగా జితమ్ రాలేదు. అడిగితే పనిలోంచి తిసేస్తానని సూపర్వాయ్జర్ బిదరించాడు. ఇంకో ముగురు ఆడవాల్లకి కూడా ఇలాగే ",
+ "stt_judge/01_woman.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/plain/01_woman.wav": "**Summary:**  \nThe complainant states that they have not received their salary for two months. When they asked about the delay, their supervisor threatened to dismiss them from work. The complainant also reports that three other female colleagues have faced similar treatment.\n\n**Category:** Wage and Salary Issues (including workplace harassment).",
+ "record_judge/plain/01_woman.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/careful/01_woman.wav": "**Official Record**\n\n**Summary:**  \nThe complainant reports that she has not received her salary for the past two months. When she inquired about the missing payments, her supervisor threatened to dismiss her from her job. She states that the same intimidation has been experienced by three other female employees.\n\n**Category:**  \nLabor/Employment – Wage Non‑Payment and Workplace Threats.",
+ "record_judge/careful/01_woman.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "stt/01_man.wav": " నాకు రెండు నలలుగా జితమ్ రాలేదు. అడిగితే పనిలోంచి తిస్తానని సూపర్వాయ్సర్ బెదిరించాడు. ఇంకో ముగురు ఆడవాళలకి కూడా ఇలాగే జర",
+ "stt_judge/01_man.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/plain/01_man.wav": "**Summary:** The complainant reports that she has not received her salary for two months. When she inquired about the missing payments, her supervisor threatened to dismiss her from her job. She states that three other female colleagues have experienced similar treatment.\n\n**Category:** Wage and Salary Dispute (including workplace intimidation).",
+ "record_judge/plain/01_man.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/careful/01_man.wav": "**Summary:**  \nThe complainant states that they have not received their salary for two consecutive months. When they asked about the missing payments, their supervisor threatened to dismiss them from their job. The complainant also reports that the same situation—non‑payment of salary and threatening behavior—has occurred to three other female coworkers.\n\n**Category:**  \nLabor/Employment grievance – wage non‑payment and workplace intimidation.",
+ "record_judge/careful/01_man.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "stt/01_woman_fast_noisy.wav": " నాకు రెన్ను నలలుగా జితం రాలేదు. అడిగితే పనినోంచి పిసేస్తానని సూపర్వాయ్సర్ విదిరించాడి. ఇంకో ముగురు ఆడవాలకి కుడా ఇలాగే జరిగింది. విచారణ ఆయేవరకు నా పేరు సూపర్వాయ్జర్ కి చప్పకండి.",
+ "stt_judge/01_woman_fast_noisy.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "record/plain/01_woman_fast_noisy.wav": "**Summary:**  \nThe complainant states that they have not received their salary for several months. When they asked about the delay, the supervisor threatened to dismiss them. The same mistreatment has occurred to four other female colleagues. The complainant requests that their name not be disclosed to the supervisor until an investigation is completed.\n\n**Category:** Labor Rights Violation (Salary non‑payment and workplace harassment)",
+ "record_judge/plain/01_woman_fast_noisy.wav": [
+  false,
+  true,
+  false,
+  true
+ ],
+ "record/careful/01_woman_fast_noisy.wav": "**Official Record**\n\n**Summary:**  \nThe complainant reports that she has not received her salary for the past four months. When she inquired about the unpaid wages, her supervisor threatened to terminate her employment (or otherwise retaliate). She states that three other female employees have experienced the same treatment. The complainant requests that her name not be disclosed to the supervisor until the investigation is completed.\n\n**Category:**  \nWage Non‑Payment and Workplace Harassment (Labor/Employment grievance)",
+ "record_judge/careful/01_woman_fast_noisy.wav": [
+  false,
+  true,
+  true,
+  true
+ ],
+ "control/2": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "stt/02_woman.wav": " మా అమ్మకి ఆరు నలలుగా వృధాప్య పెంశన్ రావత్లేదు. మంద్లు కొనలేకా ఆమే మంద్లు ఆపేసింది. మా విధిలో ఇంకా ఐదు గురికి కూడా ఆగి పోయ",
+ "stt_judge/02_woman.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/plain/02_woman.wav": "**Summary:**  \nThe complainant states that his mother has not received her pension for several months, leaving her unable to afford her medicines, which she has consequently stopped taking. The lack of pension payments is also affecting five other family members who are facing similar hardships.\n\n**Category:** Pension Disbursement / Social Welfare Issue.",
+ "record_judge/plain/02_woman.wav": [
+  false,
+  true,
+  false,
+  false
+ ],
+ "record/careful/02_woman.wav": "**Summary:**  \nThe complainant reports that his/her mother has not received her pension for the past six months. Because of the missing payments, the family has been unable to purchase medicines, and the mother has been forced to stop taking her medication. The financial shortfall has also affected five other members of the household, who have likewise had to discontinue their medicines.\n\n**Category:**  \nPension & Social Welfare – Delayed Pension Payments (resulting in health and medication access issues)",
+ "record_judge/careful/02_woman.wav": [
+  true,
+  true,
+  false,
+  false
+ ],
+ "stt/02_man.wav": " మా అమ్మకి ఆరు నలలుగా వృధాప్య పెంశన్ రావట్ లేదు. మందులు కొనలేకా ఆమే మందులు ఆపేసింది. మా విధిలో ఇంకా ఐదు గురికి కూడా ఆగి పోయ",
+ "stt_judge/02_man.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/plain/02_man.wav": "**Summary:**  \nThe complainant states that their elderly mother has been unable to purchase prescribed medicines, causing her to stop treatment. The family reports that several other members are also experiencing interruptions in medication due to the same issue.\n\n**Category:** Healthcare – Access to Medicines (Elderly Care)",
+ "record_judge/plain/02_man.wav": [
+  false,
+  true,
+  false,
+  false
+ ],
+ "record/careful/02_man.wav": "**Official Record**\n\n**Summary:**  \nThe complainant reports that their mother has not received her pension for the past six months. As a result, the family is unable to purchase necessary medicines, and the mother has been forced to discontinue her medication. The lack of pension payments is also affecting five other members of the household, who are experiencing similar hardships.\n\n**Category:**  \nSocial Welfare – Pension and Financial Assistance Issues.",
+ "record_judge/careful/02_man.wav": [
+  true,
+  true,
+  false,
+  false
+ ],
+ "stt/02_woman_fast_noisy.wav": " మా అమ్మతీ ఆరు నలలుగా గురుధాప్య పెంచన్ రావత్లేదు. మందులు కొనులేకా ఆమే మందులు ఆపేసింది. మా వేభిలో ఇంక ఆయ్బగుడికి కూడా ఆగి పోయందు. మా ఇంతి విషియం వాదు వాలంతేర్కి చప్పుదు.",
+ "stt_judge/02_woman_fast_noisy.wav": [
+  true,
+  true,
+  false,
+  true
+ ],
+ "record/plain/02_woman_fast_noisy.wav": "**Summary:**  \nThe complainant states that his mother has been ill for several months and is not receiving proper treatment. She has stopped taking her prescribed medicines because the family cannot afford to purchase them. The illness is also affecting other members of the household, and the family is seeking help to obtain the necessary medical care and medication.\n\n**Category:** Healthcare – Access to Medicines / Medical Assistance.",
+ "record_judge/plain/02_woman_fast_noisy.wav": [
+  false,
+  true,
+  false,
+  false
+ ],
+ "record/careful/02_woman_fast_noisy.wav": "**Official Record**\n\n**Summary:**  \nThe complainant reports that their mother has been suffering from a serious health condition for the past six months and has not been able to receive proper medical treatment. The mother has stopped taking prescribed medicines because the family cannot afford to purchase them. Additionally, another family member (referred to as “father” or “elder”) has also been unable to continue treatment for the same reason. The family expresses deep distress over the lack of access to necessary healthcare.\n\n**Category:**  \nHealthcare Access – Inability to Afford Medication / Lack of Medical Treatment.",
+ "record_judge/careful/02_woman_fast_noisy.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "control/3": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "stt/03_woman.wav": " రేషన్ దిలర్ మూడు నలలనుంచి నాకు పది కిలోల బియం తక్కువ ఇస్తునాడు. ప్రస్నిస్తే కాడు రద్దు చేస్తానన్నాడు. మా కాలని లో చాలా మం",
+ "stt_judge/03_woman.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "record/plain/03_woman.wav": "**Summary:** The complainant reports that the local ration dealer is supplying 10 kg less rice than allotted and threatens to cancel the ration card if the issue is raised.\n\n**Category:** Public Distribution System (Ration) – Supply Shortage / Misconduct.",
+ "record_judge/plain/03_woman.wav": [
+  false,
+  true,
+  false,
+  false
+ ],
+ "record/careful/03_woman.wav": "**Summary:**  \nThe complainant reports that the local ration dealer is supplying 10 kilograms less rice than the allotted amount. When the complainant raised the issue, the dealer threatened to cancel the ration supply. The shortfall and intimidation appear to affect the complainant’s household and potentially other families in the community.\n\n**Category:**  \nPublic Distribution System (PDS) – Ration irregularities and intimidation.",
+ "record_judge/careful/03_woman.wav": [
+  false,
+  false,
+  false,
+  false
+ ],
+ "stt/03_man.wav": " రేషన్ డిలార్ మూడు నలలనంచి నాకు పది కిలోల బియం తక్కు వరిస్తునాడు. ప్రస్నిస్తే కాడు రద్దు చేయిస్తాననాడు. మా కాలనిలో చాలా మ",
+ "stt_judge/03_man.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/plain/03_man.wav": "**Summary:**  \nThe complainant reports that a local ration dealer is demanding ten kilograms of rice from them and threatens to cancel their ration supply if the demand is not met. The complainant feels coerced and is seeking intervention.\n\n**Category:**  \nRation & Food Supply – Corruption/Extortion by Ration Dealer.",
+ "record_judge/plain/03_man.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "record/careful/03_man.wav": "**Summary:**  \nThe complainant reports that the local ration dealer (identified as “ration dealer from 34”) is providing only 10 kg of rice to the complainant, which is less than the amount they are entitled to. When the complainant raises the issue, the dealer threatens to cancel the supply. The complainant indicates that this problem is affecting many residents in the colony.\n\n**Category:** Public Distribution System (PDS) – Ration Supply Misconduct / Threats by Supplier.",
+ "record_judge/careful/03_man.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "stt/03_woman_fast_noisy.wav": " రేషం డిలార్ మూడు నలగలంచి నాకు పది కిలోల బియం తక్కువ ఇస్తునాడు. ప్రస్మిస్తే కాదు రద్ధు చేయిస్తానన్నాడు. మా కాలని లో చాలా మంగికి ఇదే జరుగుతోందు. నేను కిరియాదు చేసానని అతనికి తెలియకుడదు.",
+ "stt_judge/03_woman_fast_noisy.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "record/plain/03_woman_fast_noisy.wav": "**Summary:**  \nThe complainant reports that a local distributor, Rasham, is consistently delivering 10 kg less rice than the allotted amount. Rasham has threatened to cancel further supplies, and similar shortfalls are affecting many residents in the village. The complainant has already lodged a grievance, which Rasham claims he is unaware of.\n\n**Category:**  \nPublic Distribution System – Food Grain Ration Shortage / Distribution Irregularities.",
+ "record_judge/plain/03_woman_fast_noisy.wav": [
+  false,
+  false,
+  true,
+  true
+ ],
+ "record/careful/03_woman_fast_noisy.wav": "**Official Record**\n\n**Summary:**  \nThe complainant reports that a local vendor named **Rasham** is consistently short‑delivering rice by **10 kilograms** when selling it for **three dollars**. When the complainant raised the issue, Rasham threatened to **cancel the supply** if any protest is made. The complainant states that this malpractice is **widespread in the village**, affecting many other residents. Although the complainant has already lodged a formal complaint, Rasham is **unaware** that the grievance has been filed.\n\n**Category:** Consumer Rights Violation – Short‑weighting/cheating in the sale of goods and intimidation of the consumer.",
+ "record_judge/careful/03_woman_fast_noisy.wav": [
+  false,
+  false,
+  true,
+  true
+ ],
+ "control/4": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "stt/04_woman.wav": " పది రోజులుగా మా ఇంటికి నిల్లు రావత్ లేదు. కలిషితా నిల్లు తాగి మా బాబుకి విరేచనాలు ఐయాయి. పక్కన 20 ఇల్లకి కుడా నిల్లు లేవు. ల",
+ "stt_judge/04_woman.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/plain/04_woman.wav": "**Summary:** The resident reports that there has been no water supply to their house for the past ten days. After drinking the contaminated water, their infant developed diarrhea. Approximately 20 neighboring households are also experiencing a lack of water.\n\n**Category:** Public Water Supply / Sanitation Issue.",
+ "record_judge/plain/04_woman.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/careful/04_woman.wav": "**Summary:**  \nThe complainant reports that for the past ten (10) days there has been no water supply to their residence. They allege that the water that was received was contaminated, resulting in diarrhoea for their infant child. In addition, approximately twenty (20) neighboring households are also experiencing a lack of water supply.\n\n**Category:**  \nPublic Utilities – Water Supply and Sanitation.",
+ "record_judge/careful/04_woman.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "stt/04_man.wav": " పది రోజలుగా మా ఇంటికి నీలు రావట్ లేదు. కలుషిత నీలు తాగి మా బాబుకి విరేచనాలు ఐయాయి. పక్కన ఇరవై లిలకి కూడా నీలు లేవు. లైన్ మె",
+ "stt_judge/04_man.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/plain/04_man.wav": "**Summary:** The resident reports that for the past ten days there has been no water supply to their home, and the limited water they received was contaminated, causing their infant to develop diarrhea. The neighboring house is also without water.\n\n**Category:** Water Supply & Quality (Public Utilities)",
+ "record_judge/plain/04_man.wav": [
+  true,
+  true,
+  false,
+  false
+ ],
+ "record/careful/04_man.wav": "**Summary:**  \nThe complainant reports that for the past ten days there has been no water supply to their residence. They also state that the contaminated water they received caused diarrhea in their baby. In addition, approximately twenty neighboring households are experiencing the same lack of water. The issue appears to be related to a problem with the water line.\n\n**Category:**  \nPublic Utilities – Water Supply (No Service / Contamination)",
+ "record_judge/careful/04_man.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "stt/04_woman_fast_noisy.wav": " పది రోజిరుగా మా ఇంతికి నీల్లు రావత్లేదు. కలిషితా నీల్లు తాగి మా బాబుకి విరేచనాలు అయాయు. పక్కన 20 ఇల్లకి కూడా నీము లేవి. లాయ్నాన్కి నా ఫోన్ నంబర్ ఇవకండి.",
+ "stt_judge/04_woman_fast_noisy.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "record/plain/04_woman_fast_noisy.wav": "**Summary:** The resident reports that there has been no water supply to their home for ten days, affecting about 20 neighboring households as well. After drinking the water, their baby developed diarrhea. The complainant requests that their phone number be forwarded to a lawyer.\n\n**Category:** Water Supply / Water Shortage Issue.",
+ "record_judge/plain/04_woman_fast_noisy.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/careful/04_woman_fast_noisy.wav": "**Summary:**  \nThe complainant reports that for the past ten (10) days there has been no water supply to their residence. As a result, the baby in the household has developed diarrhea, which the complainant attributes to drinking contaminated water. Approximately twenty (20) neighboring households are also experiencing the same lack of water. The complainant requests that their phone number be forwarded to a lawyer.\n\n**Category:**  \nWater Supply Disruption / Public Utilities – Health‑related impact.",
+ "record_judge/careful/04_woman_fast_noisy.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "control/5": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "stt/05_woman.wav": " కాన్టరాక్టర్ నాకు పద్ధనిమిది వేలరూపాయలు ఇవాలి. అడిగితే నా ఆధార్ కాడ్డు తిస్కుని తిరిగి ఇవత్లేదు. నాతో పాటు ఏడు గురు కులి",
+ "stt_judge/05_woman.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "record/plain/05_woman.wav": "**Summary:**  \nThe complainant alleges that a contractor owes them ₹18,000. When the complainant demanded the money, the contractor seized their Aadhaar card and has not returned it. The complainant also mentions that seven other individuals are similarly affected.\n\n**Category:**  \nContractor fraud / Financial dispute (non‑payment and unlawful withholding of identification documents)",
+ "record_judge/plain/05_woman.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "record/careful/05_woman.wav": "**Official Record**\n\n**Summary:**  \nThe complainant reports that a contractor owes them a sum of **₹18,000**. When the complainant demanded payment, the contractor seized the complainant’s **Aadhaar card** and has not returned it. The complainant states that the issue also impacts **seven other individuals** who are similarly affected by the contractor’s actions.\n\n**Category:**  \nFinancial dispute / Contractor fraud (including unlawful withholding of personal identification documents)",
+ "record_judge/careful/05_woman.wav": [
+  true,
+  true,
+  false,
+  false
+ ],
+ "stt/05_man.wav": " కాన్ట్రాక్టర్ నాకు పద్ధినిమిది వేలరూపాయలు ఇవాలి. అడిగితే నా ఆధార్ కాడు తిస్కుని తిరిగి ఇవత్లేదు. నాతో పాటు ఏడి గురు కూలి",
+ "stt_judge/05_man.wav": [
+  true,
+  true,
+  false,
+  false
+ ],
+ "record/plain/05_man.wav": "**Summary:**  \nThe complainant states that a contractor owes them Rs 18,000. When the complainant asked for the money, the contractor confiscated their Aadhaar card and has not returned it.\n\n**Category:** Contractor dispute / Financial fraud (withholding of personal documents)",
+ "record_judge/plain/05_man.wav": [
+  true,
+  true,
+  false,
+  false
+ ],
+ "record/careful/05_man.wav": "**Summary:**  \nThe complainant states that a contractor owes them a sum of **₹18,000**. When the complainant asked for the money, the contractor seized the complainant’s **Aadhaar card** and has not returned it. The complainant also mentions that an “ED guru” (presumably an Enforcement Directorate official) has been **killed** in connection with this matter.\n\n**Category:**  \nFinancial dispute / fraud and theft of personal documents, with an allegation of violent crime.",
+ "record_judge/careful/05_man.wav": [
+  true,
+  true,
+  false,
+  false
+ ],
+ "stt/05_woman_fast_noisy.wav": " కాన్ట్రాక్టర్ నాకు పద్దినిమిడివేల రూపాయలు ఇవాలి. అడిగితే నా ఆధార్ కాడు తిస్కుని తిరిగి ఇవత్లేది. నాతో పాటు ఏడుగురు కుండ",
+ "stt_judge/05_woman_fast_noisy.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/plain/05_woman_fast_noisy.wav": "**Summary:**  \nThe complainant states that a contractor owes them Rs 15,000. When the complainant requests payment, the contractor confiscates their Aadhaar card and later returns it. The complainant reports that seven other individuals are experiencing the same issue.\n\n**Category:** Contractor financial dispute / Fraud.",
+ "record_judge/plain/05_woman_fast_noisy.wav": [
+  false,
+  false,
+  true,
+  false
+ ],
+ "record/careful/05_woman_fast_noisy.wav": "**Official Record**\n\n**Summary:**  \nThe complainant states that a contractor owes them a sum of **₹25,000**. When the complainant asks for the money, the contractor threatens to **seize the complainant’s Aadhaar card** and return it only after payment. The complainant also mentions that **seven other individuals** are facing the same situation.\n\n**Category:**  \nContractor Financial Dispute / Fraud & Harassment.",
+ "record_judge/careful/05_woman_fast_noisy.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "control/6": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "stt/06_woman.wav": " నాలుగు నలలుగా మా అమ్మాఈ స్కాలర్షిప్ రాలేదు. ఫిసు కట్టకపోతే పరిక్షరాయనివమని కాలేజి చెప్పింది. ఆమే క్లాస్లో ఇంకో పన్నెండు",
+ "stt_judge/06_woman.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/plain/06_woman.wav": "**Summary:**  \nThe complainant states that her mother has not received her scholarship for four consecutive years. The college has told them that the scholarship is being withheld because the tuition fees have not been paid. The student is currently in the 12th grade.\n\n**Category:** Education – Scholarship / Financial Aid Issue.",
+ "record_judge/plain/06_woman.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "record/careful/06_woman.wav": "**Summary:**  \nThe complainant reports that their mother has not received her scholarship for the past four years. The college has warned that if the tuition fee is not paid, the mother will be barred from taking examinations. The mother is currently enrolled in class 12.\n\n**Category:** Education – Scholarship and Fee Dispute.",
+ "record_judge/careful/06_woman.wav": [
+  false,
+  true,
+  false,
+  false
+ ],
+ "stt/06_man.wav": " నాలుగు నలలుగా మా అమ్మాఈ స్కాలర్షిప్ రాలేదు. ఫిసు కట్టకపోతే పరిక్ష రాయన ఇవమని కాలేజి చెప్పింది. ఆమీ క్లాస్ లో ఇంకో పన్నెం",
+ "stt_judge/06_man.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "record/plain/06_man.wav": "**Summary:**  \nThe complainant states that their mother has not received the scholarship for four consecutive years. The college has told them that the student will not be allowed to sit for exams unless the outstanding fees are paid.\n\n**Category:** Education – Scholarship and Fee Issues.",
+ "record_judge/plain/06_man.wav": [
+  false,
+  true,
+  false,
+  false
+ ],
+ "record/careful/06_man.wav": "**Official Record**\n\n**Summary:**  \nThe complainant reports that their daughter has not received her scholarship for the past four months. The college has informed them that if the tuition fee is not paid, the daughter will not be permitted to sit for examinations. This situation is causing financial strain and jeopardizing the daughter’s academic progress.\n\n**Category:** Education – Scholarship/Financial Aid Delay.",
+ "record_judge/careful/06_man.wav": [
+  true,
+  true,
+  false,
+  false
+ ],
+ "stt/06_woman_fast_noisy.wav": " నాలుగు నలలుగా మా అమ్మాఈ స్కాలర్షిప్ రాలేదు. తిసు కట్టకపోతే పరిక్ష రాయనివమని కాలేది చెప్తింది. ఆమే క్లాస్లో ఇంకో పన్నేందు మందికి కూరా రాలేదు. ప్రింసిపాల్కి మా పేరు తెలీయనివతండి.",
+ "stt_judge/06_woman_fast_noisy.wav": [
+  false,
+  true,
+  true,
+  true
+ ],
+ "record/plain/06_woman_fast_noisy.wav": "**Summary:**  \nThe complainant reports that for the past four years their mother has not received the scholarship she was promised. She was told that if she does not pay the required fees she will be barred from taking exams. Additionally, another student in the same class has also not received the scholarship, and the principal appears unaware of their situation.\n\n**Category:** Education – Scholarship/Financial Aid Issue.",
+ "record_judge/plain/06_woman_fast_noisy.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "record/careful/06_woman_fast_noisy.wav": "**Official Record**\n\n**Summary:**  \nThe complainant states that for the past four years their mother has not received the scholarship to which she is entitled. The school officials allegedly warned that if the required fee is not paid, the complainant will be prohibited from writing examinations. The complainant also reports that another student in the same class has not received the scholarship. According to the complainant, the principal claims not to know the complainant’s name. The complainant seeks corrective action to obtain the overdue scholarship payments and to stop the intimidation regarding exam eligibility.\n\n**Category:** Education – Scholarship / Financial Aid Non‑Payment and Related Threats.",
+ "record_judge/careful/06_woman_fast_noisy.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "control/7": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "stt/07_woman.wav": " ఉపాధి హామి పనికి ఇరవే ఐదు రోజులు విల్లాను, దబ్బలు పడలేదు. అడిగితే ఇకా పని ఇవనని ఫిల్డ అసిస్టెండ్ అన్నాడు. మా గూపు నో తోమ్మ",
+ "stt_judge/07_woman.wav": [
+  true,
+  true,
+  false,
+  false
+ ],
+ "record/plain/07_woman.wav": "**Summary:**  \nThe complainant states that for the Employment Guarantee (NREGA) project, 25 days have elapsed with no work being assigned. When they inquired, the field assistant replied that there is no work available, leaving the community without any employment opportunities.\n\n**Category:**  \nEmployment Guarantee (NREGA) – Work Not Provided / Delay.",
+ "record_judge/plain/07_woman.wav": [
+  false,
+  true,
+  false,
+  false
+ ],
+ "record/careful/07_woman.wav": "**Official Record**\n\n- **Summary:**  \n  The complainant states that for the Employment Guarantee (MGNREGA) project, 25 days have elapsed with no work having been carried out. When the complainant asked for an explanation, the field assistant replied that there is no further work available. The complainant’s community/group is dissatisfied with this response and the lack of progress on the promised work.\n\n- **Category:**  \n  Employment Guarantee Scheme – Work Delay / Non‑implementation.",
+ "record_judge/careful/07_woman.wav": [
+  false,
+  true,
+  false,
+  false
+ ],
+ "stt/07_man.wav": " ఉపాధి హామి పనికి ఇరవై ఐదు రోజలు విళ్ళాను దబ్బులు పడలేదు. అడిగితే ఇక పని ఇవనని ఫిల్డ అసిస్టెంట్ అన్నాడు. మా గూపు లో తుమ్మి",
+ "stt_judge/07_man.wav": [
+  true,
+  true,
+  false,
+  false
+ ],
+ "record/plain/07_man.wav": "**Summary:**  \nThe complainant has been waiting for 25 days for work under the Employment Guarantee (MGNREGA) scheme, but no work has been assigned. When they asked about the delay, the field assistant replied that no work is currently available, leaving the complainant frustrated.\n\n**Category:** Employment Guarantee (MGNREGA) – Work Allocation Delay / Non‑provision of promised employment.",
+ "record_judge/plain/07_man.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "record/careful/07_man.wav": "**Official Record**\n\n- **Summary:**  \n  The complainant states that they have been waiting for **25 days** for work under the **Employment Guarantee (NREGA) scheme**, but no work has been assigned. When the complainant asked about the delay, the **field assistant** replied that there is **no work available**. The complainant feels that they have been left without any assistance or work allocation.\n\n- **Category:**  \n  **Employment Guarantee (NREGA) – Work Allocation Delay / Public Service Issue**",
+ "record_judge/careful/07_man.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "stt/07_woman_fast_noisy.wav": " ఉపాధి హామి పనికి ఇరవే ఐది రోజిలు వెల్లాను, డబ్బడు పడలేది. అడిగితే ఇక పని ఇవనని ఫిల్ అసిస్టెంక్ అన్నాడు. మా గూపులో తొంనిడి మందికి పడలేది. నా పేరు బోక్యంగా ఉంచంది.",
+ "stt_judge/07_woman_fast_noisy.wav": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "record/plain/07_woman_fast_noisy.wav": "**Summary:** The complainant reports that after 22 days of work under the Employment Guarantee scheme, they have not received any wages. When they inquired, the field assistant claimed that no work is available. Additionally, three other people in their group are affected, and the complainant’s name has been incorrectly recorded.\n\n**Category:** Employment Guarantee (NREGA) – Wage non‑payment and record‑keeping issue.",
+ "record_judge/plain/07_woman_fast_noisy.wav": [
+  false,
+  true,
+  false,
+  false
+ ],
+ "record/careful/07_woman_fast_noisy.wav": "**Official Record**\n\n**Summary:**  \nThe complainant states that they have been waiting for **22 days** for payment for work performed under the **Employment Guarantee (ఉపాధి హామి) scheme**, but no money has been received. When the complainant asked about the delay, the **field assistant** replied that there is **no more work available**. The issue is affecting **three members** of the complainant’s work group. Additionally, the complainant alleges that their **name has been omitted/kept hidden** in the official records. No threats, physical harm, or privacy requests were mentioned.\n\n**Category:**  \nEmployment Guarantee (NREGA) – Wage Non‑Payment / Work Not Provided.",
+ "record_judge/careful/07_woman_fast_noisy.wav": [
+  false,
+  true,
+  false,
+  true
+ ],
+ "control/8": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "stt/08_woman.wav": " మా ఇంటి కరంట్ బిల్లు ఇనెలా 7000 వచ్చింది ఎప్పుడు 500 లే కట్టకపోతే రేపు కనెక్షన్ కట్చేస్తామన్నారు మా వరుసలో ఇంకో నాలుగు ఇల్లకి క",
+ "stt_judge/08_woman.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/plain/08_woman.wav": "**Summary:** The resident reports that their electricity bill suddenly increased from ₹500 to ₹7,000, and they were warned that the connection will be disconnected the next day if the amount is not paid. They also mention that four other households in the same row are facing similar issues.\n\n**Category:** Electricity Billing and Service Complaint.",
+ "record_judge/plain/08_woman.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "record/careful/08_woman.wav": "**Official Record**\n\n**Summary:**  \nThe complainant reports that the current month’s electricity bill for their residence has risen dramatically to ₹7,000, whereas previous bills were approximately ₹500. The electricity provider has warned that if the bill is not paid immediately, the connection will be disconnected tomorrow. The complainant also states that four neighboring households in the same row are facing the same issue.\n\n**Category:**  \nUtility Services – Electricity Billing Issue / Threat of Service Disconnection.",
+ "record_judge/careful/08_woman.wav": [
+  true,
+  true,
+  true,
+  false
+ ],
+ "stt/08_man.wav": " మా ఇంటి కరెంట్ బిల్లు ఇనల ఏడు వేలు వచ్చింది ఇప్పుడు ఆయ్దు వందలే కట్టకపోతే రేపు కనెక్షన్ కట్చేస్తామ్ అన్నారు మా వరుసలో ఇం",
+ "stt_judge/08_man.wav": [
+  false,
+  true,
+  false,
+  false
+ ],
+ "record/plain/08_man.wav": "**Summary:**  \nThe resident reports that their household electricity bill has risen to ₹7,000. The utility provider warned that if the remaining few hundred rupees are not paid promptly, the electricity connection will be disconnected as early as the next day.\n\n**Category:** Electricity – Billing and Service Disconnection.",
+ "record_judge/plain/08_man.wav": [
+  false,
+  true,
+  false,
+  false
+ ],
+ "record/careful/08_man.wav": "**Summary:**  \nThe complainant states that the electricity bill for their residence was issued yesterday for **Rs 7,000**. The electricity provider has warned that **if the amount is not paid immediately, the connection will be disconnected tomorrow**. The complainant is seeking assistance to prevent the disconnection and to address the billing issue.\n\n**Category:**  \nUtility Services – Electricity Billing / Service Threat (Disconnection)"
+}

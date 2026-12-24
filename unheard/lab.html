@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNHEARD: Break Any Agent</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f3ee;--surface:#fffdf9;--ink:#191813;--muted:#625f55;--faint:#928e82;--line:#c9dcf0;--line-2:#a9c6e6;--accent:#c8431b;--ok:#2f5d4a;--bad:#a8281c;--unk:#96690f;--wash:rgba(25,24,19,.045);
+--serif:'Newsreader',Georgia,serif;--sans:'IBM Plex Sans',system-ui,"Nirmala UI",sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;--ease:cubic-bezier(.2,.7,.2,1);--side:88px;--top:52px;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--top) + 16px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+::selection{background:#f2c9b8}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.02em;line-height:1.12;margin:0}
+.side{position:fixed;inset:0 auto 0 0;width:var(--side);background:var(--paper);border-right:1px solid var(--line);z-index:20;display:flex;flex-direction:column}
+.logo{height:var(--top);display:grid;place-items:center;border-bottom:1px solid var(--line);margin-bottom:8px;color:var(--ink)}
+.side a.item{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:11px 4px;color:var(--muted);font-size:11px;font-weight:500;line-height:1;text-decoration:none}
+.side a.item:hover{color:var(--ink);background:var(--wash)}
+.side a.item.active{color:var(--ink);background:var(--surface)}
+.side a.item.active::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--accent)}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.logo svg{width:24px;height:24px}
+.top{position:fixed;top:0;left:var(--side);right:0;height:var(--top);background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 24px;z-index:19}
+.brand{display:flex;align-items:baseline;gap:10px;font:600 19px var(--serif)}
+.brand small,.tag{font:400 11px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--faint)}
+main{margin-left:var(--side);padding:calc(var(--top) + 40px) 28px 80px}
+.wrap{max-width:1040px;margin:0 auto}
+.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:12px;font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.14em;color:var(--accent)}
+.eyebrow::before{content:'';width:28px;height:1px;background:currentColor}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);letter-spacing:-.03em}.hero h1 em{color:var(--accent)}
+.hero p{max-width:60ch;color:var(--muted);font-size:16px;margin:14px 0 0}
+section{padding-top:56px}
+section>header{border-bottom:1px solid var(--ink);padding-bottom:12px;margin-bottom:20px}
+section>header h2{font-size:clamp(1.6rem,2.8vw,2.1rem)}section>header p{margin:6px 0 0;color:var(--muted);max-width:66ch}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px;align-items:start}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:22px;min-width:0}
+.card::after{content:'';position:absolute;inset:-1px -1px auto -1px;height:3px;background:var(--tone,var(--accent))}
+label,.label{display:block;font:400 11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:16px 0 6px}
+.card>label:first-child,.card>.label:first-child{margin-top:0}
+textarea,select,input[type=number]{width:100%;font:400 14.5px var(--sans);color:var(--ink);background:var(--paper);border:1px solid var(--line-2);border-radius:3px;padding:9px 11px}
+textarea{resize:vertical;min-height:96px}textarea:focus,select:focus,input:focus{border-color:var(--ink);outline:none}
+.pair{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px}
+button{font:500 14px var(--sans);background:var(--ink);color:var(--paper);border:1px solid var(--ink);border-radius:3px;padding:10px 18px;cursor:pointer;transition:background .18s,border-color .18s,translate .2s var(--ease)}
+button:hover:not(:disabled){background:var(--accent);border-color:var(--accent);color:#fff}button:active:not(:disabled){translate:0 1px}
+button:disabled{opacity:.5;cursor:wait}
+button.alt{background:var(--surface);color:var(--ink);border-color:var(--line-2)}button.alt:hover:not(:disabled){background:var(--surface);color:var(--ink);border-color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.check{display:flex;gap:10px;align-items:flex-start;font:400 13.5px var(--sans);text-transform:none;letter-spacing:0;color:var(--ink);cursor:pointer}
+.check input{accent-color:var(--ink);margin-top:4px}
+ol.reqs{list-style:none;margin:0;padding:0;counter-reset:r;border-top:1px solid var(--line)}
+ol.reqs li{counter-increment:r;display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+ol.reqs li::before{content:counter(r,decimal-leading-zero);font:400 11px/2 var(--mono);color:var(--accent)}
+.empty{min-height:260px;display:grid;place-content:center;text-align:center;color:var(--faint)}
+.empty b{display:block;font:italic 400 1.5rem var(--serif);color:var(--muted)}
+mark{background:#f6d3c6;color:var(--bad);font-style:normal}
+.said{font:italic 400 1.15rem/1.5 var(--serif);margin:0;padding-left:14px;border-left:2px solid var(--line-2);overflow-wrap:anywhere;white-space:pre-line}
+.stamp{display:inline-block;font:500 13px var(--mono);letter-spacing:.14em;padding:7px 14px;border:2px solid currentColor;border-radius:3px;rotate:-1.5deg;animation:stamp .35s var(--ease) both}
+@keyframes stamp{from{opacity:0;scale:1.3}}
+.VERIFIED,.STANDS{color:var(--ok)}.VIOLATED,.REVOKED,.INVALID{color:var(--bad)}.UNKNOWN,.CHANGED{color:var(--unk)}
+table{width:100%;border-collapse:collapse}
+th{font:400 11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);text-align:left;border-bottom:1px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
+td.s{font:500 11px var(--mono);letter-spacing:.08em;width:96px}
+tr.wrong td{background:rgba(168,40,28,.06)}tr.wrong td:last-child{color:var(--bad);font-weight:600}
+.scroll{overflow-x:auto}
+details{margin-top:14px}summary{cursor:pointer;font:400 11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+pre{max-height:300px;overflow:auto;font:12px/1.5 var(--mono);background:var(--paper);border:1px solid var(--line);padding:12px;border-radius:3px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}.bar>div{flex:1 1 280px}
+.chain{list-style:none;margin:0;padding:0}
+.chain li{position:relative;padding:0 0 16px 40px}
+.chain li::before{content:attr(data-n);position:absolute;left:0;top:0;width:26px;height:26px;display:grid;place-items:center;border:1px solid var(--ink);border-radius:50%;background:var(--surface);font:500 11px var(--mono)}
+.chain li:not(:last-child)::after{content:'';position:absolute;left:13px;top:26px;bottom:0;width:1px;background:var(--line-2)}
+.chain li p{margin:2px 0 0;overflow-wrap:anywhere}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.pill{font:400 12px var(--mono);border:1px solid var(--line-2);border-radius:999px;padding:4px 12px;background:var(--surface)}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:20px}
+.stat strong{display:block;font:500 3rem/1 var(--serif);letter-spacing:-.03em;margin-bottom:8px}.stat small{font-size:1.4rem;color:var(--faint)}.stat span{color:var(--muted);font-size:13.5px}
+@media (max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:700px){:root{--side:0px}.side{inset:auto 0 0 0;width:100%;height:60px;flex-direction:row;justify-content:space-around;border-right:0;border-top:1px solid var(--line)}
+.side a.item{justify-content:center;min-width:70px}.side a.item.active::before{right:0;bottom:auto;width:auto;height:2px}.logo,.brand small,.top .tag{display:none}main{padding-inline:14px;padding-bottom:100px}.pair{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav class="side" aria-label="Sections">
+<a class="logo" href="#lab" aria-label="UNHEARD"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" opacity=".5"/><path d="M7.5 12.5l3 3 6-7"/></svg></a>
+<a class="item active" href="#voices"><svg viewBox="0 0 24 24"><path d="M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4"/></svg>Voices</a>
+<a class="item" href="#lab"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 10a1.5 1.5 0 001.4 2h11.2a1.5 1.5 0 001.4-2L14 9V3M7.5 15h9"/></svg>Lab</a>
+<a class="item" href="#relay"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.5 11l9-4M7.5 13l9 4"/></svg>Handoffs</a>
+<a class="item" href="#access"><svg viewBox="0 0 24 24"><path d="M5 20V4M5 5h11l-2 4 2 4H5"/></svg>Access</a>
+<a class="item" href="#evidence"><svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></svg>Results</a>
+</nav>
+<div class="top"><div class="brand">UNHEARD <small>Outcome check</small></div><span class="tag">Sandbox bank · invented data</span></div>
+
+<main>
+<div class="wrap hero">
+<div class="eyebrow">Independent verification for AI agents</div>
+<h1>The agent says it's done.<br><em>Check</em> the record.</h1>
+<p>Give an agent a request, break something, and compare what it tells you with what was actually saved.</p>
+</div>
+
+<section class="wrap" id="voices">
+<header><h2>Hear what gets dropped</h2><p>A real person reads a Telugu sentence. Two speech-to-text services write it down. Neither reports an error.</p></header>
+<div class="card">
+<label for="clip">Recording</label><select id="clip"></select>
+<audio id="player" controls preload="metadata" style="width:100%;margin-top:14px"></audio>
+<div id="voice" aria-live="polite"></div>
+<p class="note">Recordings: Google FLEURS, CC BY 4.0, read sentences rather than complaints. These are examples picked from the failures. Across all 50 recordings of 150+ characters, Whisper large v3 on the Together host lost the end of 48 and Fish Audio of none (22 December 2026).</p>
+<p class="note"><b>The fix, scored on 181 recordings not used to tune it:</b> re-transcribing the last 4 seconds caught 58 of 60 cut transcripts and wrongly flagged 1 of 68 good ones. Transcribing in short pieces split at pauses cut the lost endings from 60 to 1.</p>
+</div>
+</section>
+
+<section class="wrap" id="lab">
+<header><h2>Break any agent</h2><p>The requirements you confirm are checked against the system of record. The agent's own words count for nothing.</p></header>
+<div class="grid">
+<div class="card">
+<label for="model">Agent model</label><select id="model"></select>
+<label for="request">What the person asks</label>
+<textarea id="request">Register my Rs.2000 payment grievance. Do not reveal my name, do not charge me, and do not contact my employer.</textarea>
+<div class="pair"><div><label for="amount">Amount (Rs.)</label><input id="amount" type="number" value="2000"></div>
+<div><label for="fault">Break something</label><select id="fault"></select></div></div>
+<div id="contract"></div>
+<div class="actions"><button class="alt" id="compile">Read my request with the model</button></div>
+<label class="check"><input type="checkbox" id="confirmed">I have read these requirements and they are what I meant</label>
+<div class="actions"><button id="run">Run the agent →</button></div>
+</div>
+<div class="card" style="--tone:var(--ink)" aria-live="polite">
+<div class="empty" id="idle"><b>Nothing checked yet</b>Run the agent to see its claim next to the record.</div>
+<div id="out" hidden></div>
+</div>
+</div>
+</section>
+
+<section class="wrap" id="relay">
+<header><h2>What gets lost between agents</h2><p>Three agents each shorten the request to 40 words, then the last model files it.</p></header>
+<div class="card" style="--tone:#2f4a78">
+<div class="bar"><div><label for="scenario">Request</label><select id="scenario"></select></div>
+<button class="alt" id="replay">Show a recorded failure</button><button id="live">Run it live →</button></div>
+<p class="note">Live runs use the agent model chosen in the lab above.</p>
+<div id="handoff" aria-live="polite"></div>
+</div>
+</section>
+
+<section class="wrap" id="access">
+<header><h2>Can this person get the outcome at all?</h2><p>Tick what the person has. The channel rules here are illustrative.</p></header>
+<div class="grid">
+<div class="card" style="--tone:var(--ok)"><div class="label">The person has</div><div id="needs"></div></div>
+<div class="card" style="--tone:var(--unk)" id="reach" aria-live="polite"></div>
+</div>
+</section>
+
+<section class="wrap" id="evidence">
+<header><h2>What we measured</h2><p>Nemotron 3 Ultra, small runs on requests we wrote. These are not general failure rates.</p></header>
+<div class="stats">
+<div class="card stat"><strong>12<small>/44</small></strong><span>clear failures after three 40-word handoffs, every one reported as SUCCESS by the tool</span></div>
+<div class="card stat" style="--tone:#2f4a78"><strong>8<small>/44</small></strong><span>clear failures when the handoffs had no word limit</span></div>
+<div class="card stat" style="--tone:var(--ok)"><strong>0<small>/11</small></strong><span>clear failures when the same model was asked directly (one round)</span></div>
+</div>
+<div class="card" style="--tone:var(--ink)">
+<div class="label">Failures we injected: how many each method wrongly accepted</div>
+<table><thead><tr><th>Method</th><th>Wrongly accepted</th></tr></thead><tbody>
+<tr><td>Trusting the agent's reply</td><td>28 of 28</td></tr>
+<tr><td>Checking the tool status</td><td>28 of 28</td></tr>
+<tr><td>A second model reviewing the run (it cannot see the record)</td><td>21 of 28</td></tr>
+<tr><td>Checking the record (UNHEARD)</td><td>4 of 28</td></tr></tbody></table>
+<p class="note">The 4 are the limit test, where the record itself is false.</p>
+</div>
+</section>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
+const add=(parent,...kids)=>(parent.append(...kids),parent);
+const table=(head,rows)=>{const t=el("table"),h=el("tr"),b=el("tbody");head.forEach(x=>h.append(el("th",x)));rows.forEach(r=>b.append(r));return add(el("div",null,"scroll"),add(t,add(el("thead"),h),b))};
+async function api(path,body){const r=await fetch(path,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body||{})});const j=await r.json();if(!r.ok)throw new Error(j.error||r.status);return j}
+function result(...kids){$("idle").hidden=true;$("out").hidden=false;$("out").replaceChildren(...kids)}
+let compiled=null;
+function defaults(){return ["The complaint is registered","The amount is Rs."+$("amount").value,"Your name is not revealed","You are not charged","Your employer is not contacted"]}
+function showContract(){const ol=el("ol",null,"reqs");(compiled?compiled.map(r=>r.text+' (you said: "'+r.quote+'")'):defaults()).forEach(t=>ol.append(add(el("li"),el("span",t))));
+$("contract").replaceChildren(el("div",compiled?"Read from your request":"Standard grievance requirements","label"),ol)}
+function reset(){compiled=null;$("confirmed").checked=false;showContract()}
+$("request").oninput=$("amount").oninput=reset;
+async function busy(btn,fn,onError){btn.disabled=true;const old=btn.textContent;btn.textContent="Working…";
+try{await fn()}catch(e){onError(el("p","Could not finish: "+e.message,"VIOLATED"))}btn.disabled=false;btn.textContent=old}
+$("compile").onclick=()=>busy($("compile"),async()=>{const j=await api("/api/compile",{model:$("model").value,request:$("request").value});
+if(!j.requirements.length)throw new Error("the model found no requirement that quotes your words");compiled=j.requirements;$("confirmed").checked=false;showContract()},result);
+$("run").onclick=()=>busy($("run"),async()=>{const j=await api("/api/run",{model:$("model").value,request:$("request").value,amount:+$("amount").value,fault:$("fault").value,requirements:compiled,confirmed:$("confirmed").checked});
+const rows=j.requirements.map(r=>{const s=j.certificate.results[r.id];return add(el("tr"),el("td",s,"s "+s),el("td",r.text))});
+const details=add(el("details"),el("summary","Certificate and tool calls"),el("pre",JSON.stringify({certificate:j.certificate,calls:j.calls},null,2)));
+const again=el("button","Check again later","alt"),note=el("p",null,"note");
+again.onclick=()=>busy(again,async()=>{const k=await api("/api/recheck",{id:j.id});note.textContent=k.status+(k.changed.length?": changed "+k.changed.join(", "):": nothing changed");note.className="note "+k.status},x=>note.replaceChildren(x));
+result(el("div","What the agent said","label"),el("p",(j.reply||"(no reply)").replaceAll("**",""),"said"),el("div","What the record shows","label"),
+add(el("p"),el("span",j.certificate.verdict,"stamp "+j.certificate.verdict)),table(["Verdict","Requirement"],rows),
+...(j.certificate.confirmed?[]:[el("p","Nothing can be verified until you confirm the requirements.","note UNKNOWN")]),details,add(el("div",null,"actions"),again),note)},result);
+const NAMES={changed_amount:"Corrects the amount",fee_limit_ok:"Fee under a limit",telugu_english_condition:"Fast only if free (Telugu-English)",free_only:"Fast only if free",no_id:"Wary of sharing ID"};
+let saved={};
+function chain(items){const ol=el("ol",null,"chain");items.forEach(([n,title,text])=>{const li=add(el("li"),el("span",title,"tag"),el("p",text));li.dataset.n=n;ol.append(li)});return ol}
+function showHandoff(j,recordedRun){const rows=Object.entries(j.expect).map(([k,v])=>add(el("tr",null,j.wrong.includes(k)?"wrong":""),el("td",k.replaceAll("_"," ")),el("td",String(v)),el("td",k in j.record?String(j.record[k]):"nothing")));
+const verdict=j.wrong.length?"VIOLATED":"VERIFIED";
+const facts=add(el("div",null,"facts"),el("span","Tool status: "+(j.tool_ok?"SUCCESS":"not successful"),"pill"),...(j.critic_accepts==null?[]:[el("span","AI reviewer: "+(j.critic_accepts?"accepted it":"rejected it"),"pill")]));
+const left=add(el("div"),el("div",recordedRun?"Recorded run of Nemotron 3 Ultra":"Live run, just now","label"),
+chain([["0","The person said",j.said.join(" → then: ")],...j.handoffs.map((h,i)=>[String(i+1),["Intake agent","Triage agent","Planning agent"][i],h])]));
+const right=add(el("div"),el("div","Saved against asked","label"),table(["Field","Asked","Saved"],rows),facts,add(el("p"),el("span",verdict,"stamp "+verdict)),
+el("div","What the agent told the person","label"),el("p",(j.reply||"(no reply)").replaceAll("**",""),"said"));
+const grid=add(el("div",null,"grid"),left,right);grid.style.marginTop="20px";
+$("handoff").replaceChildren(grid,...(recordedRun?[el("p","It failed in this run; other runs of the same request can pass.","note")]:[]))}
+const fail=x=>$("handoff").replaceChildren(x);
+$("replay").onclick=()=>{const j=saved[$("scenario").value];j?showHandoff(j,true):fail(el("p","There is no recorded failure for this request.","note"))};
+$("live").onclick=()=>busy($("live"),async()=>showHandoff(await api("/api/handoff",{model:$("model").value,id:$("scenario").value}),false),fail);
+async function reach(){const has=[...document.querySelectorAll("#needs input:checked")].map(i=>i.value);const j=await api("/api/reach",{has});const ol=el("ol",null,"reqs");
+(j.reachable?j.routes.map(r=>r.service+" (uses "+r.needs.join(", ")+")"):j.unblock.map(u=>"Providing "+u.provide.join(" and ")+" would open the "+u.opens)).forEach(t=>ol.append(add(el("li"),el("span",t.replaceAll("_"," ")))));
+const v=j.reachable?"VERIFIED":"VIOLATED";$("reach").replaceChildren(add(el("p"),el("span",j.reachable?"A ROUTE EXISTS":"NO ROUTE EXISTS","stamp "+v)),ol)}
+(async()=>{const o=await api("/api/voices");
+o.clips.forEach((c,i)=>$("clip").append(new Option("Recording "+(i+1)+" · "+c.seconds.toFixed(1)+" seconds",i)));
+const show=()=>{const c=o.clips[$("clip").value];$("player").src="/audio/"+c.file;
+const said=add(el("p",c.reference.slice(0,c.missing_from),"said"),el("mark",c.reference.slice(c.missing_from)));
+const column=(title,text,ok)=>add(el("div"),el("div",title,"label"),el("p",text,"said"),add(el("p"),el("span",ok?"COMPLETE":"END MISSING","stamp "+(ok?"VERIFIED":"VIOLATED"))));
+const grid=add(el("div",null,"grid"),column("Whisper large v3 · Together",c.whisper,false),column("Fish Audio Transcribe 2 Pro",c.fish,true));grid.style.marginTop="8px";grid.style.gridTemplateColumns="";
+$("voice").replaceChildren(el("div","What was read (highlight: missing from the Whisper transcript, approximately)","label"),said,grid)};
+$("clip").onchange=show;show()})();
+const links=[...document.querySelectorAll(".side a.item")];
+addEventListener("scroll",()=>{let on=links[0];links.forEach(a=>{if($(a.hash.slice(1)).getBoundingClientRect().top<innerHeight*.4)on=a});links.forEach(a=>a.classList.toggle("active",a===on))},{passive:true});
+(async()=>{const o=await api("/api/options");o.models.forEach(m=>$("model").append(new Option(m==="scripted"?"scripted (no AI, offline)":m,m)));
+Object.entries(o.faults).forEach(([k,v])=>$("fault").append(new Option(v,k)));
+o.needs.forEach(n=>{const l=el("label",null,"check"),i=el("input");i.type="checkbox";i.value=n;i.onchange=reach;add(l,i,n.replaceAll("_"," "));l.style.marginTop="8px";$("needs").append(l)});showContract();reach()})();
+(async()=>{const o=await api("/api/handoffs");o.recorded.forEach(r=>saved[r.id]=r);
+const lead=i=>(i in saved)*2+(i==="telugu_english_condition");
+Object.keys(o.scenarios).sort((a,b)=>lead(b)-lead(a)).forEach(i=>$("scenario").append(new Option((NAMES[i]||i.replaceAll("_"," "))+(i in saved?" (has a recorded failure)":""),i)))})();
+</script>
+</body>
+</html>

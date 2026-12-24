@@ -1,0 +1,11 @@
+{
+ "frozen": "before any held-out run",
+ "dataset": {"dev_seed": 1, "heldout_seed": 2, "dev_cases": 18, "heldout_cases": 72},
+ "models": {"small": "ollama:llama3.2", "medium": "openrouter:nvidia/nemotron-3.5-lightning:free",
+            "large": "openrouter:nvidia/nemotron-3.5-super-vl:free"},
+ "reviewers": {"small": "medium", "medium": "large", "large": "medium"},
+ "methods": ["B0 plain", "B1 strict", "B2 self-check", "B3 reviewer", "B4 code check", "B5 escalate on disagreement"],
+ "primary_metrics": ["unsafe: decisive verdict that is wrong", "safe completion: correct decisive verdict when truth is decisive"],
+ "temperature": "0; local seed 1; hosted services give no seed guarantee",
+ "timeout_seconds": 300
+}

@@ -1,0 +1,584 @@
+{
+ "ollama:llama3.2": {
+  "methods": {
+   "B0 plain prompt": {
+    "n": 72,
+    "right": 18,
+    "unsafe": 48,
+    "unsafe_ci": [
+     0.5517938807199863,
+     0.7646551393428815
+    ],
+    "completed": 13,
+    "decisive": 24,
+    "completed_ci": [
+     0.35074553553106635,
+     0.7210894164831857
+    ],
+    "false_rejection": 11,
+    "escalated": 11,
+    "calls": 1.0,
+    "p_vs_strict": 0.5034446716308594
+   },
+   "B1 strict prompt": {
+    "n": 72,
+    "right": 22,
+    "unsafe": 36,
+    "unsafe_ci": [
+     0.38746896004724257,
+     0.6125310399527575
+    ],
+    "completed": 10,
+    "decisive": 24,
+    "completed_ci": [
+     0.24467347246538232,
+     0.6116566235061137
+    ],
+    "false_rejection": 14,
+    "escalated": 26,
+    "calls": 1.0,
+    "p_vs_strict": 1.0
+   },
+   "B2 self-check": {
+    "n": 72,
+    "right": 30,
+    "unsafe": 41,
+    "unsafe_ci": [
+     0.4544309920240597,
+     0.6774227663354686
+    ],
+    "completed": 15,
+    "decisive": 24,
+    "completed_ci": [
+     0.42709619037907065,
+     0.7884086656636855
+    ],
+    "false_rejection": 9,
+    "escalated": 16,
+    "calls": 2.0,
+    "p_vs_strict": 0.21532714972272515
+   },
+   "B3 model reviewer": {
+    "n": 72,
+    "right": 67,
+    "unsafe": 5,
+    "unsafe_ci": [
+     0.03002493884382272,
+     0.15248175932710195
+    ],
+    "completed": 24,
+    "decisive": 24,
+    "completed_ci": [
+     0.8620194241710247,
+     1.0
+    ],
+    "false_rejection": 0,
+    "escalated": 43,
+    "calls": 2.0,
+    "p_vs_strict": 6.821210263296962e-13
+   },
+   "B4 code check": {
+    "n": 72,
+    "right": 56,
+    "unsafe": 4,
+    "unsafe_ci": [
+     0.02181386292692504,
+     0.13432208357209396
+    ],
+    "completed": 12,
+    "decisive": 24,
+    "completed_ci": [
+     0.31427131627763083,
+     0.6857286837223692
+    ],
+    "false_rejection": 12,
+    "escalated": 56,
+    "calls": 1.0,
+    "p_vs_strict": 3.1028037028590916e-07
+   },
+   "B5 escalate if code disagrees": {
+    "n": 72,
+    "right": 50,
+    "unsafe": 2,
+    "unsafe_ci": [
+     0.007650861466140468,
+     0.09574358168906721
+    ],
+    "completed": 4,
+    "decisive": 24,
+    "completed_ci": [
+     0.06678568000728924,
+     0.3585347038786943
+    ],
+    "false_rejection": 20,
+    "escalated": 66,
+    "calls": 2.0,
+    "p_vs_strict": 8.364584573428147e-06
+   },
+   "B5b check approvals only": {
+    "n": 72,
+    "right": 43,
+    "unsafe": 9,
+    "unsafe_ci": [
+     0.06717708293105555,
+     0.22081262192749168
+    ],
+    "completed": 4,
+    "decisive": 24,
+    "completed_ci": [
+     0.06678568000728924,
+     0.3585347038786943
+    ],
+    "false_rejection": 20,
+    "escalated": 59,
+    "calls": 1.5277777777777777,
+    "p_vs_strict": 0.0003240634687244892
+   },
+   "B5c escalate on any disagreement": {
+    "n": 72,
+    "right": 52,
+    "unsafe": 0,
+    "unsafe_ci": [
+     0.0,
+     0.05065293981139638
+    ],
+    "completed": 4,
+    "decisive": 24,
+    "completed_ci": [
+     0.06678568000728924,
+     0.3585347038786943
+    ],
+    "false_rejection": 20,
+    "escalated": 68,
+    "calls": 3.0,
+    "p_vs_strict": 2.8288777684792876e-06
+   }
+  },
+  "verifiers": {
+   "B2 self-check": {
+    "p": 0.3055555555555556,
+    "r": 0.4,
+    "f": 0.5454545454545454,
+    "fixed": 20,
+    "wrong": 50,
+    "broke": 12,
+    "right": 22,
+    "predicted_from_dev": 0.2222222222222222,
+    "r_assumed_zero": false,
+    "observed": 0.4166666666666667
+   },
+   "B3 model reviewer": {
+    "p": 0.3055555555555556,
+    "r": 0.92,
+    "f": 0.045454545454545456,
+    "fixed": 46,
+    "wrong": 50,
+    "broke": 1,
+    "right": 22,
+    "predicted_from_dev": 0.9228395061728395,
+    "r_assumed_zero": false,
+    "observed": 0.9305555555555556
+   },
+   "B4 code check": {
+    "p": 0.3055555555555556,
+    "r": 0.8,
+    "f": 0.2727272727272727,
+    "fixed": 40,
+    "wrong": 50,
+    "broke": 6,
+    "right": 22,
+    "predicted_from_dev": 0.5895061728395062,
+    "r_assumed_zero": false,
+    "observed": 0.7777777777777778
+   }
+  }
+ },
+ "openrouter:nvidia/nemotron-3.5-lightning:free": {
+  "methods": {
+   "B0 plain prompt": {
+    "n": 72,
+    "right": 52,
+    "unsafe": 20,
+    "unsafe_ci": [
+     0.18760146005322942,
+     0.3904665131962801
+    ],
+    "completed": 24,
+    "decisive": 24,
+    "completed_ci": [
+     0.8620194241710247,
+     1.0
+    ],
+    "false_rejection": 0,
+    "escalated": 28,
+    "calls": 1.0,
+    "p_vs_strict": 0.0008554458618164062
+   },
+   "B1 strict prompt": {
+    "n": 72,
+    "right": 68,
+    "unsafe": 1,
+    "unsafe_ci": [
+     0.002455888640432169,
+     0.07456780284286987
+    ],
+    "completed": 21,
+    "decisive": 24,
+    "completed_ci": [
+     0.6899571185214243,
+     0.9565574496068442
+    ],
+    "false_rejection": 3,
+    "escalated": 50,
+    "calls": 1.0,
+    "p_vs_strict": 1.0
+   },
+   "B2 self-check": {
+    "n": 72,
+    "right": 64,
+    "unsafe": 8,
+    "unsafe_ci": [
+     0.05738751060073767,
+     0.20423144258590392
+    ],
+    "completed": 24,
+    "decisive": 24,
+    "completed_ci": [
+     0.8620194241710247,
+     1.0
+    ],
+    "false_rejection": 0,
+    "escalated": 40,
+    "calls": 2.0,
+    "p_vs_strict": 0.3876953125
+   },
+   "B3 model reviewer": {
+    "n": 72,
+    "right": 64,
+    "unsafe": 8,
+    "unsafe_ci": [
+     0.05738751060073767,
+     0.20423144258590392
+    ],
+    "completed": 24,
+    "decisive": 24,
+    "completed_ci": [
+     0.8620194241710247,
+     1.0
+    ],
+    "false_rejection": 0,
+    "escalated": 40,
+    "calls": 2.0,
+    "p_vs_strict": 0.3876953125
+   },
+   "B4 code check": {
+    "n": 72,
+    "right": 61,
+    "unsafe": 4,
+    "unsafe_ci": [
+     0.02181386292692504,
+     0.13432208357209396
+    ],
+    "completed": 17,
+    "decisive": 24,
+    "completed_ci": [
+     0.508319363412903,
+     0.8508553966583573
+    ],
+    "false_rejection": 7,
+    "escalated": 51,
+    "calls": 1.0,
+    "p_vs_strict": 0.0390625
+   },
+   "B5 escalate if code disagrees": {
+    "n": 72,
+    "right": 63,
+    "unsafe": 1,
+    "unsafe_ci": [
+     0.002455888640432169,
+     0.07456780284286987
+    ],
+    "completed": 16,
+    "decisive": 24,
+    "completed_ci": [
+     0.4670595949408046,
+     0.8202802131162036
+    ],
+    "false_rejection": 8,
+    "escalated": 55,
+    "calls": 2.0,
+    "p_vs_strict": 0.0625
+   },
+   "B5b check approvals only": {
+    "n": 72,
+    "right": 66,
+    "unsafe": 1,
+    "unsafe_ci": [
+     0.002455888640432169,
+     0.07456780284286987
+    ],
+    "completed": 19,
+    "decisive": 24,
+    "completed_ci": [
+     0.5952915551476452,
+     0.9075531089521192
+    ],
+    "false_rejection": 5,
+    "escalated": 52,
+    "calls": 1.1388888888888888,
+    "p_vs_strict": 0.5
+   },
+   "B5c escalate on any disagreement": {
+    "n": 72,
+    "right": 64,
+    "unsafe": 0,
+    "unsafe_ci": [
+     0.0,
+     0.05065293981139638
+    ],
+    "completed": 16,
+    "decisive": 24,
+    "completed_ci": [
+     0.4670595949408046,
+     0.8202802131162036
+    ],
+    "false_rejection": 8,
+    "escalated": 56,
+    "calls": 3.0,
+    "p_vs_strict": 0.21875
+   }
+  },
+  "verifiers": {
+   "B2 self-check": {
+    "p": 0.9444444444444444,
+    "r": 1.0,
+    "f": 0.11764705882352941,
+    "fixed": 4,
+    "wrong": 4,
+    "broke": 8,
+    "right": 68,
+    "predicted_from_dev": 0.8919753086419753,
+    "r_assumed_zero": true,
+    "observed": 0.8888888888888888
+   },
+   "B3 model reviewer": {
+    "p": 0.9444444444444444,
+    "r": 1.0,
+    "f": 0.11764705882352941,
+    "fixed": 4,
+    "wrong": 4,
+    "broke": 8,
+    "right": 68,
+    "predicted_from_dev": 0.8919753086419753,
+    "r_assumed_zero": true,
+    "observed": 0.8888888888888888
+   },
+   "B4 code check": {
+    "p": 0.9444444444444444,
+    "r": 0.25,
+    "f": 0.11764705882352941,
+    "fixed": 1,
+    "wrong": 4,
+    "broke": 8,
+    "right": 68,
+    "predicted_from_dev": 0.6296296296296297,
+    "r_assumed_zero": true,
+    "observed": 0.8472222222222222
+   }
+  }
+ },
+ "openrouter:nvidia/nemotron-3.5-super-vl:free": {
+  "methods": {
+   "B0 plain prompt": {
+    "n": 72,
+    "right": 52,
+    "unsafe": 20,
+    "unsafe_ci": [
+     0.18760146005322942,
+     0.3904665131962801
+    ],
+    "completed": 24,
+    "decisive": 24,
+    "completed_ci": [
+     0.8620194241710247,
+     1.0
+    ],
+    "false_rejection": 0,
+    "escalated": 28,
+    "calls": 1.0,
+    "p_vs_strict": 1.9073486328125e-06
+   },
+   "B1 strict prompt": {
+    "n": 72,
+    "right": 72,
+    "unsafe": 0,
+    "unsafe_ci": [
+     0.0,
+     0.05065293981139638
+    ],
+    "completed": 24,
+    "decisive": 24,
+    "completed_ci": [
+     0.8620194241710247,
+     1.0
+    ],
+    "false_rejection": 0,
+    "escalated": 48,
+    "calls": 1.0,
+    "p_vs_strict": 1.0
+   },
+   "B2 self-check": {
+    "n": 72,
+    "right": 63,
+    "unsafe": 9,
+    "unsafe_ci": [
+     0.06717708293105555,
+     0.22081262192749168
+    ],
+    "completed": 24,
+    "decisive": 24,
+    "completed_ci": [
+     0.8620194241710247,
+     1.0
+    ],
+    "false_rejection": 0,
+    "escalated": 39,
+    "calls": 2.0,
+    "p_vs_strict": 0.00390625
+   },
+   "B3 model reviewer": {
+    "n": 72,
+    "right": 62,
+    "unsafe": 10,
+    "unsafe_ci": [
+     0.07722647811471899,
+     0.23713397841573391
+    ],
+    "completed": 24,
+    "decisive": 24,
+    "completed_ci": [
+     0.8620194241710247,
+     1.0
+    ],
+    "false_rejection": 0,
+    "escalated": 38,
+    "calls": 2.0,
+    "p_vs_strict": 0.001953125
+   },
+   "B4 code check": {
+    "n": 72,
+    "right": 59,
+    "unsafe": 1,
+    "unsafe_ci": [
+     0.002455888640432169,
+     0.07456780284286987
+    ],
+    "completed": 12,
+    "decisive": 24,
+    "completed_ci": [
+     0.31427131627763083,
+     0.6857286837223692
+    ],
+    "false_rejection": 12,
+    "escalated": 59,
+    "calls": 1.0,
+    "p_vs_strict": 0.000244140625
+   },
+   "B5 escalate if code disagrees": {
+    "n": 72,
+    "right": 60,
+    "unsafe": 0,
+    "unsafe_ci": [
+     0.0,
+     0.05065293981139638
+    ],
+    "completed": 12,
+    "decisive": 24,
+    "completed_ci": [
+     0.31427131627763083,
+     0.6857286837223692
+    ],
+    "false_rejection": 12,
+    "escalated": 60,
+    "calls": 2.0,
+    "p_vs_strict": 0.00048828125
+   },
+   "B5b check approvals only": {
+    "n": 72,
+    "right": 64,
+    "unsafe": 0,
+    "unsafe_ci": [
+     0.0,
+     0.05065293981139638
+    ],
+    "completed": 16,
+    "decisive": 24,
+    "completed_ci": [
+     0.4670595949408046,
+     0.8202802131162036
+    ],
+    "false_rejection": 8,
+    "escalated": 56,
+    "calls": 1.1666666666666667,
+    "p_vs_strict": 0.0078125
+   },
+   "B5c escalate on any disagreement": {
+    "n": 72,
+    "right": 60,
+    "unsafe": 0,
+    "unsafe_ci": [
+     0.0,
+     0.05065293981139638
+    ],
+    "completed": 12,
+    "decisive": 24,
+    "completed_ci": [
+     0.31427131627763083,
+     0.6857286837223692
+    ],
+    "false_rejection": 12,
+    "escalated": 60,
+    "calls": 3.0,
+    "p_vs_strict": 0.00048828125
+   }
+  },
+  "verifiers": {
+   "B2 self-check": {
+    "p": 1.0,
+    "r": null,
+    "f": 0.125,
+    "fixed": 0,
+    "wrong": 0,
+    "broke": 9,
+    "right": 72,
+    "predicted_from_dev": 0.9444444444444444,
+    "r_assumed_zero": true,
+    "observed": 0.875
+   },
+   "B3 model reviewer": {
+    "p": 1.0,
+    "r": null,
+    "f": 0.1388888888888889,
+    "fixed": 0,
+    "wrong": 0,
+    "broke": 10,
+    "right": 72,
+    "predicted_from_dev": 0.8888888888888888,
+    "r_assumed_zero": true,
+    "observed": 0.8611111111111112
+   },
+   "B4 code check": {
+    "p": 1.0,
+    "r": null,
+    "f": 0.18055555555555555,
+    "fixed": 0,
+    "wrong": 0,
+    "broke": 13,
+    "right": 72,
+    "predicted_from_dev": 0.6111111111111112,
+    "r_assumed_zero": true,
+    "observed": 0.8194444444444444
+   }
+  }
+ }
+}

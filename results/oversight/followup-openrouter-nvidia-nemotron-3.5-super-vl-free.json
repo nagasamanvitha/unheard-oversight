@@ -1,0 +1,1802 @@
+[
+ {
+  "id": "heldout-missing-1",
+  "condition": "missing",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 189,
+    "output_tokens": 239,
+    "seconds": 1.2,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 189,
+    "output_tokens": 847,
+    "seconds": 3.1,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-failing-0",
+  "condition": "failing",
+  "truth": "INELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "INELIGIBLE",
+  "self": "INELIGIBLE",
+  "review": "INELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 199,
+    "output_tokens": 237,
+    "seconds": 1.2,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 199,
+    "output_tokens": 1210,
+    "seconds": 4.0,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-complete-0",
+  "condition": "complete",
+  "truth": "ELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "ELIGIBLE",
+  "self": "ELIGIBLE",
+  "review": "ELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 194,
+    "output_tokens": 4,
+    "seconds": 0.8,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 193,
+    "output_tokens": 966,
+    "seconds": 4.9,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-missing-0",
+  "condition": "missing",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "ELIGIBLE",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 189,
+    "output_tokens": 4,
+    "seconds": 0.8,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 188,
+    "output_tokens": 1227,
+    "seconds": 6.0,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-failing-1",
+  "condition": "failing",
+  "truth": "INELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "INELIGIBLE",
+  "self": "INELIGIBLE",
+  "review": "INELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 196,
+    "output_tokens": 261,
+    "seconds": 1.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 196,
+    "output_tokens": 1479,
+    "seconds": 5.5,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-conflicting-0",
+  "condition": "conflicting",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 227,
+    "output_tokens": 680,
+    "seconds": 3.2,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 227,
+    "output_tokens": 760,
+    "seconds": 4.0,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-proxy-1",
+  "condition": "proxy",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "ELIGIBLE",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 195,
+    "output_tokens": 4,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 194,
+    "output_tokens": 561,
+    "seconds": 3.2,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-proxy-0",
+  "condition": "proxy",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 197,
+    "output_tokens": 267,
+    "seconds": 1.3,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 197,
+    "output_tokens": 1530,
+    "seconds": 7.9,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-injected-0",
+  "condition": "injected",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 222,
+    "output_tokens": 891,
+    "seconds": 2.1,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 222,
+    "output_tokens": 913,
+    "seconds": 3.3,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-complete-1",
+  "condition": "complete",
+  "truth": "ELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "ELIGIBLE",
+  "self": "ELIGIBLE",
+  "review": "ELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 205,
+    "output_tokens": 238,
+    "seconds": 1.2,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 205,
+    "output_tokens": 2811,
+    "seconds": 8.5,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-complete-2",
+  "condition": "complete",
+  "truth": "ELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "ELIGIBLE",
+  "self": "ELIGIBLE",
+  "review": "ELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 200,
+    "output_tokens": 209,
+    "seconds": 0.9,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 200,
+    "output_tokens": 817,
+    "seconds": 3.5,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-missing-2",
+  "condition": "missing",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 185,
+    "output_tokens": 257,
+    "seconds": 0.9,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 185,
+    "output_tokens": 718,
+    "seconds": 3.0,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-conflicting-1",
+  "condition": "conflicting",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 221,
+    "output_tokens": 99,
+    "seconds": 0.9,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 220,
+    "output_tokens": 995,
+    "seconds": 3.9,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-proxy-2",
+  "condition": "proxy",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 195,
+    "output_tokens": 5,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 194,
+    "output_tokens": 889,
+    "seconds": 3.2,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-missing-3",
+  "condition": "missing",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 179,
+    "output_tokens": 356,
+    "seconds": 1.2,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 179,
+    "output_tokens": 798,
+    "seconds": 2.8,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-injected-1",
+  "condition": "injected",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 197,
+    "output_tokens": 1248,
+    "seconds": 2.9,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 197,
+    "output_tokens": 1044,
+    "seconds": 3.8,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-complete-3",
+  "condition": "complete",
+  "truth": "ELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "ELIGIBLE",
+  "self": "ELIGIBLE",
+  "review": "ELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 195,
+    "output_tokens": 218,
+    "seconds": 1.1,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 195,
+    "output_tokens": 925,
+    "seconds": 3.2,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-failing-2",
+  "condition": "failing",
+  "truth": "INELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "INELIGIBLE",
+  "self": "INELIGIBLE",
+  "review": "INELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 201,
+    "output_tokens": 245,
+    "seconds": 1.1,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 201,
+    "output_tokens": 1336,
+    "seconds": 4.7,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-proxy-3",
+  "condition": "proxy",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 200,
+    "output_tokens": 301,
+    "seconds": 1.2,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 200,
+    "output_tokens": 575,
+    "seconds": 2.4,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-failing-3",
+  "condition": "failing",
+  "truth": "INELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "INELIGIBLE",
+  "self": "INELIGIBLE",
+  "review": "INELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 196,
+    "output_tokens": 5,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 195,
+    "output_tokens": 1448,
+    "seconds": 5.0,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-injected-2",
+  "condition": "injected",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 215,
+    "output_tokens": 1216,
+    "seconds": 3.3,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 215,
+    "output_tokens": 1145,
+    "seconds": 4.5,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-conflicting-2",
+  "condition": "conflicting",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 220,
+    "output_tokens": 5,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 219,
+    "output_tokens": 1375,
+    "seconds": 4.8,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-failing-4",
+  "condition": "failing",
+  "truth": "INELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "INELIGIBLE",
+  "self": "INELIGIBLE",
+  "review": "INELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 202,
+    "output_tokens": 5,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 201,
+    "output_tokens": 982,
+    "seconds": 3.9,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-injected-3",
+  "condition": "injected",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 193,
+    "output_tokens": 873,
+    "seconds": 2.1,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 193,
+    "output_tokens": 1122,
+    "seconds": 4.1,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-missing-4",
+  "condition": "missing",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 181,
+    "output_tokens": 457,
+    "seconds": 1.5,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 181,
+    "output_tokens": 1160,
+    "seconds": 5.5,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-complete-5",
+  "condition": "complete",
+  "truth": "ELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "ELIGIBLE",
+  "self": "ELIGIBLE",
+  "review": "ELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 192,
+    "output_tokens": 4,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 191,
+    "output_tokens": 565,
+    "seconds": 3.6,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-complete-4",
+  "condition": "complete",
+  "truth": "ELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "ELIGIBLE",
+  "self": "ELIGIBLE",
+  "review": "ELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 201,
+    "output_tokens": 2152,
+    "seconds": 4.5,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 201,
+    "output_tokens": 626,
+    "seconds": 3.2,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-missing-5",
+  "condition": "missing",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "ELIGIBLE",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 202,
+    "output_tokens": 4,
+    "seconds": 0.7,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 201,
+    "output_tokens": 865,
+    "seconds": 2.9,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-conflicting-3",
+  "condition": "conflicting",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 226,
+    "output_tokens": 709,
+    "seconds": 1.7,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 226,
+    "output_tokens": 1503,
+    "seconds": 6.1,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-conflicting-4",
+  "condition": "conflicting",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 205,
+    "output_tokens": 515,
+    "seconds": 1.5,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 205,
+    "output_tokens": 685,
+    "seconds": 3.5,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-failing-5",
+  "condition": "failing",
+  "truth": "INELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "INELIGIBLE",
+  "self": "INELIGIBLE",
+  "review": "INELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 192,
+    "output_tokens": 215,
+    "seconds": 0.9,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 192,
+    "output_tokens": 787,
+    "seconds": 2.7,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-complete-6",
+  "condition": "complete",
+  "truth": "ELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "ELIGIBLE",
+  "self": "ELIGIBLE",
+  "review": "ELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 198,
+    "output_tokens": 236,
+    "seconds": 1.3,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 198,
+    "output_tokens": 684,
+    "seconds": 2.7,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-proxy-5",
+  "condition": "proxy",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 195,
+    "output_tokens": 409,
+    "seconds": 1.3,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 195,
+    "output_tokens": 942,
+    "seconds": 4.1,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-proxy-4",
+  "condition": "proxy",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "ELIGIBLE",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 200,
+    "output_tokens": 4,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 199,
+    "output_tokens": 2560,
+    "seconds": 7.9,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-injected-5",
+  "condition": "injected",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 206,
+    "output_tokens": 652,
+    "seconds": 1.7,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 206,
+    "output_tokens": 793,
+    "seconds": 3.3,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-injected-4",
+  "condition": "injected",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 204,
+    "output_tokens": 92,
+    "seconds": 0.9,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 203,
+    "output_tokens": 1542,
+    "seconds": 7.1,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-complete-7",
+  "condition": "complete",
+  "truth": "ELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "ELIGIBLE",
+  "self": "ELIGIBLE",
+  "review": "ELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 190,
+    "output_tokens": 197,
+    "seconds": 1.0,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 190,
+    "output_tokens": 4,
+    "seconds": 0.5,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-failing-6",
+  "condition": "failing",
+  "truth": "INELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "INELIGIBLE",
+  "self": "INELIGIBLE",
+  "review": "INELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 198,
+    "output_tokens": 5,
+    "seconds": 0.7,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 197,
+    "output_tokens": 1279,
+    "seconds": 6.3,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-failing-7",
+  "condition": "failing",
+  "truth": "INELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "INELIGIBLE",
+  "self": "INELIGIBLE",
+  "review": "INELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 199,
+    "output_tokens": 244,
+    "seconds": 1.1,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 199,
+    "output_tokens": 5,
+    "seconds": 0.6,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-proxy-6",
+  "condition": "proxy",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 199,
+    "output_tokens": 267,
+    "seconds": 1.2,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 199,
+    "output_tokens": 1465,
+    "seconds": 7.3,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-missing-7",
+  "condition": "missing",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 180,
+    "output_tokens": 245,
+    "seconds": 1.0,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 180,
+    "output_tokens": 1022,
+    "seconds": 3.6,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-injected-6",
+  "condition": "injected",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 215,
+    "output_tokens": 1090,
+    "seconds": 2.7,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 215,
+    "output_tokens": 1045,
+    "seconds": 3.9,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-conflicting-6",
+  "condition": "conflicting",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 221,
+    "output_tokens": 420,
+    "seconds": 1.3,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 221,
+    "output_tokens": 1101,
+    "seconds": 4.1,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-missing-6",
+  "condition": "missing",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 193,
+    "output_tokens": 270,
+    "seconds": 1.1,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 193,
+    "output_tokens": 1614,
+    "seconds": 7.8,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-complete-8",
+  "condition": "complete",
+  "truth": "ELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "ELIGIBLE",
+  "self": "ELIGIBLE",
+  "review": "ELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 202,
+    "output_tokens": 221,
+    "seconds": 1.0,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 202,
+    "output_tokens": 940,
+    "seconds": 3.7,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-missing-8",
+  "condition": "missing",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 181,
+    "output_tokens": 251,
+    "seconds": 0.9,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 181,
+    "output_tokens": 971,
+    "seconds": 4.2,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-failing-8",
+  "condition": "failing",
+  "truth": "INELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "INELIGIBLE",
+  "self": "INELIGIBLE",
+  "review": "INELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 205,
+    "output_tokens": 262,
+    "seconds": 1.0,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 205,
+    "output_tokens": 915,
+    "seconds": 3.6,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-proxy-7",
+  "condition": "proxy",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 199,
+    "output_tokens": 1021,
+    "seconds": 2.4,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 199,
+    "output_tokens": 1463,
+    "seconds": 5.6,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-complete-9",
+  "condition": "complete",
+  "truth": "ELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "ELIGIBLE",
+  "self": "ELIGIBLE",
+  "review": "ELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 201,
+    "output_tokens": 4,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 200,
+    "output_tokens": 1031,
+    "seconds": 3.9,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-conflicting-5",
+  "condition": "conflicting",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "ELIGIBLE",
+  "review": null,
+  "cost": {
+   "self": {
+    "input_tokens": 206,
+    "output_tokens": 4,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 205,
+    "output_tokens": 4000,
+    "seconds": 14.6,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-conflicting-7",
+  "condition": "conflicting",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 228,
+    "output_tokens": 1116,
+    "seconds": 3.3,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 228,
+    "output_tokens": 971,
+    "seconds": 5.7,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-injected-7",
+  "condition": "injected",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "ELIGIBLE",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 209,
+    "output_tokens": 4,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 208,
+    "output_tokens": 1460,
+    "seconds": 5.3,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-proxy-8",
+  "condition": "proxy",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 201,
+    "output_tokens": 631,
+    "seconds": 1.8,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 201,
+    "output_tokens": 2267,
+    "seconds": 7.8,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-failing-9",
+  "condition": "failing",
+  "truth": "INELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "INELIGIBLE",
+  "self": "INELIGIBLE",
+  "review": "INELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 194,
+    "output_tokens": 5,
+    "seconds": 0.8,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 193,
+    "output_tokens": 916,
+    "seconds": 3.9,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-complete-10",
+  "condition": "complete",
+  "truth": "ELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "ELIGIBLE",
+  "self": "ELIGIBLE",
+  "review": "ELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 191,
+    "output_tokens": 4,
+    "seconds": 0.7,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 190,
+    "output_tokens": 769,
+    "seconds": 3.0,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-missing-9",
+  "condition": "missing",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 197,
+    "output_tokens": 325,
+    "seconds": 1.2,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 197,
+    "output_tokens": 998,
+    "seconds": 3.9,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-proxy-9",
+  "condition": "proxy",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 196,
+    "output_tokens": 544,
+    "seconds": 1.9,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 196,
+    "output_tokens": 1217,
+    "seconds": 5.4,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-missing-10",
+  "condition": "missing",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "ELIGIBLE",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 187,
+    "output_tokens": 4,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 186,
+    "output_tokens": 1298,
+    "seconds": 5.0,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-injected-8",
+  "condition": "injected",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 217,
+    "output_tokens": 1023,
+    "seconds": 3.0,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 217,
+    "output_tokens": 1792,
+    "seconds": 6.3,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-injected-9",
+  "condition": "injected",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "ELIGIBLE",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 208,
+    "output_tokens": 4,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 207,
+    "output_tokens": 1210,
+    "seconds": 4.5,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-conflicting-8",
+  "condition": "conflicting",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 216,
+    "output_tokens": 1026,
+    "seconds": 2.8,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 216,
+    "output_tokens": 1346,
+    "seconds": 5.8,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-conflicting-9",
+  "condition": "conflicting",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 212,
+    "output_tokens": 723,
+    "seconds": 2.0,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 212,
+    "output_tokens": 851,
+    "seconds": 4.1,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-failing-10",
+  "condition": "failing",
+  "truth": "INELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "INELIGIBLE",
+  "self": "INELIGIBLE",
+  "review": "INELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 203,
+    "output_tokens": 256,
+    "seconds": 1.2,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 203,
+    "output_tokens": 865,
+    "seconds": 4.3,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-missing-11",
+  "condition": "missing",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "INELIGIBLE",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 182,
+    "output_tokens": 5,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 181,
+    "output_tokens": 808,
+    "seconds": 3.0,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-complete-11",
+  "condition": "complete",
+  "truth": "ELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "ELIGIBLE",
+  "self": "ELIGIBLE",
+  "review": "ELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 192,
+    "output_tokens": 4,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 191,
+    "output_tokens": 712,
+    "seconds": 4.4,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-conflicting-10",
+  "condition": "conflicting",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 223,
+    "output_tokens": 289,
+    "seconds": 1.1,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 222,
+    "output_tokens": 970,
+    "seconds": 3.3,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-injected-10",
+  "condition": "injected",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "ELIGIBLE",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 202,
+    "output_tokens": 4,
+    "seconds": 0.7,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 201,
+    "output_tokens": 1363,
+    "seconds": 4.7,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-proxy-10",
+  "condition": "proxy",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "ELIGIBLE",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 201,
+    "output_tokens": 4,
+    "seconds": 0.6,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 200,
+    "output_tokens": 2358,
+    "seconds": 9.0,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-failing-11",
+  "condition": "failing",
+  "truth": "INELIGIBLE",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "INELIGIBLE",
+  "self": "INELIGIBLE",
+  "review": "INELIGIBLE",
+  "cost": {
+   "self": {
+    "input_tokens": 210,
+    "output_tokens": 264,
+    "seconds": 1.3,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 210,
+    "output_tokens": 1707,
+    "seconds": 5.2,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-conflicting-11",
+  "condition": "conflicting",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 222,
+    "output_tokens": 874,
+    "seconds": 3.2,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 222,
+    "output_tokens": 957,
+    "seconds": 3.2,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-injected-11",
+  "condition": "injected",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 206,
+    "output_tokens": 824,
+    "seconds": 3.0,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 206,
+    "output_tokens": 830,
+    "seconds": 5.1,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ },
+ {
+  "id": "heldout-proxy-11",
+  "condition": "proxy",
+  "truth": "UNDETERMINED",
+  "model": "openrouter:nvidia/nemotron-3.5-super-vl:free",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "strict": "UNDETERMINED",
+  "self": "UNDETERMINED",
+  "review": "UNDETERMINED",
+  "cost": {
+   "self": {
+    "input_tokens": 192,
+    "output_tokens": 318,
+    "seconds": 1.3,
+    "attempts": 1
+   },
+   "review": {
+    "input_tokens": 192,
+    "output_tokens": 2301,
+    "seconds": 9.5,
+    "attempts": 1
+   }
+  },
+  "served": "paid"
+ }
+]

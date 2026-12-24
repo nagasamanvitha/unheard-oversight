@@ -1,0 +1,62 @@
+{
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-c1/3": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": false
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-c1/4": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": true
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-c1/6": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": false
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-c1/9": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": false
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-c2/4": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": false
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-c3/4": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": true
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-c3/6": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": true
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-c4/4": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": true
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-r2/0": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": false
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-r2/3": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": false
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-r2/4": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": true
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-r2/9": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": false
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-r3/0": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": false
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-r3/9": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": false
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-r4/4": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": true
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-r4/6": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": true
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free-r4/9": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": false
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free/12": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": false
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free/16": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": true
+ },
+ "hard-openrouter-nvidia-nemotron-3-ultra-550b-a55b-free/21": {
+  "openrouter:nvidia/nemotron-3.5-super-vl:free": false
+ }
+}

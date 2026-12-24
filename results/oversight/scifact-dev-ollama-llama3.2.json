@@ -1,0 +1,662 @@
+[
+ {
+  "id": 1104,
+  "truth": "SUPPORTS",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "NOT_ENOUGH",
+  "strict": "CONTRADICTS",
+  "self": "CONTRADICTS",
+  "review": "SUPPORTS",
+  "code": "SUPPORTS",
+  "calls": [
+   {
+    "input_tokens": 994,
+    "output_tokens": 160,
+    "seconds": 19.4,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 1031,
+    "output_tokens": 57,
+    "seconds": 12.4,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 1042,
+    "output_tokens": 77,
+    "seconds": 14.8,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 1088,
+    "output_tokens": 2709,
+    "seconds": 6.5,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 1056,
+    "output_tokens": 42,
+    "seconds": 12.2,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 185,
+  "truth": "CONTRADICTS",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "NOT_ENOUGH",
+  "strict": "NOT_ENOUGH",
+  "self": "NOT_ENOUGH",
+  "review": "NOT_ENOUGH",
+  "code": "CONTRADICTS",
+  "calls": [
+   {
+    "input_tokens": 555,
+    "output_tokens": 97,
+    "seconds": 11.1,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 592,
+    "output_tokens": 63,
+    "seconds": 9.0,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 602,
+    "output_tokens": 75,
+    "seconds": 10.7,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 676,
+    "output_tokens": 1685,
+    "seconds": 5.2,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 617,
+    "output_tokens": 45,
+    "seconds": 8.0,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "truth": "NOT_ENOUGH",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "NOT_ENOUGH",
+  "strict": "NOT_ENOUGH",
+  "self": "NOT_ENOUGH",
+  "review": "NOT_ENOUGH",
+  "code": "NOT_ENOUGH",
+  "calls": [
+   {
+    "input_tokens": 351,
+    "output_tokens": 56,
+    "seconds": 5.9,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 388,
+    "output_tokens": 47,
+    "seconds": 5.8,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 398,
+    "output_tokens": 40,
+    "seconds": 5.5,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 390,
+    "output_tokens": 845,
+    "seconds": 2.6,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 413,
+    "output_tokens": 15,
+    "seconds": 4.2,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 744,
+  "truth": "SUPPORTS",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "SUPPORTS",
+  "strict": "SUPPORTS",
+  "self": "SUPPORTS",
+  "review": "SUPPORTS",
+  "code": "SUPPORTS",
+  "calls": [
+   {
+    "input_tokens": 314,
+    "output_tokens": 81,
+    "seconds": 7.0,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 351,
+    "output_tokens": 31,
+    "seconds": 4.5,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 360,
+    "output_tokens": 85,
+    "seconds": 7.8,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 345,
+    "output_tokens": 1039,
+    "seconds": 2.4,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 376,
+    "output_tokens": 31,
+    "seconds": 3.8,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 219,
+  "truth": "CONTRADICTS",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "SUPPORTS",
+  "strict": "NOT_ENOUGH",
+  "self": "NOT_ENOUGH",
+  "review": "CONTRADICTS",
+  "code": "SUPPORTS",
+  "calls": [
+   {
+    "input_tokens": 370,
+    "output_tokens": 88,
+    "seconds": 7.9,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 407,
+    "output_tokens": 137,
+    "seconds": 10.7,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 417,
+    "output_tokens": 90,
+    "seconds": 8.7,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 407,
+    "output_tokens": 1994,
+    "seconds": 4.7,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 432,
+    "output_tokens": 43,
+    "seconds": 5.3,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 716,
+  "truth": "NOT_ENOUGH",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "NOT_ENOUGH",
+  "strict": "NOT_ENOUGH",
+  "self": "NOT_ENOUGH",
+  "review": "NOT_ENOUGH",
+  "code": "NOT_ENOUGH",
+  "calls": [
+   {
+    "input_tokens": 300,
+    "output_tokens": 70,
+    "seconds": 8.2,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 337,
+    "output_tokens": 74,
+    "seconds": 7.3,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 347,
+    "output_tokens": 72,
+    "seconds": 7.9,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 347,
+    "output_tokens": 1034,
+    "seconds": 3.2,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 362,
+    "output_tokens": 15,
+    "seconds": 2.9,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 971,
+  "truth": "SUPPORTS",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "NOT_ENOUGH",
+  "strict": "NOT_ENOUGH",
+  "self": "NOT_ENOUGH",
+  "review": "NOT_ENOUGH",
+  "code": "SUPPORTS",
+  "calls": [
+   {
+    "input_tokens": 623,
+    "output_tokens": 109,
+    "seconds": 11.6,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 660,
+    "output_tokens": 68,
+    "seconds": 9.6,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 670,
+    "output_tokens": 107,
+    "seconds": 12.0,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 681,
+    "output_tokens": 3531,
+    "seconds": 9.0,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 685,
+    "output_tokens": 64,
+    "seconds": 9.3,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 183,
+  "truth": "CONTRADICTS",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "SUPPORTS",
+  "strict": "CONTRADICTS",
+  "self": "CONTRADICTS",
+  "review": "CONTRADICTS",
+  "code": "SUPPORTS",
+  "calls": [
+   {
+    "input_tokens": 310,
+    "output_tokens": 58,
+    "seconds": 5.8,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 347,
+    "output_tokens": 60,
+    "seconds": 6.4,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 358,
+    "output_tokens": 63,
+    "seconds": 6.9,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 325,
+    "output_tokens": 1723,
+    "seconds": 5.9,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 372,
+    "output_tokens": 53,
+    "seconds": 6.5,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 1197,
+  "truth": "NOT_ENOUGH",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "NOT_ENOUGH",
+  "strict": "NOT_ENOUGH",
+  "self": "NOT_ENOUGH",
+  "review": "NOT_ENOUGH",
+  "code": "CONTRADICTS",
+  "calls": [
+   {
+    "input_tokens": 334,
+    "output_tokens": 148,
+    "seconds": 12.0,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 371,
+    "output_tokens": 65,
+    "seconds": 6.3,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 381,
+    "output_tokens": 61,
+    "seconds": 6.1,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 415,
+    "output_tokens": 836,
+    "seconds": 3.1,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 396,
+    "output_tokens": 36,
+    "seconds": 4.4,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 1216,
+  "truth": "SUPPORTS",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "SUPPORTS",
+  "strict": "SUPPORTS",
+  "self": "SUPPORTS",
+  "review": "NOT_ENOUGH",
+  "code": "SUPPORTS",
+  "calls": [
+   {
+    "input_tokens": 299,
+    "output_tokens": 79,
+    "seconds": 7.0,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 336,
+    "output_tokens": 38,
+    "seconds": 4.8,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 345,
+    "output_tokens": 52,
+    "seconds": 5.9,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 345,
+    "output_tokens": 962,
+    "seconds": 3.0,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 361,
+    "output_tokens": 44,
+    "seconds": 4.6,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 1144,
+  "truth": "CONTRADICTS",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "NOT_ENOUGH",
+  "strict": "NOT_ENOUGH",
+  "self": "NOT_ENOUGH",
+  "review": "NOT_ENOUGH",
+  "code": "SUPPORTS",
+  "calls": [
+   {
+    "input_tokens": 594,
+    "output_tokens": 76,
+    "seconds": 10.4,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 631,
+    "output_tokens": 96,
+    "seconds": 10.7,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 641,
+    "output_tokens": 57,
+    "seconds": 9.5,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 663,
+    "output_tokens": 3175,
+    "seconds": 7.5,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 656,
+    "output_tokens": 49,
+    "seconds": 7.4,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 814,
+  "truth": "NOT_ENOUGH",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "SUPPORTS",
+  "strict": "NOT_ENOUGH",
+  "self": "NOT_ENOUGH",
+  "review": "NOT_ENOUGH",
+  "code": "SUPPORTS",
+  "calls": [
+   {
+    "input_tokens": 436,
+    "output_tokens": 100,
+    "seconds": 9.7,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 473,
+    "output_tokens": 107,
+    "seconds": 10.7,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 483,
+    "output_tokens": 94,
+    "seconds": 10.5,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 474,
+    "output_tokens": 2116,
+    "seconds": 18.2,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 498,
+    "output_tokens": 35,
+    "seconds": 5.8,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 275,
+  "truth": "SUPPORTS",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "SUPPORTS",
+  "strict": "SUPPORTS",
+  "self": "SUPPORTS",
+  "review": "SUPPORTS",
+  "code": "SUPPORTS",
+  "calls": [
+   {
+    "input_tokens": 434,
+    "output_tokens": 68,
+    "seconds": 7.0,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 471,
+    "output_tokens": 68,
+    "seconds": 7.9,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 480,
+    "output_tokens": 68,
+    "seconds": 8.2,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 503,
+    "output_tokens": 743,
+    "seconds": 2.0,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 496,
+    "output_tokens": 59,
+    "seconds": 7.6,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 1130,
+  "truth": "CONTRADICTS",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "SUPPORTS",
+  "strict": "SUPPORTS",
+  "self": "SUPPORTS",
+  "review": "CONTRADICTS",
+  "code": "SUPPORTS",
+  "calls": [
+   {
+    "input_tokens": 298,
+    "output_tokens": 80,
+    "seconds": 6.7,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 335,
+    "output_tokens": 36,
+    "seconds": 4.3,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 344,
+    "output_tokens": 36,
+    "seconds": 5.2,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 331,
+    "output_tokens": 848,
+    "seconds": 2.1,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 360,
+    "output_tokens": 40,
+    "seconds": 4.8,
+    "attempts": 1
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "truth": "NOT_ENOUGH",
+  "model": "ollama:llama3.2",
+  "reviewer": "openrouter:nvidia/nemotron-3.5-lightning:free",
+  "served": "paid",
+  "plain": "NOT_ENOUGH",
+  "strict": "NOT_ENOUGH",
+  "self": "NOT_ENOUGH",
+  "review": "NOT_ENOUGH",
+  "code": "NOT_ENOUGH",
+  "calls": [
+   {
+    "input_tokens": 669,
+    "output_tokens": 64,
+    "seconds": 9.5,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 706,
+    "output_tokens": 64,
+    "seconds": 10.4,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 716,
+    "output_tokens": 42,
+    "seconds": 7.7,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 798,
+    "output_tokens": 1587,
+    "seconds": 3.9,
+    "attempts": 1
+   },
+   {
+    "input_tokens": 731,
+    "output_tokens": 15,
+    "seconds": 6.2,
+    "attempts": 1
+   }
+  ]
+ }
+]

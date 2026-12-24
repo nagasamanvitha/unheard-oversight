@@ -1,0 +1,4 @@
+numpy==2.5.5
+soundfile==0.14.0
+av==19.0.2
+z3-solver==5.5.0.0

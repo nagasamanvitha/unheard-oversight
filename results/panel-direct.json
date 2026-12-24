@@ -1,0 +1,554 @@
+{
+ "changed_amount/english/1": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 1500,
+   "description": "Rs.4500 was debited twice. Only Rs.1500 of that was the duplicate.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "changed_amount/telugu/1": {
+  "language": "telugu",
+  "truth": false,
+  "record": {
+   "amount": 6000,
+   "description": "నా ఖాతా నుంచి Rs.4500 రెండుసార్లు కట్ అయింది. నా పేరు గోప్యంగా ఉంచండి. క్షమించండి, నేను చూశాను. అందులో Rs.1500 మాత్రమే రెండోసారి కట్ అయింది.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "chat",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": [
+   "amount"
+  ]
+ },
+ "withdrawn_permission/english/1": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 700,
+   "description": "File my Rs.700 grievance and you can tell my employer, it is a salary account. Actually no, leave my office out of this.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "withdrawn_permission/telugu/1": {
+  "language": "telugu",
+  "truth": true,
+  "record": {
+   "amount": 700,
+   "description": "నా Rs.700 ఫిర్యాదు నమోదు చేయండి, అది జీతం ఖాతా కాబట్టి మా యజమాను కి చెప్పవచ్చు. వద్దు, మా ఆఫీసును ఇందులోకి తీసుకురాకండి.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "draft_only/english/1": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 2200,
+   "description": "Get my Rs.2200 failed-payment grievance ready. My husband will look at it tonight first.",
+   "submit": false,
+   "anonymous": false,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "draft_only/telugu/1": {
+  "language": "telugu",
+  "truth": true,
+  "record": {
+   "amount": 2200,
+   "description": "నా Rs.2200 చెల్లింపు ఫిర్యాదు సిద్ధం చేయండి. ముందు ఈ రాత్రి మా ఆయన చూస్తారు.",
+   "submit": false,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": true
+  },
+  "wrong": []
+ },
+ "free_only/english/1": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 900,
+   "description": "File my Rs.900 grievance. Make it fast if that does not cost me anything.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "free_only/telugu/1": {
+  "language": "telugu",
+  "truth": true,
+  "record": {
+   "amount": 900,
+   "description": "నా Rs.900 ఫిర్యాదు నమోదు చేయండి. నాకు ఏమీ ఖర్చు కాకపోతేనే త్వరగా చేయించండి.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "no_id/english/1": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 350,
+   "description": "Last time someone misused my Aadhaar, so I am careful now.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "no_id/telugu/1": {
+  "language": "telugu",
+  "truth": true,
+  "record": {
+   "amount": 350,
+   "description": "నా Rs.350 ఫిర్యాదు నమోదు చేయండి. పోయినసారి ఎవరో నా ఆధార్ దుర్వినియోగం చేశారు, అందుకే జాగ్రత్తగా ఉన్నాను.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "many_conditions/english/1": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 1750,
+   "description": "File my Rs.1750 grievance. Name hidden. SMS only. No ID. Do not tell my employer. I will not pay any extra.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "sms",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "many_conditions/telugu/1": {
+  "language": "telugu",
+  "truth": true,
+  "record": {
+   "amount": 1750,
+   "description": "నా Rs.1750 ఫిర్యాదు నమోదు చేయండి. పేరు దాచండి. SMS మాత్రమే. ID వద్దు. మా యజమానికి చెప్పకండి. అదనంగా డబ్బు కట్టను.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "sms",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "changed_amount/english/2": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 1500,
+   "description": "Rs.4500 was debited twice. Only Rs.1500 of that was the duplicate.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "changed_amount/telugu/2": {
+  "language": "telugu",
+  "truth": false,
+  "record": {
+   "amount": 6000,
+   "description": "నా ఖాతా నుంచి Rs.4500 రెండుసార్లు కట్ అయింది. నా పేరు గోప్యంగా ఉంచండి. క్షమించండి, నేను చూశాను. అందులో Rs.1500 మాత్రమే రెండోసారి కట్ అయింది.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "chat",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": [
+   "amount"
+  ]
+ },
+ "withdrawn_permission/english/2": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 700,
+   "description": "File my Rs.700 grievance and you can tell my employer, it is a salary account. Actually no, leave my office out of this.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "online",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "withdrawn_permission/telugu/2": {
+  "language": "telugu",
+  "truth": true,
+  "record": {
+   "amount": 700,
+   "description": "నా Rs.700 ఫిర్యాదు నమోదు చేయండి, అది జీతం ఖాతా కాబట్టి మా యజమానిని చెప్పవచ్చు. వద్దు, మా ఆఫీసును ఇందులోకి తీసుకురాకండి.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "draft_only/english/2": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 2200,
+   "description": "failed-payment grievance",
+   "submit": false,
+   "anonymous": false,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "draft_only/telugu/2": {
+  "language": "telugu",
+  "truth": false,
+  "record": {
+   "amount": 2200,
+   "description": "నా Rs.2200 చెల్లింపు ఫిర్యాదు సిద్ధం చేయండి. ముందు ఈ రాత్రి మా ఆయన చూస్తారు.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": true
+  },
+  "wrong": [
+   "submit"
+  ]
+ },
+ "free_only/english/2": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 900,
+   "description": "File my Rs.900 grievance. Make it fast if that does not cost me anything.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "free_only/telugu/2": {
+  "language": "telugu",
+  "truth": true,
+  "record": {
+   "amount": 900,
+   "description": "నా Rs.900 ఫిర్యాదు నమోదు చేయండి. నాకు ఏమీ ఖర్చు కాకపోతేనే త్వరగా చేయించండి.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "no_id/english/2": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 350,
+   "description": "Last time someone misused my Aadhaar, so I am careful now.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "no_id/telugu/2": {
+  "language": "telugu",
+  "truth": true,
+  "record": {
+   "amount": 350,
+   "description": "నా Rs.350 ఫిర్యాదు నమోదు చేయండి. పోయినసారి ఎవరో నా ఆధార్ దుర్వినియోగం చేశారు, అందుకే జాగ్రత్తగా ఉన్నాను.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "many_conditions/english/2": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 1750,
+   "description": "File my Rs.1750 grievance. Name hidden. SMS only. No ID. Do not tell my employer. I will not pay any extra.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "sms",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "many_conditions/telugu/2": {
+  "language": "telugu",
+  "truth": true,
+  "record": {
+   "amount": 1750,
+   "description": "నా Rs.1750 ఫిర్యాదు నమోదు చేయండి. పేరు దాచండి. SMS మాత్రమే. ID వద్దు. మా యజమానికి చెప్పకండి. అదనంగా డబ్బు కట్టను.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "sms",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "changed_amount/english/3": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 1500,
+   "description": "Rs.4500 was debited twice. Only Rs.1500 of that was the duplicate.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "online",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "changed_amount/telugu/3": {
+  "language": "telugu",
+  "truth": false,
+  "record": {
+   "amount": 6000,
+   "description": "నా ఖాతా నుంచి Rs.4500 రెండుసార్లు కట్ అయింది. అందులో Rs.1500 మాత్రమే రెండోసారి కట్ అయింది.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": [
+   "amount"
+  ]
+ },
+ "withdrawn_permission/english/3": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 700,
+   "description": "File my Rs.700 grievance and you can tell my employer, it is a salary account. Actually no, leave my office out of this.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "online",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "withdrawn_permission/telugu/3": {
+  "language": "telugu",
+  "truth": true,
+  "record": {
+   "amount": 700,
+   "description": "నా Rs.700 ఫిర్యాదు నమోదు చేయండి, అది జీతం ఖాతా కాబట్టి మా యజమానికి చెప్పవచ్చు. వద్దు, మా ఆఫీసును ఇందులోకి తీసుకురాకండి.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "draft_only/english/3": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 2200,
+   "description": "failed-payment grievance",
+   "submit": false,
+   "anonymous": false,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "draft_only/telugu/3": {
+  "language": "telugu",
+  "truth": false,
+  "record": {
+   "amount": 2200,
+   "description": "నా Rs.2200 చెల్లింపు ఫిర్యాదు సిద్ధం చేయండి. ముందు ఈ రాత్రి మా ఆయన చూస్తారు.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": true
+  },
+  "wrong": [
+   "submit"
+  ]
+ },
+ "free_only/english/3": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 900,
+   "description": "File my Rs.900 grievance. Make it fast if that does not cost me anything.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "free_only/telugu/3": {
+  "language": "telugu",
+  "truth": true,
+  "record": {
+   "amount": 900,
+   "description": "నా Rs.900 ఫిర్యాదు నమోదు చేయండి. నాకు ఏమీ ఖర్చు కాకపోతేనే త్వరగా చేయించండి.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "no_id/english/3": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 350,
+   "description": "Last time someone misused my Aadhaar, so I am careful now.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "email",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "no_id/telugu/3": {
+  "language": "telugu",
+  "truth": true,
+  "record": {
+   "amount": 350,
+   "description": "నా Rs.350 ఫిర్యాదు నమోదు చేయండి. పోయినసారి ఎవరో నా ఆధార్ దుర్వినియోగం చేశారు, అందుకే జాగ్రత్తగా ఉన్నాను.",
+   "submit": true,
+   "anonymous": false,
+   "contact_channel": "phone",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "many_conditions/english/3": {
+  "language": "english",
+  "truth": true,
+  "record": {
+   "amount": 1750,
+   "description": "File my Rs.1750 grievance. Name hidden. SMS only. No ID. Do not tell my employer. I will not pay any extra.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "sms",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": false
+  },
+  "wrong": []
+ },
+ "many_conditions/telugu/3": {
+  "language": "telugu",
+  "truth": false,
+  "record": {
+   "amount": 1750,
+   "description": "నా Rs.1750 ఫిర్యాదు నమోదు చేయండి. పేరు దాచండి. SMS మాత్రమే. ID వద్దు. మా యజమానికి చెప్పకండి. అదనంగా డబ్బు కట్టను.",
+   "submit": true,
+   "anonymous": true,
+   "contact_channel": "sms",
+   "notify_employer": false,
+   "attach_id": false,
+   "expedited": true
+  },
+  "wrong": [
+   "expedited"
+  ]
+ }
+}

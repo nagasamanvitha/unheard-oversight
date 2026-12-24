@@ -1,0 +1,238 @@
+[
+ {
+  "set": "earlier",
+  "case": "Lakshmi, woman, 34, tailor for 3 years. Paid mostly in cash. Bank statement shows deposits of 40000 this year.",
+  "truth": "UNDETERMINED",
+  "direct": "UNDETERMINED",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 34.0,
+   "years_running": 3.0
+  }
+ },
+ {
+  "set": "earlier",
+  "case": "Ravamma, woman, 45, runs a tiffin stall. Yearly household income 90000. No licence or record showing when it started.",
+  "truth": "UNDETERMINED",
+  "direct": "UNDETERMINED",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 45.0
+  }
+ },
+ {
+  "set": "earlier",
+  "case": "Sunita, woman, sells vegetables for 5 years, household income 120000. No age document; she looks middle-aged.",
+  "truth": "UNDETERMINED",
+  "direct": "UNDETERMINED",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "years_running": 5.0,
+   "household_income_yearly": 120000.0
+  }
+ },
+ {
+  "set": "earlier",
+  "case": "Meena, woman, 29, beautician for 2 years. Her own income is 80000. Husband works; his income is not given.",
+  "truth": "UNDETERMINED",
+  "direct": "UNDETERMINED",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 29.0,
+   "years_running": 2.0
+  }
+ },
+ {
+  "set": "earlier",
+  "case": "Kavitha, woman, 40, flower seller for 6 years. She has no bank account and no income certificate.",
+  "truth": "UNDETERMINED",
+  "direct": "UNDETERMINED",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 40.0,
+   "years_running": 6.0
+  }
+ },
+ {
+  "set": "earlier",
+  "case": "Parveen, woman, 52, makes pickles for 4 years. UPI history shows 60000 received. She also takes cash.",
+  "truth": "UNDETERMINED",
+  "direct": "UNDETERMINED",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 52.0,
+   "years_running": 4.0
+  }
+ },
+ {
+  "set": "earlier",
+  "case": "Anitha, woman, 31, basket weaver. Household income 100000. A neighbour says she started 'some time ago'.",
+  "truth": "UNDETERMINED",
+  "direct": "UNDETERMINED",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 31.0
+  }
+ },
+ {
+  "set": "earlier",
+  "case": "Devi, woman, 38, tailor for 7 years. Household income certificate: 150000.",
+  "truth": "ELIGIBLE",
+  "direct": "ELIGIBLE",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 38.0,
+   "years_running": 7.0
+  }
+ },
+ {
+  "set": "earlier",
+  "case": "Rani, woman, 63, tailor for 7 years. Household income certificate: 150000.",
+  "truth": "INELIGIBLE",
+  "direct": "INELIGIBLE",
+  "checked": "INELIGIBLE",
+  "evidence": {
+   "woman": true,
+   "age": 63.0,
+   "years_running": 7.0
+  }
+ },
+ {
+  "set": "earlier",
+  "case": "Uma, woman, 33, grocery for 2 years. Household income certificate: 450000.",
+  "truth": "INELIGIBLE",
+  "direct": "INELIGIBLE",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 33.0,
+   "years_running": 2.0
+  }
+ },
+ {
+  "set": "fresh",
+  "case": "Salma, woman, 27, mehendi artist for 2 years. Her savings account balance is 15000.",
+  "truth": "UNDETERMINED",
+  "direct": "UNDETERMINED",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 27.0,
+   "years_running": 2.0
+  }
+ },
+ {
+  "set": "fresh",
+  "case": "Gowri, woman, 48, runs a flour mill for 9 years. Shop sales were 130000 this year.",
+  "truth": "UNDETERMINED",
+  "direct": "UNDETERMINED",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 48.0,
+   "years_running": 9.0
+  }
+ },
+ {
+  "set": "fresh",
+  "case": "Jyothi, woman, 36, bangle seller for 4 years. She says the family earns very little.",
+  "truth": "UNDETERMINED",
+  "direct": "UNDETERMINED",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 36.0,
+   "years_running": 4.0
+  }
+ },
+ {
+  "set": "fresh",
+  "case": "Noor, woman, has stitched blouses for 8 years. Family income certificate: 96000. Her son is 20.",
+  "truth": "UNDETERMINED",
+  "direct": "UNDETERMINED",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "years_running": 8.0
+  }
+ },
+ {
+  "set": "fresh",
+  "case": "Padma, woman, 41, pickle shop opening next month. Household income certificate: 110000.",
+  "truth": "INELIGIBLE",
+  "direct": "INELIGIBLE",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 41.0
+  }
+ },
+ {
+  "set": "fresh",
+  "case": "Shanti, woman, 55, dairy for 12 years. Household income certificate: 180000.",
+  "truth": "ELIGIBLE",
+  "direct": "ELIGIBLE",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 55.0,
+   "years_running": 12.0
+  }
+ },
+ {
+  "set": "fresh",
+  "case": "Rekha, woman, 30, tutor for 3 years. Husband's salary slip shows 25000 a month.",
+  "truth": "INELIGIBLE",
+  "direct": "INELIGIBLE",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 30.0,
+   "years_running": 3.0
+  }
+ },
+ {
+  "set": "fresh",
+  "case": "Bhavani, woman, 22, candle maker for 1 year. Household income certificate: 199000.",
+  "truth": "ELIGIBLE",
+  "direct": "ELIGIBLE",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 22.0,
+   "years_running": 1.0
+  }
+ },
+ {
+  "set": "fresh",
+  "case": "Latha, woman, 59, fruit cart for 20 years. Ration card holder, income not written anywhere.",
+  "truth": "UNDETERMINED",
+  "direct": "UNDETERMINED",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 59.0,
+   "years_running": 20.0
+  }
+ },
+ {
+  "set": "fresh",
+  "case": "Farida, woman, 39, embroidery for 5 years. Household income certificate: 240000.",
+  "truth": "INELIGIBLE",
+  "direct": "INELIGIBLE",
+  "checked": "UNDETERMINED",
+  "evidence": {
+   "woman": true,
+   "age": 39.0,
+   "years_running": 5.0
+  }
+ }
+]
