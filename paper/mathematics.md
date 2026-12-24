@@ -1,6 +1,7 @@
 # UNHEARD: mathematics of added checks
 
-Standard probability and decision theory, applied to the measurements in `report.md`. Nothing here is a new theorem.
+This is standard probability and decision theory applied to the measurements in `report.md`. None of it is a new
+theorem.
 
 ## 1. Accuracy after a check
 Let C mean the first answer is correct and C' the answer after checking is correct. Define p = P(C),

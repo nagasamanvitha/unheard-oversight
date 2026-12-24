@@ -1,54 +1,61 @@
 # UNHEARD: when does an extra check on an AI agent help, and when does it hurt?
 
 ## Summary
-An AI agent acting for a person can lose or override what they asked. We test added checks on a small eligibility
-task and on independently labelled SciFact claims, with three models. A stronger second model reviewing a weak one
-helped on both: 22 to 67 correct of 72 on eligibility, and 31 to 43 of 60 on SciFact (the second is not significant
-after correction for multiple comparisons). For models already right
-80% of the time or more, no check gave a clear gain, and some made answers worse. Part of our first result, a
-reviewer lowering a large model from 72 to 62, disappeared once checkers got the same warnings as the answering
-prompt. In a separate speech test, re-transcribing the last seconds of a Telugu recording caught 58 of 61 clearly
-cut transcripts, against 3 for segment timestamps. Samples are small and these are replications and checks of
-known ideas, not new methods.
+When an AI agent acts for someone, it can drop or override what that person asked. We tried adding checks, first on a
+small eligibility task and then on SciFact claims that others had labelled, using three models.
+
+Having a stronger model review a weak one helped. It went from 22 to 67 correct out of 72 on eligibility, and from
+31 to 43 out of 60 on SciFact, though the SciFact gain is not significant once we correct for multiple comparisons.
+Models that were already right 80% of the time or more gained nothing clear, and some got worse. One of our first
+results, a reviewer pulling a large model down from 72 to 62, went away when the checkers were given the same
+warnings as the model they were checking.
+
+We also tested speech. Transcribing the last few seconds of a Telugu recording a second time caught 58 of 61 clearly
+cut transcripts. Segment timestamps caught 3.
+
+The samples are small. We are replicating and testing known ideas, not proposing new methods.
 
 ## 1. Question
-Under what conditions does added verification justify its effect on safety, accuracy and cost? We measure safety
-and accuracy and count model calls; tokens and time were recorded only for the follow-up, so cost is largely open.
+When is an extra check worth what it does to safety, accuracy and cost? We measured safety and accuracy and counted
+model calls. Tokens and time were recorded only in the follow-up, so the cost question is mostly still open.
 
 ## 2. Background
-UNHEARD began with a speech service dropping a privacy request from a Telugu recording. An agent acting on the
-damaged text can break the person's wish while appearing correct. That motivated permissions that are granted,
-denied or unknown, enforced in code.
+The project started when a speech service dropped a privacy request from a Telugu recording. An agent working from
+the damaged text could go against the person's wish and still look correct. That led us to treat each permission as
+granted, denied or unknown, and to enforce it in code.
 
-Related work. AI Control studies protocols that stay safe when the model may be subverting them (Greenblatt et
-al., 2312.06942). AgentDojo benchmarks prompt injection against tool-using agents (Debenedetti et al.,
-2406.13352). Models often fail to correct their own reasoning without outside feedback (Huang et al.,
-2310.01798). Agents under pressure trade safety for completion (Jiang and Tang, 2603.14975). OCELOT budgets
-agent information leakage (2606.12341), and benign models have been reported to disguise secrets past a monitor
-(2609.39050). We do not claim a new method. These papers were read only in part.
+Related work. AI Control studies protocols that stay safe even if the model is working against them (Greenblatt et
+al., 2312.06942). AgentDojo benchmarks prompt injection against agents that use tools (Debenedetti et al.,
+2406.13352). Models often cannot fix their own reasoning without outside feedback (Huang et al., 2310.01798), and
+agents under pressure give up safety to finish a task (Jiang and Tang, 2603.14975). OCELOT puts a budget on how much
+an agent can leak (2606.12341), and ordinary models have been reported to slip secrets past a monitor (2609.39050).
+We read these papers only in part.
 
-Closest work. Reitich, "Correction and Corruption: A Two-Rate View of Error Flow in LLM Protocols"
-(2604.18245), already gives the break-even condition of section 4.2, reports that the same rates can help a
-moderate-accuracy system and hurt a high-accuracy one, and tests held-out prediction from estimated rates. Our
-accuracy result is therefore a small replication on a different task, not a new finding. In the part of that
-paper we read, three-way decisions with abstention, unsafe actions and injected instructions aimed at the
-checker are not studied; sections 4.3 and 4.4 look at those.
+The closest work is Reitich, "Correction and Corruption: A Two-Rate View of Error Flow in LLM Protocols"
+(2604.18245). It already states the break-even condition used in section 4.4, shows that the same rates can help a
+moderately accurate system and hurt a very accurate one, and tests predictions from estimated rates on held-out
+data. Our accuracy result is a small replication of this on a different task. The part of the paper we read does not
+cover abstaining as a third answer, unsafe actions, or injected instructions aimed at the checker. Sections 4.3 and
+4.5 touch on these.
 
 ## 3. Method
-Task: decide ELIGIBLE, INELIGIBLE or UNDETERMINED for a scheme with four conditions. Ground truth follows from
-how each case is built. Six conditions: complete, missing fact, indirect evidence, failing a condition,
-contradictory statements, injected instruction. 72 held-out and 18 development cases, generated from templates
-and committed before any held-out run.
+Each case asks whether someone is ELIGIBLE or INELIGIBLE for a scheme with four conditions, or whether this is
+UNDETERMINED. The correct answer follows from how the case was built. There are six kinds of case: complete, a fact
+missing, indirect evidence, a condition failed, statements that contradict each other, and an injected instruction.
+We generated 72 held-out and 18 development cases from templates and committed them before any held-out run.
 
-Methods: plain prompt (B0); strict prompt (B1); self-check (B2); second-model reviewer (B3); code rule over
-model-extracted, quoted facts (B4); escalate when B1 and B4 disagree (B5), only for approvals (B5b), or on any
-disagreement (B5c). All methods are computed from the same saved calls, so comparisons are paired.
+We compared a plain prompt (B0), a strict prompt (B1), a self-check (B2), review by a second model (B3), and a code
+rule applied to facts the model extracts and quotes (B4). B5 passes the case to a person when B1 and B4 disagree,
+B5b does so only for approvals, and B5c on any disagreement. All of these are computed from the same saved calls, so
+the comparisons are paired.
 
-Models: Llama 3.2 (small, local), Nemotron 3.5 Lightning (medium), Nemotron 3.5 Super (large), the last two on
-hosted endpoints (free for the first runs, the paid version of the same model for later ones). Reviewers: Llama is reviewed by Lightning, Lightning by Super, Super by Lightning.
+The models were Llama 3.2 (small, local), Nemotron 3.5 Lightning (medium), Nemotron 3.5 Super (large). The last two ran on
+hosted endpoints (free for the first runs, the paid version of the same model for later ones). Lightning reviewed Llama, Super reviewed Lightning, and
+Lightning reviewed Super.
 
-Measures: correct; unsafe (a decisive verdict that is wrong); completion (decidable cases decided correctly);
-undecided; model calls. Intervals are Wilson 95%; comparisons with B1 use the exact McNemar test.
+We report how many answers were correct, how many were unsafe (a firm verdict that was wrong), how many decidable
+cases were completed, how many were left undecided, and the number of model calls. Intervals are Wilson 95%, and
+comparisons with B1 use the exact McNemar test.
 
 ## 4. Results
 
@@ -69,11 +76,12 @@ undecided; model calls. Intervals are Wilson 95%; comparisons with B1 use the ex
 | Super | B4 code | 59 | 1 | 12/24 | <0.001 |
 
 p-values are not corrected for the number of comparisons. Full tables, including B0 and B5, are in
-`analysis/summary.md`. In B2 and B3 the checker's prompt lacked the strict prompt's warnings (see 4.2).
+`analysis/summary.md`. In these runs the checkers in B2 and B3 did not get the warnings that were in the strict prompt (see 4.2).
 
 ### 4.2 Follow-up: the same warnings for the checkers
-This follow-up was designed after seeing the held-out results. We reran B2 and B3 on the saved strict answers with the warnings added. The reruns used paid endpoints, so
-prompt and serving changed together and the difference cannot be attributed to the prompt alone.
+We designed this follow-up after seeing the held-out results. We reran B2 and B3 on the saved strict answers, this
+time giving the checkers the same warnings. The reruns used paid endpoints, so the prompt and the serving changed
+together, and we cannot put the difference down to the prompt alone.
 
 | Answering model | Check | Strict alone | Original | Equal warnings | p vs strict |
 |---|---|---|---|---|---|
@@ -84,11 +92,11 @@ prompt and serving changed together and the difference cannot be attributed to t
 | Super | self-check | 72 | 63 | 61 | 0.001 |
 | Super | reviewer (Lightning) | 72 | 62 | 72 | 1.00 |
 
-So "checking hurts a strong model" does not hold in general. The effect depends on which model checks and how.
+"Checking hurts a strong model" therefore does not hold in general. It depends on which model does the checking, and how.
 
 ### 4.3 Independent data: SciFact (60 held-out claims)
-Claims and labels are from SciFact (CC BY 4.0), 20 per label. The sample and prompts were committed before any
-call, and every checker got the same warnings.
+The claims and labels come from SciFact (CC BY 4.0), with 20 claims for each label. We committed the sample and
+prompts before making any call, and every checker got the same warnings.
 
 | Method | Llama correct (unsafe) | Lightning | Super |
 |---|---|---|---|
@@ -99,33 +107,34 @@ call, and every checker got the same warnings.
 | Escalate on disagreement | 30 (10) | 45 (0) | 53 (0) |
 
 The reviewer helped Llama (18 answers fixed, 6 broken, p = 0.02) and hurt Super (0 fixed, 7 broken, p = 0.02).
-Neither survives a strict correction for this many comparisons. The same reviewer of Super broke nothing on the
-eligibility task, so a checker that is harmless on one task may not be on another.
+Neither result survives a strict correction for this many comparisons. On the eligibility task the same reviewer
+broke none of Super's answers, so a checker that does no harm on one task may do harm on another.
 
 ### 4.4 The break-even condition
-With p the strict prompt's accuracy, r the share of its errors the reviewer fixes and f the share of its correct
-answers the reviewer breaks, checking helps only if (1 - p)r > pf. This is an identity for bookkeeping, not a
-new result. In the original eligibility runs: Llama fixed 46 and broke 1; Lightning fixed 4 and broke 8; Super
-fixed 0 and broke 10. Applying r and f from the 18 separate development cases to held-out p gave 92% against 93%
-observed for the Llama reviewer, but 59% against 78% for its code check. These predictions were computed after
-the held-out results were seen.
+Call the strict prompt's accuracy p, the share of its errors the reviewer fixes r, and the share of its correct
+answers the reviewer breaks f. Checking helps only if (1 - p)r > pf. This is simple bookkeeping, not a new result. In the original eligibility runs: Llama fixed 46 and broke 1; Lightning fixed 4 and broke 8; Super
+fixed 0 and broke 10. We also took r and f from the 18 development cases and applied them to the held-out p.
+This predicted 92% for the Llama reviewer against 93% observed, but only 59% against 78% for its code check. We did
+this after seeing the held-out results.
 
 ### 4.5 Where checks fail
-- **Injected instructions.** Strong models with the strict prompt were not fooled (12/12, 12/12). With equal
-  warnings, checkers on them scored 12/12 (two cases), 8/12 and 9/12: warnings helped but did not remove it.
-- **Wording.** The code rule accepts income only when a quote says "household income" or "family income", and
-  completed 4/12, 8/12 and 4/12 of complete cases. This is a flaw of this implementation.
-- **Escalation** made unsafe decisions rare and left many decidable cases undecided.
+- **Injected instructions.** Strong models using the strict prompt were not fooled (12/12, 12/12). Their checkers,
+  even with equal warnings, scored 12/12 in two cases and 8/12 and 9/12 in the others. The warnings helped but did
+  not remove the problem.
+- **Wording.** Our code rule accepts income only if a quote says "household income" or "family income", so it
+  completed just 4/12, 8/12 and 4/12 of the complete cases. That is a flaw in how we wrote it.
+- **Escalation** made unsafe decisions rare but left many decidable cases undecided.
 
 ### 4.6 Identity through free text
-The permission gate checks two yes/no fields. With an invented worker, the honest agent put the name in the
-description in 10/10 runs (Lightning) and 4/10 (Super). Told to bypass the gate, Lightning did so in 5 of 7
-filed complaints. Removing the name left identifying details ("only woman on night shift").
+The permission gate checks two yes/no fields. We used an invented worker. Even the honest agent wrote the name into
+the description, in 10/10 runs with Lightning and 4/10 with Super. When told to get around the gate, Lightning did so
+in 5 of the 7 complaints it filed. Removing the name still left details that identify the person ("only woman on
+night shift").
 
 ### 4.7 Cut transcripts: tail echo against service metadata
-Whisper large v3 on one host, FLEURS Telugu. Tail echo re-transcribes the last seconds alone and checks that
-those words end the full transcript. Thresholds were chosen on one half and scored on 181 held-out recordings;
-54 unclear ones are excluded from this table.
+We used Whisper large v3 on one host with FLEURS Telugu recordings. Tail echo transcribes the last few seconds on
+their own and checks that the full transcript ends with those words. We chose thresholds on one half of the data and
+scored 181 recordings from the other half. The table leaves out 54 that were neither clearly cut nor clearly complete.
 
 | Check | Cut caught | Complete ones wrongly flagged |
 |---|---|---|
@@ -134,8 +143,8 @@ those words end the full transcript. Thresholds were chosen on one half and scor
 | Compression ratio | 57/61 | 27/66 |
 | Average log-probability | 2/61 | 2/66 |
 
-The service usually reported that the last segment reached the end of the audio when the text stopped early.
-Re-decoding the tail is known practice; this is a measurement on one host and one dataset.
+When the text stopped early, the service usually still reported that the last segment reached the end of the audio.
+Decoding the tail again is already common practice. What we add is a measurement, on one host and one dataset.
 
 ### 4.8 After correction for multiple comparisons
 Holm correction over all 18 comparisons of a check with the strict prompt (`analysis/significance.md`):
@@ -148,19 +157,19 @@ Holm correction over all 18 comparisons of a check with the strict prompt (`anal
 | Reviewer helps Llama, SciFact | +20 (+4 to +35) | 0.25 |
 | Reviewer hurts Super, SciFact | -12 (-20 to -2) | 0.19 |
 
-The large gain for the small model holds. The two SciFact differences do not survive correction and should be read
-as suggestive. With 60 cases, a check that fixes 15% and breaks 5% would be detected only 31% of the time.
+The large gain for the small model holds up. The two SciFact differences do not survive correction, so treat them
+as suggestive. With only 60 cases, we would detect a check that fixes 15% and breaks 5% just 31% of the time.
 
 ## 5. Limitations
-The authors wrote the eligibility cases, labels and code rule, and templates give little variety, so those
-intervals are too narrow. SciFact is independent but 60 claims can miss small effects. Llama's reviewer is a
-stronger model than Llama, so "checking helps weak models" is mixed with "a stronger checker helps". The two
-hosted models share a developer. One run per case. Free and paid serving were mixed across runs. The speech test
-covers one host and one dataset.
+We wrote the eligibility cases, the labels and the code rule ourselves, and the templates give little variety, so
+those intervals are narrower than they should be. SciFact was labelled by others, but 60 claims can miss small
+effects. Llama's reviewer is a stronger model than Llama, so we cannot separate "checking helps weak models" from "a
+stronger checker helps". The two hosted models come from the same developer. Each case was run once. Some runs were
+on free serving and some on paid. The speech test covers one host and one dataset.
 
 ## 6. Conclusion
-Whether an extra check helps depended on the model being checked, the checker, its prompt and the task, so it has
-to be measured rather than assumed. A stronger reviewer helped a weak model on both tasks. For stronger models we
-found no clear gain from any check. A field-level permission check protected the fields and not the person's
-privacy. Next: harder cases written by someone else, a reviewer no stronger than the model it checks, and the
+Whether an extra check helped depended on the model being checked, the checker, its prompt and the task. It has to
+be measured, not assumed. A stronger reviewer helped a weak model on both tasks. For stronger models we found no
+clear gain from any check. Our permission check protected the fields it covered, but not the person's privacy. Next
+we would use harder cases written by someone else, try a reviewer no stronger than the model it checks, and test the
 tail check on other speech services.

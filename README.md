@@ -1,7 +1,7 @@
 # UNHEARD: when does an extra check on an AI agent help?
 
-An AI system acting for a person can lose or override what they asked, while appearing to succeed. This repository
-measures two safeguards: detecting instructions silently cut off in speech-to-text, and checking a model's answers.
+An AI system acting for you can drop or override what you asked and still look like it succeeded. This repository
+tests two safeguards: catching instructions that speech-to-text silently cuts off, and checking a model's answers.
 
 ## Results
 | Finding | Measurement |
@@ -11,7 +11,8 @@ measures two safeguards: detecting instructions silently cut off in speech-to-te
 | Added checks can hurt stronger models, depending on checker and task | eligibility self-check: 72/72 to 61/72; SciFact reviewer: 54/60 to 47/60 (does not survive correction) |
 | Field permissions do not protect identity in free text | name written into the description in 10/10 and 4/10 runs |
 
-Small samples, mostly scenarios written for this project; these are measurements of known ideas, not new methods.
+The samples are small and most scenarios were written for this project. These are measurements of known ideas, not
+new methods.
 
 ## Read
 - [Report](paper/report.pdf)

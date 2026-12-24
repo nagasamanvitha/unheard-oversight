@@ -1,8 +1,9 @@
 # UNHEARD: technical document
 
 ## Scope
-Two questions: can a silently damaged instruction be detected, and when does an added check on an AI agent's
-answer help? Results are in `paper/report.md`, formulas in `paper/mathematics.md`.
+This project asks two things. Can we tell when an instruction has been silently damaged? And when does an extra
+check on an AI agent's answer actually help? Results are in `paper/report.md` and the formulas in
+`paper/mathematics.md`.
 
 ## Components
 | Part | Files |
@@ -27,7 +28,7 @@ answer help? Results are in `paper/report.md`, formulas in `paper/mathematics.md
 | B4 code check | the model extracts quoted facts, code applies the rule |
 | B5, B5b, B5c | escalate when B1 and B4 disagree, for approvals only, or on any disagreement |
 
-Every method is computed from the same saved calls, so comparisons are paired.
+All methods are computed from the same saved calls, which makes the comparisons paired.
 
 ## Protocol and its limits
 - Eligibility cases and the SciFact sample were fixed before the corresponding held-out calls.
