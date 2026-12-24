@@ -3,7 +3,8 @@
 ## Summary
 An AI agent acting for a person can lose or override what they asked. We test added checks on a small eligibility
 task and on independently labelled SciFact claims, with three models. A stronger second model reviewing a weak one
-helped on both: 22 to 67 correct of 72 on eligibility, and 31 to 43 of 60 on SciFact. For models already right
+helped on both: 22 to 67 correct of 72 on eligibility, and 31 to 43 of 60 on SciFact (the second is not significant
+after correction for multiple comparisons). For models already right
 80% of the time or more, no check gave a clear gain, and some made answers worse. Part of our first result, a
 reviewer lowering a large model from 72 to 62, disappeared once checkers got the same warnings as the answering
 prompt. In a separate speech test, re-transcribing the last seconds of a Telugu recording caught 58 of 61 clearly
@@ -135,6 +136,20 @@ those words end the full transcript. Thresholds were chosen on one half and scor
 
 The service usually reported that the last segment reached the end of the audio when the text stopped early.
 Re-decoding the tail is known practice; this is a measurement on one host and one dataset.
+
+### 4.8 After correction for multiple comparisons
+Holm correction over all 18 comparisons of a check with the strict prompt (`analysis/significance.md`):
+
+| Finding | Gain, points (95% interval) | Holm p |
+|---|---|---|
+| Stronger reviewer helps Llama, eligibility | +62 (+48 to +73) | <0.001 |
+| Same, equal warnings | +67 (+53 to +76) | <0.001 |
+| Self-check hurts Super, eligibility, equal warnings | -15 (-24 to -6) | 0.02 |
+| Reviewer helps Llama, SciFact | +20 (+4 to +35) | 0.25 |
+| Reviewer hurts Super, SciFact | -12 (-20 to -2) | 0.19 |
+
+The large gain for the small model holds. The two SciFact differences do not survive correction and should be read
+as suggestive. With 60 cases, a check that fixes 15% and breaks 5% would be detected only 31% of the time.
 
 ## 5. Limitations
 The authors wrote the eligibility cases, labels and code rule, and templates give little variety, so those

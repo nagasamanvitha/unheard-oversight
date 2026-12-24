@@ -7,8 +7,8 @@ measures two safeguards: detecting instructions silently cut off in speech-to-te
 | Finding | Measurement |
 |---|---|
 | Re-transcribing the end of a recording finds cut Telugu transcripts that timestamps miss | 58/61 against 3/61; 1/66 false alarms; 54 unclear recordings excluded |
-| A stronger reviewer helps a small model | eligibility 22/72 to 67/72; SciFact 31/60 to 43/60 |
-| Added checks can hurt stronger models, depending on checker and task | SciFact: 54/60 to 47/60 with a second-model reviewer |
+| A stronger reviewer helps a small model | eligibility 22/72 to 67/72 (survives correction for 18 comparisons); SciFact 31/60 to 43/60 (does not) |
+| Added checks can hurt stronger models, depending on checker and task | eligibility self-check: 72/72 to 61/72; SciFact reviewer: 54/60 to 47/60 (does not survive correction) |
 | Field permissions do not protect identity in free text | name written into the description in 10/10 and 4/10 runs |
 
 Small samples, mostly scenarios written for this project; these are measurements of known ideas, not new methods.
@@ -17,6 +17,7 @@ Small samples, mostly scenarios written for this project; these are measurements
 - [Report](paper/report.pdf)
 - [Technical document](paper/technical.pdf)
 - [Mathematics](paper/mathematics.pdf)
+- [Significance and power](analysis/significance.md)
 - [Raw outputs](results/) and [analysis tables](analysis/summary.md)
 - [Earlier work and demo notes](REPORT.md)
 

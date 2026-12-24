@@ -63,3 +63,41 @@ The permission gate enforces a predicate on a set of fields F. Privacy is a prop
 free text T. If identity can be inferred from T, then "F is never violated" does not imply "identity is not
 disclosed". Removing exact names cannot close this, because a role such as "the only woman on night shift"
 identifies without a name. Sending no model-written text closes this channel, at the cost of the complaint's content.
+
+## 8. Which cases should be checked?
+This section is a derivation of a decision rule. The rule has not been implemented or tested here.
+
+For a case x let p(x), r(x) and f(x) be the rates of section 1 conditional on x, c the cost of a check measured in
+units of one correct answer, and a(x) in {0, 1} the decision to check. Let g(x) = (1 - p(x)) r(x) - p(x) f(x).
+The expected value of a policy is
+
+    V(a) = E[ p(x) ] + E[ a(x) (g(x) - c) ]
+
+The second term can be maximised separately for each x, so the best policy checks exactly when g(x) > c.
+
+**Selective checking is at least as good as either fixed policy.** Its extra value over never checking is
+E[max(g - c, 0)]. Since max(., 0) is convex, Jensen's inequality gives
+
+    E[ max(g - c, 0) ] >= max( E[g] - c, 0 )
+
+and the right side is the better of "always check" and "never check". Equality holds when g - c has the same sign
+for almost every case: then there is nothing to select.
+
+**Cost of estimating g.** Let the policy use an estimate gh with |gh(x) - g(x)| <= e. It decides differently from
+the best policy only if g - c and gh - c have opposite signs, which requires |g(x) - c| <= e. So the loss per case
+is at most e. The open empirical question is whether any estimate keeps e small on tasks it was not built on.
+
+## 9. Uncertainty of a gain, and many comparisons
+With b fixed and c broken among n paired cases, the gain is (b - c)/n with approximate variance
+(b + c - (b - c)^2 / n) / n^2. The tables add one pseudo-case to b and to c so that zero counts do not give a
+zero-width interval.
+
+With m comparisons, Holm's procedure sorts the p-values, multiplies the k-th smallest by m - k + 1 and takes a
+running maximum. It bounds the chance of any false finding at the chosen level without assuming independence.
+Results for all 18 comparisons are in `analysis/significance.md`.
+
+## 10. What these sample sizes can show
+Zero unsafe answers in n cases does not show a zero rate. An approximate 95% upper bound is 3/n: 5% for 60 cases
+and about 4% for 72. Exact power for McNemar's test (also in `analysis/significance.md`) shows that 60 cases
+detect a check that fixes 15% and breaks 5% only 31% of the time; 200 cases would detect it 88% of the time.
+So "no clear gain" here does not mean "no gain".

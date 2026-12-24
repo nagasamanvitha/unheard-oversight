@@ -47,6 +47,7 @@ Every method is computed from the same saved calls, so comparisons are paired.
     python -m unittest discover -v
     python datasets/generate.py
     python analysis/analyse.py
+    python analysis/significance.py
 
-The last three need no API key; `analyse.py` rebuilds the tables from saved calls. New model runs need
+The last four need no API key; `analyse.py` rebuilds the tables from saved calls. New model runs need
 `OPENROUTER_API_KEY` or a local Ollama. SciFact and FLEURS must be downloaded separately into `data/real/`.
