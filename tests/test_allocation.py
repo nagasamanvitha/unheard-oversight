@@ -2,14 +2,14 @@ import sys
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "allocation"))
-import oversight  # noqa: E402
-from real_data import allocate, rates, veto_value  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "research/adaptive-oversight"))
+import simulation  # noqa: E402
+from empirical_analysis import allocate, rates, veto_value  # noqa: E402
 
 
 class Allocation(unittest.TestCase):
     def test_note_invariants(self):
-        oversight.tests()
+        simulation.tests()
 
     def test_covariance_matches_cell_definition(self):
         rows = [{"wrong": True, "flag": False}, {"wrong": True, "flag": True},

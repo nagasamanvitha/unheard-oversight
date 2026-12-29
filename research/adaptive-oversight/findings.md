@@ -33,6 +33,6 @@ development cases per model. The case type is just the first answer, which carri
 reviews, not tokens or time. The decision rule is standard finite-horizon dynamic programming, not a new method.
 
 ## Run
-    python allocation/oversight.py --out allocation/results/synthetic   # synthetic experiment
-    python allocation/real_data.py                                      # rates and allocation on saved outputs
-    python allocation/uncertainty.py                                    # intervals, online rule, sweeps
+    python research/adaptive-oversight/simulation.py              # synthetic experiment
+    python research/adaptive-oversight/empirical_analysis.py      # rates and allocation on saved outputs
+    python research/adaptive-oversight/uncertainty.py             # intervals, online rule, sweeps

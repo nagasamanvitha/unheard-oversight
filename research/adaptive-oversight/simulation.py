@@ -1,5 +1,5 @@
 """Synthetic finite-horizon oversight allocation experiment. No LLM/API calls.
-Run: python oversight.py --episodes 50000 --seed 2718
+Run: python research/adaptive-oversight/simulation.py --episodes 50000 --seed 2718
 """
 import argparse, csv, json
 from pathlib import Path

@@ -1,13 +1,13 @@
 """Uncertainty of the allocation gains, the online budgeted rule, and synthetic sensitivity sweeps.
 
-    python allocation/uncertainty.py
+    python research/adaptive-oversight/uncertainty.py
 """
 import random
 
 import numpy as np
 
-import oversight as ov
-from real_data import MODELS, OUT, TASKS, U, allocate, estimate, load, veto_value
+import simulation as ov
+from empirical_analysis import MODELS, OUT, TASKS, U, allocate, estimate, load, veto_value
 
 DATA = {(m, t): (load(pre[0], s), load(pre[1], s)) for m, s in MODELS.items() for t, pre in TASKS.items()}
 VALUES = (("adopt reviewer answer", lambda r: r["gain"]), ("withhold, loss 1", veto_value(1)),

@@ -1,6 +1,6 @@
 """Apply the allocation model to saved UNHEARD outputs. No model calls.
 
-    python allocation/real_data.py
+    python research/adaptive-oversight/empirical_analysis.py
 
 E = the strict answer is wrong. The reviewer "flags" a case when its verdict differs from the strict one.
 A case type is (model, task, strict verdict): everything in it is visible before paying for a review.
@@ -13,9 +13,9 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 RES = ROOT / "results/oversight"
-OUT = ROOT / "allocation/results"
+OUT = Path(__file__).resolve().parent / "results"
 U = "UNDETERMINED"
 MODELS = {"Llama": "ollama-llama3.2", "Lightning": "openrouter-nvidia-nemotron-3.5-lightning-free",
           "Super": "openrouter-nvidia-nemotron-3.5-super-vl-free"}

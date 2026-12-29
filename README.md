@@ -19,7 +19,7 @@ new methods.
 - [Technical document](paper/technical.pdf)
 - [Mathematics](paper/mathematics.pdf)
 - [Significance and power](analysis/significance.md)
-- [Allocating a limited number of checks](allocation/README.md)
+- [Adaptive oversight: math and tests on real outputs](research/adaptive-oversight/README.md)
 - [Raw outputs](results/) and [analysis tables](analysis/summary.md)
 - [Earlier work and demo notes](REPORT.md)
 
