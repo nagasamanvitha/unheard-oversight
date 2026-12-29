@@ -9,3 +9,6 @@ placed better than at random?
 - [Results](results/)
 
 The empirical part is exploratory, and allocation was not shown to beat random review.
+
+**Prospective test:** on 225 unused SciFact claims the allocation rule was not shown to beat random review on the
+primary outcome. See [protocol](live_protocol.md) and [report](results/live/report.md).

@@ -1,0 +1,1802 @@
+{
+ "1002": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses a general mechanism involving nuclear receptors, inhibitory histone methyltransferases, and histone demethylases like LSD1, but it does not mention RA, DIF2 or NB4 cells, nor does it address \"hallmarks of transcriptionally active promoters\" in the context claimed. There is no direct evidence in the abstract to support or contradict the specific claim.  \n\nNOT_ENOUGH",
+  "input_tokens": 329,
+  "output_tokens": 1155,
+  "seconds": 4.1,
+  "attempts": 1
+ },
+ "1342": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses replication timing domains and their organization during stem cell differentiation, but contains no mention of episomally replicating vectors, vector design, or the necessity of understanding epigenetic regulation for such design. Therefore, it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 469,
+  "output_tokens": 1258,
+  "seconds": 2.7,
+  "attempts": 1
+ },
+ "825": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that N348I mutations reduce resistance to nevirapine, meaning they would make the virus more susceptible. The abstract directly reports that N348I \"decreased susceptibility to nevirapine (7.4-fold)\" and \"potentiated resistance to these drugs,\" which means it increases, not reduces, nevirapine resistance. This is a direct contradiction.\n\nCONTRADICTS",
+  "input_tokens": 842,
+  "output_tokens": 1729,
+  "seconds": 2.8,
+  "attempts": 1
+ },
+ "1302": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract describes CK-2017357 and its effects on fast-skeletal-troponin in neuromuscular disease, but it does not mention Tirasemtiv or cardiac muscle. It provides no direct evidence regarding whether Tirasemtiv affects cardiac muscle, so it does not settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 403,
+  "output_tokens": 1488,
+  "seconds": 4.9,
+  "attempts": 1
+ },
+ "1141": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract reports a large, long-term randomized trial (Physicians' Health Study II) in which male physicians took vitamin E (400 IU every other day) and vitamin C (500 mg daily). The results show no significant effect of vitamin E on prostate cancer (HR 0.97, 95% CI 0.85\u20131.09; P = .58) or of vitamin C on prostate cancer (HR 1.02, 95% CI 0.90\u20131.15; P = .80). The conclusion explicitly states: \"neither vitamin E nor C supplementation reduced the risk of prostate cancer\" and \"These data provide no support for the use of these supplements for the prevention of cancer.\" This directly contradicts the claim that taking 400 mg of \u03b1-tocopheryl acetate in combination with vitamin C reduces prostate cancer risk.\n\nCONTRADICTS",
+  "input_tokens": 868,
+  "output_tokens": 2738,
+  "seconds": 8.4,
+  "attempts": 1
+ },
+ "1173": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract explicitly states that PDPN activates CLEC-2 (\"PDPN ... activating the C-type lectin receptor, CLEC-2\" and \"activation of CLEC-2 by PDPN\"), while the claim states that PDPN deactivates CLEC-2. The abstract directly contradicts the claim.\n\nCONTRADICTS",
+  "input_tokens": 357,
+  "output_tokens": 1107,
+  "seconds": 3.7,
+  "attempts": 1
+ },
+ "1254": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly compares cortical progenitor proliferative capacity across species, showing that primate progenitors proliferate longer and generate more neurons than rodents, with differences also among primates. This experimental finding directly supports the claim that proliferative capacity differs across species.\n\nSUPPORTS",
+  "input_tokens": 317,
+  "output_tokens": 1232,
+  "seconds": 4.2,
+  "attempts": 1
+ },
+ "788": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly links Microcin J25 to inhibition at the level of NTP uptake/binding by RNAP, identifying the RNAP secondary channel (the NTP-uptake channel) as the target whose obstruction prevents NTP binding. This provides clear evidence supporting the claim.\n\nSUPPORTS",
+  "input_tokens": 335,
+  "output_tokens": 1945,
+  "seconds": 6.0,
+  "attempts": 1
+ },
+ "280": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly describes a comparative transcriptome analysis (megakaryocytes vs. erythroblasts) that identified previously unknown platelet transcripts encoding proteins with structural features suggesting a role in platelet function. This matches the claim exactly, and the abstract provides explicit evidence (e.g., G6b, G6f, LRRC32, SUCNR1) without contradiction.\n\nSUPPORTS",
+  "input_tokens": 427,
+  "output_tokens": 1437,
+  "seconds": 2.2,
+  "attempts": 1
+ },
+ "463": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on the evolutionary dynamics of metastasis, mutation signatures, and mouse models for studying clonal evolution and testing novel therapies. It does not directly address whether genomic aberrations of metastases provide information for targeted therapy, nor does it explicitly support or contradict the claim. Therefore, the abstract does not supply enough evidence to settle it.\n\nNOT_ENOUGH",
+  "input_tokens": 366,
+  "output_tokens": 1478,
+  "seconds": 2.7,
+  "attempts": 1
+ },
+ "1220": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly describes how the activated oncogene BCR/ABL generates reactive oxygen species, leading to oxidative DNA damage, double-strand breaks, and error-prone repair mechanisms that contribute to genomic instability in leukemia cells. This mechanism explicitly supports the claim that ROS generation by activated oncogenes contributes to increased genomic instability in leukemia.\n\nSUPPORTS",
+  "input_tokens": 347,
+  "output_tokens": 842,
+  "seconds": 1.9,
+  "attempts": 1
+ },
+ "1348": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly states that memory CD4+ T cells enhance production of inflammatory chemokines (IICs) in the lung during influenza infection, which matches the claim\u2019s core assertion about influenza-specific memory CD4+ T cells greatly enhancing early chemokine production upon viral challenge. No part of the abstract contradicts this, and it provides sufficient direct evidence.\n\nSUPPORTS",
+  "input_tokens": 333,
+  "output_tokens": 1464,
+  "seconds": 2.8,
+  "attempts": 1
+ },
+ "758": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses marmoset frontal cortex activity during natural vocalizations but does not mention Broca's area or address evolutionary homology to human brain regions. It does not directly settle whether marmosets have a brain region homologous to Broca's area.\n\nNOT_ENOUGH",
+  "input_tokens": 428,
+  "output_tokens": 1159,
+  "seconds": 4.0,
+  "attempts": 1
+ },
+ "647": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract reports significant improvements in disability and quality of life with integrated care, concluding it can reduce social role disability and enhance global quality of life. This directly contradicts the claim that integrated care is ineffective at tackling multiple comorbidities.\n\nCONTRADICTS",
+  "input_tokens": 670,
+  "output_tokens": 794,
+  "seconds": 1.8,
+  "attempts": 1
+ },
+ "963": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that pre-mRNAs associated with spliceosomal components are less stable than unassociated substrates. The abstract directly addresses this relationship, stating that Pol II-synthesized RNAs with functional splice sites are protected from nuclear degradation and that association with the splicing machinery guarantees an extended half-life. These findings assert the opposite of the claim regarding the stability of spliceosome-associated pre-mRNAs. The abstract therefore directly contradicts the claim.\n\nCONTRADICTS",
+  "input_tokens": 326,
+  "output_tokens": 2081,
+  "seconds": 3.5,
+  "attempts": 1
+ },
+ "221": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract explicitly describes Ca\u00b2\u207a cycling as a UCP1-independent thermogenic mechanism, stating it functions even in the absence of UCP1 (e.g., in pigs lacking functional UCP1) and that enhanced Ca\u00b2\u207a cycling stimulates UCP1-independent thermogenesis. This directly contradicts the claim that Ca\u00b2\u207a cycling is UCP1-dependent.\n\nCONTRADICTS",
+  "input_tokens": 405,
+  "output_tokens": 867,
+  "seconds": 2.8,
+  "attempts": 1
+ },
+ "123": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract clearly states that antiretroviral therapy is strongly associated with a reduction in tuberculosis incidence across all CD4 count categories, with hazard ratios below 1. This directly opposes the claim that antiretroviral therapy increases tuberculosis rates. The abstract provides sufficient evidence to contradict the claim.\n\nCONTRADICTS",
+  "input_tokens": 699,
+  "output_tokens": 582,
+  "seconds": 2.3,
+  "attempts": 1
+ },
+ "470": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract explicitly restates that GBM is characterized by extensive invasion, rapid growth, necrosis, and angiogenesis, directly matching and affirming the claim. It does not contradict or omit these features.\n\nSUPPORTS",
+  "input_tokens": 467,
+  "output_tokens": 1578,
+  "seconds": 3.1,
+  "attempts": 1
+ },
+ "1265": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that breast cancer risk *decreases* as placental weight increases. The abstract, however, reports that placental weight is *positively associated* with maternal breast cancer risk, giving specific hazard ratios showing increased risk with heavier placentas (e.g., doubled risk when placentas weighed at least 700 g in both pregnancies). The abstract directly contradicts the claim.\n\nCONTRADICTS",
+  "input_tokens": 705,
+  "output_tokens": 1090,
+  "seconds": 4.8,
+  "attempts": 1
+ },
+ "203": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly demonstrates that CD44v6 is expressed in colorectal cancer stem cells, is required for their migration and metastatic capacity, and demarcates clonogenic CSC populations that drive metastasis. This explicitly associates CD44v6 with constitutive and reprogrammed cancer stem cells driving cancer metastasis, contradicting the claim that it is \"not associated.\"\n\nCONTRADICTS",
+  "input_tokens": 403,
+  "output_tokens": 961,
+  "seconds": 4.8,
+  "attempts": 1
+ },
+ "254": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses folate fortification status and stroke risk in randomized controlled trials but never mentions Chinese individuals, the MTHFR gene, or TT homozygosity. It does not address the specific claim about genetic vulnerability to low-folate strokes in a particular ethnic group. Therefore, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 612,
+  "output_tokens": 1276,
+  "seconds": 3.2,
+  "attempts": 1
+ },
+ "35": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "NOT_ENOUGH\n\nThe abstract investigates the effects of folic acid on endothelial function and homocysteine levels in patients with coronary artery disease. It reports that folic acid improves endothelial function acutely, but this improvement does not correlate with reductions in total or free homocysteine. The abstract does not provide data on the effects of a vitamin B12 deficiency on blood homocysteine levels, nor does it compare B12 deficiency to folic acid treatment. Therefore, the abstract does not contain sufficient evidence to support or contradict the claim regarding vitamin B12 deficiency and homocysteine levels.",
+  "input_tokens": 572,
+  "output_tokens": 124,
+  "seconds": 3.1,
+  "attempts": 1
+ },
+ "316": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract mentions reduced levels of 15-keto-PGE2 in Cftr-deficient mice but does not address the specific mechanism of decreased conversion of PGE2 to 15-ket-PGE2 or the accumulation of PGE as stated in the claim. It does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 446,
+  "output_tokens": 1763,
+  "seconds": 5.7,
+  "attempts": 1
+ },
+ "671": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract states that deletion of Alk3 in the tubular epithelium leads to fibrosis, but it does not specify \"proximal tubule\" as the claim requires. Since the abstract's tissue description is broader and does not directly address the proximal tubule specificity asserted in the claim, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 451,
+  "output_tokens": 2971,
+  "seconds": 4.9,
+  "attempts": 1
+ },
+ "1126": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract reports mixed results: most commonly used immunosuppressive drugs show no increase in cancer mortality, and even the signal for TNF inhibitors is explicitly described as \"less robust,\" with the conclusion stating that additional evidence is needed. The claim that systemic immunosuppressive therapy increases cancer mortality in inflammatory eye disease is not directly settled by the abstract; it presents nuanced findings that largely contradict the general claim but fall short of confirming it, especially given the noted limitations. Therefore, the abstract does not directly support or contradict the claim as a whole.\n\nNOT_ENOUGH",
+  "input_tokens": 650,
+  "output_tokens": 1294,
+  "seconds": 4.3,
+  "attempts": 1
+ },
+ "76": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly states that Ly49Q is crucial for the swift polarization of neutrophils and mediates rapid polarization and tissue infiltration upon inflammatory stimuli, proposing it is pivotal in switching neutrophils to their polarized morphology. This directly supports the claim that active Ly49Q induces neutrophil polarization, without contradiction.\n\nSUPPORTS",
+  "input_tokens": 321,
+  "output_tokens": 1009,
+  "seconds": 2.2,
+  "attempts": 1
+ },
+ "547": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly demonstrates that IL-10 production by monocytes, induced via PD-1/PD-L1 signaling, leads to reversible CD4+ T cell dysfunction. This mechanism explicitly supports the claim that IL-10 from monocytes inhibits CD4+ T cell responses.\n\nSUPPORTS",
+  "input_tokens": 381,
+  "output_tokens": 847,
+  "seconds": 3.0,
+  "attempts": 1
+ },
+ "1312": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly states that TFEB was required for proper transcriptional induction of several proinflammatory cytokines and chemokines in murine macrophages upon *S. aureus* infection, which matches and supports the claim.\n\nSUPPORTS",
+  "input_tokens": 320,
+  "output_tokens": 628,
+  "seconds": 2.0,
+  "attempts": 1
+ },
+ "200": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses tonic signaling and exhaustion in the context of CAR T cells, not conventional T cells as asserted in the claim. While it mentions that CD28 costimulation augments exhaustion induced by persistent CAR signaling, this does not directly address or settle the claim's specific assertion about CD28 initiating tonic signaling in conventional T cells. Therefore, the abstract does not provide enough direct evidence to support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 355,
+  "output_tokens": 1437,
+  "seconds": 2.4,
+  "attempts": 1
+ },
+ "12": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract reports outcomes such as all-cause mortality, vascular events, and time to dialysis, but it does not use the term \"CKD progression\" or directly evaluate/effect on CKD progression (e.g., change in kidney function or eGFR). While some findings (e.g., time to dialysis, P = .38) suggest no significant effect, the abstract does not directly address or settle the claim's specific assertion about CKD progression. Therefore, it does not provide enough direct evidence.\n\nNOT_ENOUGH",
+  "input_tokens": 884,
+  "output_tokens": 2217,
+  "seconds": 7.3,
+  "attempts": 1
+ },
+ "568": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses Wnt signals as essential self-renewal factors for mouse embryonic stem cells but does not mention Wingless-Int-1, blocking secretion, or the specific experimental scenario described in the claim. It does not directly address or settle the claim about inhibiting self-renewal by blocking Wingless-Int-1 secretion in naive ESCs.\n\nNOT_ENOUGH",
+  "input_tokens": 396,
+  "output_tokens": 2094,
+  "seconds": 2.9,
+  "attempts": 1
+ },
+ "1170": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that the NF-\u03baB essential modulator gene induces intestinal inflammation by promoting RIPK1 kinase activity\u2013mediated epithelial cell death. The abstract, however, states that NEMO prevents intestinal inflammation by inhibiting RIPK1 kinase activity\u2013mediated IEC death. The abstract directly contradicts the claim\u2019s asserted direction of effect and mechanism.\n\nCONTRADICTS",
+  "input_tokens": 379,
+  "output_tokens": 1148,
+  "seconds": 3.0,
+  "attempts": 1
+ },
+ "929": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly links the claimed haematological profile (microcytosis and higher erythrocyte count) to reduced risk of severe malarial anaemia during *P. falciparum* infection. It describes how alpha(+)-thalassaemia homozygosity, which produces exactly these traits, confers considerable protection against severe malarial anaemia, provides a mathematical model predicting less haemoglobin loss, and estimates a relative risk reduction (RR 0.52). The conclusion explicitly states that this profile \u201cmay contribute substantially to their protection against SMA\u201d and is \u201ca biologically advantageous strategy against the significant reduction in erythrocyte count\u201d during acute malaria. This evidence supports the claim\u2019s core assertion.\n\nSUPPORTS",
+  "input_tokens": 731,
+  "output_tokens": 3105,
+  "seconds": 4.6,
+  "attempts": 1
+ },
+ "358": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses NHEJ ligation tolerance and end-processing broadly but makes no mention of 5' versus 3' strand breaks or any comparative tolerance between them. Since the claim's key distinction is absent from the abstract, it neither supports nor contradicts the claim directly.\n\nNOT_ENOUGH",
+  "input_tokens": 357,
+  "output_tokens": 1288,
+  "seconds": 1.9,
+  "attempts": 1
+ },
+ "683": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract states that FGF21 deficiency causes a marked exacerbation of atherosclerotic plaque formation, which directly opposes the claim that lack of FGF21 slows plaque formation. Therefore, the abstract contradicts the claim.\n\nCONTRADICTS",
+  "input_tokens": 493,
+  "output_tokens": 1461,
+  "seconds": 3.9,
+  "attempts": 1
+ },
+ "15": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses smooth muscle cell lineage tracing, mesenchymal stem cell-like phenotypes, and KLF4 in atherosclerosis, but contains no information about radiation exposure, patient cohorts, or the specific claim that 50% of radiated patients have activated MSC markers. It does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 424,
+  "output_tokens": 827,
+  "seconds": 2.7,
+  "attempts": 1
+ },
+ "1330": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses platelet-tumor feedback loops, thrombocytosis, and tumor growth/metastasis, but it contains no mention of pro-inflammatory cytokines or their suppression in relation to tumor development. Therefore, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 236,
+  "output_tokens": 1409,
+  "seconds": 2.4,
+  "attempts": 1
+ },
+ "545": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses exclusively on RIG-I activation, cap methylation (N1-2'O-methylation), and viral escape from RIG-I surveillance. It does not mention IFIT1, viral replication speed, or \"mis-capped viral RNAs\" in the context claimed. Since the abstract contains no information about IFIT1 or its role in viral replication, it cannot support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 441,
+  "output_tokens": 858,
+  "seconds": 3.6,
+  "attempts": 1
+ },
+ "168": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract mentions \"cancer\" as a broad outcome and reports no association with bariatric surgery, but it does not specifically address colorectal cancer. Since the claim is about colorectal cancer specifically and the abstract provides no direct evidence for that subtype, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 921,
+  "output_tokens": 1175,
+  "seconds": 1.9,
+  "attempts": 1
+ },
+ "942": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses HLA allele matching, MHC haplotypes, and linkage disequilibrium mapping in the context of hematopoietic cell transplantation, but it does not directly address or provide evidence about whether \"phase information\" is useful for predicting donor-recipient matches in organ transplantation. It does not explicitly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 274,
+  "output_tokens": 1344,
+  "seconds": 4.4,
+  "attempts": 1
+ },
+ "840": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract reports an inverse association between BNP/NT-pro-BNP levels and type 2 diabetes risk, finding a 21% decreased risk of incident T2D per higher peptide levels and a causal role that lowers diabetes risk. This directly contradicts the claim that natriuretic peptides increase susceptibility to diabetes.\n\nCONTRADICTS",
+  "input_tokens": 694,
+  "output_tokens": 1746,
+  "seconds": 3.1,
+  "attempts": 1
+ },
+ "77": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly contradicts the claim. It states that Ly49Q is \"crucial for the swift polarization of and tissue infiltration by neutrophils\" and that upon inflammatory stimuli, it \"mediated rapid neutrophil polarization and tissue infiltration,\" proposing it is \"pivotal in switching neutrophils to their polarized morphology.\" This directly opposes the claim that active Ly49Q prevents neutrophil polarization.\n\nCONTRADICTS",
+  "input_tokens": 323,
+  "output_tokens": 1765,
+  "seconds": 2.8,
+  "attempts": 1
+ },
+ "435": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses Foxp3's role in regulatory T cell differentiation and maternal-fetal tolerance via the CNS1 enhancer, but contains no mention of memory T cell development or Foxp3 repressing transcriptional regulators in that context. It does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 378,
+  "output_tokens": 1408,
+  "seconds": 4.2,
+  "attempts": 1
+ },
+ "1166": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses FACT's mechanism in H2A-H2B binding and mentions other chaperones (ANP32E, Swr1) in terms of similar binding strategies, but it does not mention an \"H2A-H2B eviction defect\" or address whether other chaperones compensate for such a defect. Therefore, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 385,
+  "output_tokens": 1185,
+  "seconds": 2.2,
+  "attempts": 1
+ },
+ "253": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses folate fortification status in randomized controlled trials and stroke risk, but contains no information about Chinese individuals, MTHFR gene TT homozygosity, or gene-specific vulnerability to low folate intake. It does not address the claim's specific population or genetic factor, so it does not directly support or contradict it.\n\nNOT_ENOUGH",
+  "input_tokens": 612,
+  "output_tokens": 1483,
+  "seconds": 4.6,
+  "attempts": 1
+ },
+ "607": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly states that \u201craised diastolic blood pressure had a greater effect on abdominal aortic aneurysm than did raised systolic pressure,\u201d which establishes an association between diastolic blood pressure and abdominal aortic aneurysm and supports the claim.\n\nSUPPORTS",
+  "input_tokens": 967,
+  "output_tokens": 2035,
+  "seconds": 3.6,
+  "attempts": 1
+ },
+ "646": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on the relationship between folate and vitamin B6 intake and coronary heart disease risk, not on homocysteine levels. It mentions hyperhomocysteinemia only as background context and provides no data on whether FA or VB6 intake directly reduces homocysteine. Therefore, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 761,
+  "output_tokens": 1002,
+  "seconds": 1.9,
+  "attempts": 1
+ },
+ "572": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract describes spinal cord injury, PTP\u03c3, and CSPGs in rats, with no mention of chronic viral infections, tumors, pDCs, or PTPRS inhibition for boosting pDC activity. The contexts, targets, and outcomes are entirely unrelated, so the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 405,
+  "output_tokens": 1122,
+  "seconds": 3.7,
+  "attempts": 1
+ },
+ "681": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly states that FGF21 deficiency causes a marked exacerbation of atherosclerotic plaque formation in mice, which supports the claim that lack of FGF21 leads to atherosclerotic plaque formation.\n\nSUPPORTS",
+  "input_tokens": 488,
+  "output_tokens": 782,
+  "seconds": 2.5,
+  "attempts": 1
+ },
+ "835": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract explicitly states that NR5A2 (Lrh-1) is expressed in the endometrium and is necessary for decidualization, directly opposing the claim that it plays no role in endometrial tissue development. The abstract provides clear evidence that contradicts the claim.\n\nCONTRADICTS",
+  "input_tokens": 417,
+  "output_tokens": 982,
+  "seconds": 2.0,
+  "attempts": 1
+ },
+ "550": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses TCR\u2011CD3 conformational changes, multivalent engagement, and transmission of information to intracellular signaling machinery, but it does not mention ITAM phosphorylation, an \u201cecho\u2011domain,\u201d or the specific signal transfer from one domain to the TCR cytoplasmic tail described in the claim. Therefore, the abstract does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 334,
+  "output_tokens": 1339,
+  "seconds": 4.3,
+  "attempts": 1
+ },
+ "1227": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly provides the relevant suicide rates: 18.1 after miscarriage and 5.9 after live birth, with the miscarriage rate significantly higher than the birth rate. This data directly supports the claim that the mean suicide rate is higher after miscarriage than live birth.\n\nSUPPORTS",
+  "input_tokens": 413,
+  "output_tokens": 1980,
+  "seconds": 5.9,
+  "attempts": 1
+ },
+ "1065": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly tests the hypothesis that satellite cell loss causes sarcopenia and finds that lifelong reduction of satellite cells neither accelerated nor exacerbated sarcopenia, nor did satellite cells contribute to maintaining muscle size or fiber type during aging. This experimental result directly contradicts the claim that satellite cell dysfunction is a key factor in sarcopenia development.\n\nCONTRADICTS",
+  "input_tokens": 336,
+  "output_tokens": 1618,
+  "seconds": 2.4,
+  "attempts": 1
+ },
+ "492": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses HSC expansion through angiopoietin-like proteins but does not mention HOXB4 or its role in co-culture. Since it provides no evidence about HOXB4, it cannot support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 336,
+  "output_tokens": 642,
+  "seconds": 1.4,
+  "attempts": 1
+ },
+ "1211": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract states that \u201cthe size of these self\u2010assembled niches scaled with the density of cytokine\u2010consuming cells\u201d and that \u201cthe characteristic niche size depends on the density of cytokine consumers.\u201d This directly implies that the density of relevant cells does affect the spatial extent (distance) over which cytokines act. The claim asserts the opposite\u2014that density has no effect on this distance. Therefore, the abstract contradicts the claim.\n\nCONTRADICTS",
+  "input_tokens": 493,
+  "output_tokens": 2727,
+  "seconds": 8.4,
+  "attempts": 1
+ },
+ "426": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract explicitly mentions the \"forkhead O (FoxO) family\" and lists apoptosis as one of their functions, but it does not mention \"Forkhead 0 (fox0)\" or use that specific notation. Without being able to assume the terms are equivalent, the abstract does not directly settle the claim as written.\n\nNOT_ENOUGH",
+  "input_tokens": 296,
+  "output_tokens": 3345,
+  "seconds": 10.4,
+  "attempts": 1
+ },
+ "355": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses mechanical tension and Myosin II-dependent cell bonds at compartment boundaries in developing Drosophila wings, but it does not explicitly state or directly demonstrate the presence of \"supracellular actomyosin structures\" at boundaries as claimed. It provides related mechanistic evidence about tension and Myosin II, yet this does not directly settle the specific claim about the localization of such structures. Therefore, the abstract does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 402,
+  "output_tokens": 2002,
+  "seconds": 3.0,
+  "attempts": 1
+ },
+ "1045": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly links rhythmic Cry1 expression in the liver to modulation of cAMP signaling (specifically blocking glucagon-mediated cAMP increases and inhibiting cAMP accumulation via GPCR interaction) and shows this regulates hepatic gluconeogenesis and glucose metabolism under fasting conditions. It explicitly connects Cry1\u2019s rhythmic expression, cAMP regulation, and hepatic glucose metabolism within a circadian context, directly supporting the claim.\n\nSUPPORTS",
+  "input_tokens": 490,
+  "output_tokens": 2685,
+  "seconds": 3.9,
+  "attempts": 1
+ },
+ "782": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract states that lack of IFN-\u03b3 exacerbates EAM and that IFN-\u03b3 plays a protective role, but it does not address IFN-\u03b3 receptor deficiency, nor does it specify the EAM induction method as \u03b1-MyHC/CFA. It does not directly settle the claim as written.\n\nNOT_ENOUGH",
+  "input_tokens": 450,
+  "output_tokens": 2735,
+  "seconds": 4.3,
+  "attempts": 1
+ },
+ "789": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on microglia's diverse physiological roles in CNS development, plasticity, and normal function, while mentioning neuroinflammation and pathology. However, it never explicitly states, supports, or contradicts the specific classification of microglia as an \"innate immune cell type\" of the CNS. The claim is a categorical label not directly addressed or settled by the abstract's content.\n\nNOT_ENOUGH",
+  "input_tokens": 261,
+  "output_tokens": 1274,
+  "seconds": 2.3,
+  "attempts": 1
+ },
+ "594": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract explicitly states that the incidence of heart failure \"did not change over time among women,\" directly contradicting the claim of a 10% increase since 1979.  \nCONTRADICTS",
+  "input_tokens": 627,
+  "output_tokens": 2183,
+  "seconds": 6.8,
+  "attempts": 1
+ },
+ "1176": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract explicitly identifies Blimp1 (Prdm1) as \"the key determinant of primordial germ cells (PGCs)\" and states it is \"obligatory for PGC specification,\" directly confirming the claim that PRDM1 is a key determinant of primordial germ cells. No contradiction or ambiguity is present.\n\nSUPPORTS",
+  "input_tokens": 370,
+  "output_tokens": 561,
+  "seconds": 1.2,
+  "attempts": 1
+ },
+ "504": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract states that fructose injection induces transient hepatic ATP depletion in healthy volunteers, and while controls replenish ATP levels over the 1-hour follow-up, the primary and direct effect of fructose is ATP depletion\u2014not an increase as claimed. The claim's assertion of a rapid ATP increase after fructose bolus directly contradicts the abstract's finding that fructose depletes ATP.\n\nCONTRADICTS",
+  "input_tokens": 628,
+  "output_tokens": 3452,
+  "seconds": 10.4,
+  "attempts": 1
+ },
+ "1380": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract reports a positive association between birth weight and breast cancer risk (pooled RR 1.06 per SD increment; higher birth weight categories show increased risk, with <2.500 kg showing RR 0.96 and \u22654.000 kg showing RR 1.12). This directly contradicts the claim that lower birth weight increases breast cancer likelihood, as the data show lower birth weight is associated with slightly reduced (non-significant) risk, not increased risk.\n\nCONTRADICTS",
+  "input_tokens": 761,
+  "output_tokens": 3055,
+  "seconds": 9.8,
+  "attempts": 1
+ },
+ "633": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract demonstrates that inhibiting FAK\u2014a key focal adhesion component\u2014reduces inflammation and fibrosis, and that FAK is required for mechanical strain to induce fibrosis. This directly opposes the claim, which states that inhibiting focal adhesion formation *increases* the rate of mechanical strain\u2013driven inflammation and fibrosis.\n\nCONTRADICTS",
+  "input_tokens": 404,
+  "output_tokens": 1461,
+  "seconds": 2.7,
+  "attempts": 1
+ },
+ "296": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract refers to \"cyclin A\" generally, while the claim specifies \"Cyclin A2\". Since the abstract does not directly address Cyclin A2, it does not settle the claim as written.\n\nNOT_ENOUGH",
+  "input_tokens": 426,
+  "output_tokens": 2467,
+  "seconds": 3.8,
+  "attempts": 1
+ },
+ "818": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract describes a new imaging method for visualizing myelin structure and pathology but makes no mention of action potential propagation or the functional role of myelin in signal conduction. It does not provide evidence that directly supports or contradicts the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 325,
+  "output_tokens": 785,
+  "seconds": 3.5,
+  "attempts": 1
+ },
+ "871": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on mortality, survival years, and cause-specific death risks associated with BMI. It never mentions or provides evidence about \"quality of life,\" functional status, or well-being. Since the claim concerns life quality and the abstract only addresses mortality, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 924,
+  "output_tokens": 860,
+  "seconds": 1.5,
+  "attempts": 1
+ },
+ "428": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses \"forkhead O (FoxO)\" transcription factors and mentions differentiation as one of their roles, but it does not mention \"Forkhead 0 (fox0)\" as specified in the claim. Since the exact entity named in the claim is not addressed in the abstract, and I cannot assume the notation refers to the same factors, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 297,
+  "output_tokens": 3705,
+  "seconds": 5.8,
+  "attempts": 1
+ },
+ "881": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract explicitly states that \"Omnivorous human subjects produced more TMAO than did vegans or vegetarians following ingestion of L-carnitine,\" which directly contradicts the claim that omnivores produce less TMAO from dietary carnitine than vegans. The abstract therefore settles the claim by opposing it.\n\nCONTRADICTS",
+  "input_tokens": 442,
+  "output_tokens": 1054,
+  "seconds": 3.0,
+  "attempts": 1
+ },
+ "682": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses FGF21 deficiency causing premature death specifically in apolipoprotein E(-/-) mice due to exacerbated atherosclerosis, but it does not address general lifespan, aging, or make a direct claim about whether lack of FGF21 reduces overall mouse lifespan. Since the abstract does not directly settle the claim as stated, it provides not enough evidence.\n\nNOT_ENOUGH",
+  "input_tokens": 488,
+  "output_tokens": 967,
+  "seconds": 3.7,
+  "attempts": 1
+ },
+ "335": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract describes mice with an endometrium-specific Hand2 knockout developing precancerous endometrial lesions with age, directly supporting that HAND2 deregulation is a step in murine endometrial carcinogenesis. It does not contradict the claim, and the mouse evidence directly addresses the claim's scope.\n\nSUPPORTS",
+  "input_tokens": 618,
+  "output_tokens": 3254,
+  "seconds": 10.1,
+  "attempts": 1
+ },
+ "434": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on Foxp3's role in regulatory T cell differentiation and maternal-fetal tolerance via CNS1, but contains no mention of memory T cell development or transcriptional regulators related to memory T cells. Therefore, it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 377,
+  "output_tokens": 1809,
+  "seconds": 3.0,
+  "attempts": 1
+ },
+ "1331": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses tumor growth, metastasis, and platelet interactions but does not mention pro-inflammatory cytokines or provide any direct evidence linking tumor development to their upregulation. Since the abstract does not directly settle the claim, it falls short of supporting or contradicting it.\n\nNOT_ENOUGH",
+  "input_tokens": 236,
+  "output_tokens": 1312,
+  "seconds": 4.2,
+  "attempts": 1
+ },
+ "666": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly describes MC4R in PVN neurons coupling to Kir7.1 channel modulation (closure by \u03b1-MSH, opening by AgRP) independently of G\u03b1s signaling, which explicitly supports the claim that Kir7.1 modulates channel activity via MC4R in the paraventricular nucleus of the hypothalamus.\n\nSUPPORTS",
+  "input_tokens": 467,
+  "output_tokens": 1747,
+  "seconds": 4.1,
+  "attempts": 1
+ },
+ "112": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "",
+  "input_tokens": 521,
+  "output_tokens": 4000,
+  "seconds": 11.7,
+  "attempts": 1
+ },
+ "1034": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses KDM4D and KDM4E as H3K9 demethylases whose deficiency impairs SCNT reprogramming, and whose overexpression improves cloning efficiency. It does not mention, address, or provide evidence about the ectopic expression of *other* H3K9 demethylases or their effect on decreasing reprogramming efficiency. Therefore, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 447,
+  "output_tokens": 1445,
+  "seconds": 2.2,
+  "attempts": 1
+ },
+ "1067": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on G-quadruplex unwinding and suppression of DNA damage by Pif1 helicases, but it does not compare binding ability between G-rich ssDNA and non-G-rich ssDNA, nor does it mention non-G-rich ssDNA at all. It does not provide direct evidence for or against the claim\u2019s specific comparison.\n\nNOT_ENOUGH",
+  "input_tokens": 290,
+  "output_tokens": 1035,
+  "seconds": 2.0,
+  "attempts": 1
+ },
+ "996": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract explicitly states that pyridostatin (PDS) \u201creduces proliferation of HR-defective cells by inducing DSB accumulation, **checkpoint activation**, and deregulated G2/M progression.\u201d This directly confirms the claim that pyridostatin induces checkpoint activation, with no need for outside knowledge or assumption.\n\nSUPPORTS",
+  "input_tokens": 371,
+  "output_tokens": 511,
+  "seconds": 1.1,
+  "attempts": 1
+ },
+ "1387": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses eRNA production by p53-bound enhancer regions and their role in transcriptional enhancement and cell-cycle arrest, but it does not mention senescence, aging, or carcinogenesis. Therefore, it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 357,
+  "output_tokens": 966,
+  "seconds": 3.5,
+  "attempts": 1
+ },
+ "64": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "",
+  "input_tokens": 344,
+  "output_tokens": 4000,
+  "seconds": 6.7,
+  "attempts": 1
+ },
+ "258": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses KLF4 in cholesterol-treated SMCs and its target genes related to pro-inflammatory responses, but it does not directly establish that cholesterol loading induces KLF4 expression in VSMCs, nor does it explicitly link KLF4 expression to pro-inflammatory cytokine expression as stated in the claim. The causal chain claimed is not directly settled by the abstract.\n\nNOT_ENOUGH",
+  "input_tokens": 428,
+  "output_tokens": 1509,
+  "seconds": 2.6,
+  "attempts": 1
+ },
+ "1407": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract describes a study identifying microtubule-associated proteins from Drosophila embryos but never mentions \u03b21 or Ketel, nor does it provide any evidence about their ability to bind microtubules. Since the abstract does not directly address or settle the claim, it does not support or contradict it.\n\nNOT_ENOUGH",
+  "input_tokens": 369,
+  "output_tokens": 972,
+  "seconds": 3.5,
+  "attempts": 1
+ },
+ "760": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract reports mathematical model predictions of transmission reductions for artemisinin-based combination therapy (ACT) compared to other antimalarials, showing variable impacts: a 53% reduction in infection prevalence in low-transmission settings and 11% in high-transmission settings. It also finds that non-gametocytocidal regimens with long prophylactic times may outperform short-acting ACT in high-transmission areas. However, the abstract does not use the term \"modest,\" nor does it make a blanket prediction that ACT over nongametocytocidal drugs has \"only a modest impact\" across all settings. The data present context-dependent results that both challenge and partially align with the claim, but the claim's generalized assertion is not directly settled by the abstract's findings.\n\nNOT_ENOUGH",
+  "input_tokens": 725,
+  "output_tokens": 3159,
+  "seconds": 9.1,
+  "attempts": 1
+ },
+ "1294": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract reports that Oct4 is associated with multiple chromatin-modifying complexes, directly providing evidence of interaction between Oct4 and chromatin-related factors. This contradicts the claim's assertion that there is \"no known interaction\" between OCT3/4 and major chromatin remodeling factors. Based strictly on the abstract, the claim is settled and contradicted.\n\nCONTRADICTS",
+  "input_tokens": 319,
+  "output_tokens": 1749,
+  "seconds": 2.6,
+  "attempts": 1
+ },
+ "969": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract describes hPrimpol1's primase and polymerase activities, its interaction with RPA1, and its role in stalled replication fork restart and DNA damage response, but it does not mention degrading short DNA replication intermediates on the leading strand, nor does it provide any direct evidence about the claim's specific assertion. Therefore, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 319,
+  "output_tokens": 949,
+  "seconds": 3.1,
+  "attempts": 1
+ },
+ "562": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly states that the developed catalyst \"shows no evidence of degradation after more than 500 hours of operation,\" which aligns with and provides evidence for the claim of stable activity over several hundred hours. No contradiction is present, and the abstract alone settles the claim.\n\nSUPPORTS",
+  "input_tokens": 336,
+  "output_tokens": 954,
+  "seconds": 3.5,
+  "attempts": 1
+ },
+ "838": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses NR5A2/Lrh-1 in the context of pregnancy, decidualization, and placental formation in humans and mice, but contains no mention of reverse cholesterol transport or related metabolic pathways. It does not directly address, support, or contradict the claim that NR5A2 is important in reverse cholesterol transport in humans.\n\nNOT_ENOUGH",
+  "input_tokens": 414,
+  "output_tokens": 1034,
+  "seconds": 3.8,
+  "attempts": 1
+ },
+ "576": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses anti-CTLA-4, T-cell exhaustion, PD-L1, and combination effects, but it does not mention the specific CD8 T-cell subset defined by PD-1+Eomes, nor does it directly address whether anti-CTLA-4 reinvigorates those cells. It provides related but inconclusive evidence for the exact claim.\n\nNOT_ENOUGH",
+  "input_tokens": 490,
+  "output_tokens": 1621,
+  "seconds": 2.8,
+  "attempts": 1
+ },
+ "398": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses HIV vaccine development, immune evasion mechanisms, and lists \"immunoregulation of B cell responses\" as a key research gap, but it never mentions B cell exhaustion or directly links it to poor antibody responses in HIV-infected individuals. Since the abstract does not provide evidence that directly supports or contradicts the claim, it falls short of settling it.\n\nNOT_ENOUGH",
+  "input_tokens": 766,
+  "output_tokens": 1059,
+  "seconds": 1.7,
+  "attempts": 1
+ },
+ "6": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract defines SIDS as the leading cause of death for infants aged 1 month to 1 year but provides no data on the proportion of deaths in newborns or infants under 6 months. It does not contain the specific 10% statistic or the relevant age breakdown, so it neither supports nor contradicts the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 360,
+  "output_tokens": 1166,
+  "seconds": 1.8,
+  "attempts": 1
+ },
+ "1162": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "",
+  "input_tokens": 368,
+  "output_tokens": 4000,
+  "seconds": 6.5,
+  "attempts": 1
+ },
+ "980": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract demonstrates that propriospinal relay connections mediate spontaneous functional recovery after severe spinal cord injury, even when long descending supraspinal pathways are completely interrupted, and that augmenting their remodeling is a therapeutic strategy. This directly supports the claim that such interneurons play an integral role in recovery.\n\nSUPPORTS",
+  "input_tokens": 382,
+  "output_tokens": 3228,
+  "seconds": 9.8,
+  "attempts": 1
+ },
+ "2": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract reports an overall prevalence of abnormal PrP at 493 per million (95% CI: 282\u2013801 per million) among UK appendix samples. The claim states \"1 in 5 million in UK have abnormal PrP positivity,\" which equates to 0.2 per million. The abstract's point estimate and confidence interval are numerically and statistically inconsistent with the claim's figure, directly contradicting it.\n\nCONTRADICTS",
+  "input_tokens": 582,
+  "output_tokens": 2303,
+  "seconds": 3.8,
+  "attempts": 1
+ },
+ "631": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly states: \"Inhibition of HDAC6 activity using a clinically applicable small-molecule inhibitor significantly improved the survival of mice bearing ARID1A-mutated tumours.\" This sentence explicitly matches the claim's assertion that inhibiting HDAC6 increases survival in mice with ARID1A-mutated tumors. No outside knowledge or assumptions are needed to confirm this direct support.\n\nSUPPORTS",
+  "input_tokens": 399,
+  "output_tokens": 695,
+  "seconds": 2.8,
+  "attempts": 1
+ },
+ "1009": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract identifies RUNX1 as a tumor suppressor with recurrent somatic loss-of-function mutations in the context of TLX1- and TLX3-induced T-ALL, but it does not explicitly state the finding for \"TLX1 T-ALL\" alone, nor does it mention \"downregulated.\" Since the abstract does not directly and explicitly confirm the claim's specific phrasing, it does not settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 367,
+  "output_tokens": 2586,
+  "seconds": 3.9,
+  "attempts": 1
+ },
+ "1188": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that activator E2Fs prevent cell death only in terminally differentiated cells. The abstract, however, shows that in normal dividing progenitor cells, E2f1-3 function as activators and are *necessary for cell survival*\u2014directly contradicting the claim's limitation to terminally differentiated cells. It also describes a repressor role for E2f1-3 in differentiating cells, with activator function only emerging upon Rb inactivation, further undermining the claim's scope. The abstract's evidence directly opposes the claim's central limitation.\n\nCONTRADICTS",
+  "input_tokens": 440,
+  "output_tokens": 1650,
+  "seconds": 2.9,
+  "attempts": 1
+ },
+ "668": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly demonstrates that KLF4 is essential for monocyte (myeloid) differentiation and that its inducible expression promotes monocytic differentiation, while loss-of-function impairs it. This experimental evidence directly supports the claim that Klf4 is important for proper myeloid cell differentiation, without contradiction.\n\nSUPPORTS",
+  "input_tokens": 499,
+  "output_tokens": 2030,
+  "seconds": 6.2,
+  "attempts": 1
+ },
+ "453": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract compares a specific, multi-component exercise strategy (rotator cuff + scapula stabilisers + manual mobilisation) against unspecific neck/shoulder exercises, not \"general exercise therapy\" versus \"rotator cuff exercises\" as stated in the claim. The claimed comparison is not addressed, so the abstract does not directly support or contradict it.\n\nNOT_ENOUGH",
+  "input_tokens": 763,
+  "output_tokens": 1596,
+  "seconds": 5.3,
+  "attempts": 1
+ },
+ "0": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses nanotechnologies and their roles in stem cell tracking, differentiation, and delivery, but it never mentions \"0-dimensional biomaterials\" or addresses their inductive properties. It provides no direct evidence supporting or refuting the claim that such materials lack inductive properties. Since the abstract does not directly settle the claim, the appropriate decision is NOT_ENOUGH.\n\nNOT_ENOUGH",
+  "input_tokens": 243,
+  "output_tokens": 940,
+  "seconds": 3.4,
+  "attempts": 1
+ },
+ "331": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "",
+  "input_tokens": 549,
+  "output_tokens": 4000,
+  "seconds": 5.7,
+  "attempts": 1
+ },
+ "1375": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on the accuracy and bias of weighed dietary records in reporting energy intake, comparing recorded intake to measured expenditure. It contains no information about record completion rates, cost of running the method, or participant burden. Since the abstract does not address the claim's core points, it does not directly support or contradict it.\n\nNOT_ENOUGH",
+  "input_tokens": 500,
+  "output_tokens": 812,
+  "seconds": 2.7,
+  "attempts": 1
+ },
+ "267": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract reports that CBT led to significant improvements in sleep efficiency, reduced nighttime wake time, increased slow-wave sleep, and was superior to both zopiclone and placebo over short- and long-term follow-up, with the conclusion stating CBT is superior for insomnia management. This directly contradicts the claim that CBT is ineffective.\n\nCONTRADICTS",
+  "input_tokens": 674,
+  "output_tokens": 1289,
+  "seconds": 2.4,
+  "attempts": 1
+ },
+ "278": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract describes the genome of *Commelina mellow mottle virus* (CoYMV) as 7489 bp but does not mention *Commelina yellow mottle virus* (ComYMV) or its genome size. Since the abstract does not directly address the claim about ComYMV, and I must not assume the viruses are the same, the abstract does not provide enough evidence to support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 512,
+  "output_tokens": 1667,
+  "seconds": 2.9,
+  "attempts": 1
+ },
+ "352": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses rapid evolution of enhancers and conservation of promoters across 20 mammalian species, but it does not directly address or settle the claim about \"Distant CREs\" being less conserved. The term \"distant CREs\" is not defined or explicitly referenced, and the abstract's focus on enhancer evolution versus promoter conservation does not directly confirm or refute the claim as stated. Therefore, the evidence is not sufficient to directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 313,
+  "output_tokens": 2028,
+  "seconds": 6.5,
+  "attempts": 1
+ },
+ "349": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly addresses whether biomarkers of diminished ovarian reserve (AMH, FSH, inhibin B) predict fertility in women without a history of infertility who are trying to conceive. It finds no significant difference in conception probabilities by 6 or 12 cycles for low AMH or high FSH, and inhibin B was not associated with cycle-level conception. The conclusion explicitly states these findings \u201cdo not support the use of\u2026 tests\u2026 to assess natural fertility\u201d in this population. This directly contradicts the claim that diminished ovarian reserve is a reliable indicator of infertility in a non-infertile population.\n\nCONTRADICTS",
+  "input_tokens": 989,
+  "output_tokens": 1285,
+  "seconds": 2.0,
+  "attempts": 1
+ },
+ "92": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on age-related decline in chaperone-mediated autophagy and its prevention, linking preserved autophagic activity to improved organ function and reduced protein damage. However, it does not mention ischemia/reperfusion injury or provide any evidence about aged patients' susceptibility to that specific condition. Since the abstract does not directly address or settle the claim, it does not support or contradict it.\n\nNOT_ENOUGH",
+  "input_tokens": 370,
+  "output_tokens": 831,
+  "seconds": 3.0,
+  "attempts": 1
+ },
+ "363": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses general mechanisms of chemotherapy-induced immunity, dendritic cells, and NLRP3 inflammasome function, but it does not mention EG7 tumors, oxaliplatin, or tumor-draining lymph node cells. Therefore, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 425,
+  "output_tokens": 1177,
+  "seconds": 2.3,
+  "attempts": 1
+ },
+ "1268": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract's Interpretation section explicitly states: \"We found that the risk of all-cause mortality, and of cancers specifically, rises with increasing levels of consumption.\" This directly supports the claim that cancer risk rises with alcohol consumption level, using only evidence within the abstract.\n\nSUPPORTS",
+  "input_tokens": 912,
+  "output_tokens": 1255,
+  "seconds": 3.9,
+  "attempts": 1
+ },
+ "383": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses risk factors and their relationship with the Socio-demographic Index (SDI), noting that some noncommunicable disease\u2013related risks (e.g., high BMI, high fasting plasma glucose) increase with SDI, while others (e.g., childhood undernutrition, unsafe sanitation) decline. It mentions that metabolic risks contributed the most DALYs in 119 countries, which are typically higher-economic settings, but it does not directly state or settle the claim that NCD burden is \"more prevalent in high economic settings\" as a general rule. The evidence is correlational and partial, not a direct settlement of the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 1192,
+  "output_tokens": 2002,
+  "seconds": 6.6,
+  "attempts": 1
+ },
+ "566": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that removing RNA surveillance pathways reduces sensitivity to high iron (i.e., makes cells more tolerant). The abstract directly reports that RNase III-deficient cells\u2014a key component of the surveillance pathway\u2014are hypersensitive to high iron, meaning they become *more* sensitive, not less. This directly contradicts the claim.\n\nCONTRADICTS",
+  "input_tokens": 340,
+  "output_tokens": 994,
+  "seconds": 1.8,
+  "attempts": 1
+ },
+ "345": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses E2f1-3 triple deficiency in intestinal cells, focusing on cell survival, division, and Rb-mediated repression/activation, but it does not address whether differentiated E2f-1, -2, -3 TKO cells in the intestine exhibit apoptosis or not. Since the abstract does not directly settle the claim, it provides insufficient evidence.\n\nNOT_ENOUGH",
+  "input_tokens": 444,
+  "output_tokens": 1397,
+  "seconds": 4.3,
+  "attempts": 1
+ },
+ "1260": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly demonstrates that CYP2D6 genetic variation (genetic make-up) determines tamoxifen metabolism capacity and is significantly associated with clinical outcomes such as recurrence and survival. This shows the relationship between metabolism and outcome is dependent on genetics, directly contradicting the claim that it is independent of genetic make-up.\n\nCONTRADICTS",
+  "input_tokens": 826,
+  "output_tokens": 1647,
+  "seconds": 2.9,
+  "attempts": 1
+ },
+ "988": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses conserved RNA structures and evolutionary relationships among RNase P and MRP RNAs in eukaryotes, but it never mentions pseudoknots or addresses their evolutionary conservation. Since the claim specifically concerns pseudoknot conservation and the abstract provides no direct evidence on that topic, it cannot support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 371,
+  "output_tokens": 980,
+  "seconds": 1.9,
+  "attempts": 1
+ },
+ "106": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract uses ambulatory blood pressure monitoring (ABPM) as the reference standard to compare against clinic and home measurements, but it does not directly evaluate or state whether ABPM itself is accurate or inaccurate at diagnosing hypertension. It focuses on the relative accuracy of other methods compared to ABPM and implies ABPM serves as a valid benchmark, yet contains no direct claim about ABPM's diagnostic accuracy. Since the abstract does not directly settle the claim that \"ABPM is inaccurate at diagnosing hypertension,\" it does not provide sufficient evidence to support or contradict it.\n\nNOT_ENOUGH",
+  "input_tokens": 559,
+  "output_tokens": 2285,
+  "seconds": 6.9,
+  "attempts": 1
+ },
+ "251": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly states that oral supplementation of chenodeoxycholic acid (CDCA) in healthy female subjects resulted in increased brown adipose tissue (BAT) activity, and whole-body energy expenditure also increased. This directly matches and settles the claim.\n\nSUPPORTS",
+  "input_tokens": 338,
+  "output_tokens": 437,
+  "seconds": 1.1,
+  "attempts": 1
+ },
+ "418": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on satellite cells, Pax7, and Sprouty1 as an inhibitor of receptor tyrosine kinase signaling in muscle stem cells, but it never mentions Fibroblast Growth Factor or its ligand-receptor relationship. Therefore, it provides no direct evidence regarding the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 348,
+  "output_tokens": 1096,
+  "seconds": 2.0,
+  "attempts": 1
+ },
+ "1181": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly states that the emergence of Aire(+) mTECs was \u201cjointly directed by Rankl(+) lymphoid tissue inducer cells\u201d and demonstrates \u201ca Rank-mediated reciprocal link between DETC and Aire(+) mTEC maturation.\u201d This provides explicit evidence that the RANK-RANKL pathway is involved in the development of Aire-expressing mTECs, directly supporting the claim.\n\nSUPPORTS",
+  "input_tokens": 386,
+  "output_tokens": 702,
+  "seconds": 1.3,
+  "attempts": 1
+ },
+ "169": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract only reports general cancer incidence and finds no overall association between bariatric surgery and cancer. It does not address menopausal status, breast cancer specifically, or any subtype, so it does not directly support or contradict the claim about postmenopausal breast cancer.\n\nNOT_ENOUGH",
+  "input_tokens": 923,
+  "output_tokens": 1232,
+  "seconds": 2.4,
+  "attempts": 1
+ },
+ "484": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses regulated histone degradation via Rad53, ubiquitylation, and H3 modifications, but contains no mention of H4 G94P proteins, chromatin assembly, or effects on free histone levels. Therefore, it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 378,
+  "output_tokens": 1658,
+  "seconds": 4.7,
+  "attempts": 1
+ },
+ "886": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract reports that 21% (one in five) of surgical RCTs were discontinued early, directly contradicting the claim that one in two (50%) are discontinued early. The abstract's data and conclusion explicitly state a much lower discontinuation rate, which opposes the claim's proportion.\n\nCONTRADICTS",
+  "input_tokens": 756,
+  "output_tokens": 1363,
+  "seconds": 2.4,
+  "attempts": 1
+ },
+ "1323": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract states that aged muscles have reduced fibronectin (FN) levels, and that deleting FN in young muscles mimics aging while restoring FN in aged muscles rescues youth-like regeneration. This directly contradicts the claim that FN treatment impairs regenerative abilities, as the abstract shows FN supports, rather than impairs, muscle regeneration.\n\nCONTRADICTS",
+  "input_tokens": 338,
+  "output_tokens": 715,
+  "seconds": 3.0,
+  "attempts": 1
+ },
+ "262": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract describes COOLAIR, a cis-acting long noncoding RNA transcribed at the FLC locus, which initiates near the sense transcript's poly(A) site and extends into the promoter region\u2014positioned in the vicinity of transcription sites. It demonstrates that COOLAIR splicing controls FLC expression, directly showing a cis-acting lncRNA regulating a nearby gene's expression based on its transcriptional position. All claim elements are evidenced within the abstract, making it a direct support.\n\nSUPPORTS",
+  "input_tokens": 360,
+  "output_tokens": 3962,
+  "seconds": 11.3,
+  "attempts": 1
+ },
+ "662": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "",
+  "input_tokens": 483,
+  "output_tokens": 4000,
+  "seconds": 11.9,
+  "attempts": 1
+ },
+ "916": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses Polycomb complex retention through DNA replication in vitro and epigenetic maintenance of transcriptional states, but it contains no information about plasmid sedimentation rates, sucrose gradients, or comparative sedimentation behavior of PRC1-bound versus unbound plasmids. Therefore, it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 320,
+  "output_tokens": 1420,
+  "seconds": 5.5,
+  "attempts": 1
+ },
+ "588": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract describes Sox2-GFP mice and notes that Sox2+ cells in the SGZ differ in proliferation levels, with increased proliferation observed in response to mitotic signals. However, it does not provide the specific percentage of GFP+ cells that colocalize with proliferation markers, nor does it directly address or quantify the >50% colocalization claim. Therefore, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 367,
+  "output_tokens": 1359,
+  "seconds": 3.5,
+  "attempts": 1
+ },
+ "1284": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract reports that therapeutics receiving accelerated approval had a statistically significantly higher incidence rate ratio (IRR = 2.20, 95% CI, 1.15\u20134.21; P = .02) for postmarket safety events, meaning they encounter *more* such events, not fewer. This directly contradicts the claim that they encounter a lower frequency.\n\nCONTRADICTS",
+  "input_tokens": 876,
+  "output_tokens": 1159,
+  "seconds": 4.8,
+  "attempts": 1
+ },
+ "737": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract describes MICAL\u2019s role in organizing actin and myosin filaments in Drosophila muscle cells, but it does not address the claim\u2019s key specifications: it never mentions MICAL as a \u201credox enzyme,\u201d nor does it provide evidence that such regulation occurs \u201cin many cell types.\u201d The scope and mechanistic terms of the claim are not directly settled by the abstract.\n\nNOT_ENOUGH",
+  "input_tokens": 410,
+  "output_tokens": 1261,
+  "seconds": 2.4,
+  "attempts": 1
+ },
+ "648": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract reports a randomized controlled trial of integrated care targeting chronic physical diseases and comorbid depression, finding significant improvements in social role disability and quality of life. This directly supports the claim that integrated care is successful at tackling multiple comorbidities in this context.\n\nSUPPORTS",
+  "input_tokens": 668,
+  "output_tokens": 3127,
+  "seconds": 5.0,
+  "attempts": 1
+ },
+ "955": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract states that Oct4 is \"associated with multiple chromatin-modifying complexes,\" which is related to but not the same as the claim's assertion that OCT3/4 interacts with \"major chromatin remodeling factors.\" The abstract does not explicitly mention chromatin remodeling factors, nor does it use the term \"pioneer factor\" or directly confirm the specific interaction described in the claim. Therefore, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 312,
+  "output_tokens": 1427,
+  "seconds": 5.4,
+  "attempts": 1
+ },
+ "590": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly addresses the claim's population, exposure, and outcome. It reports that the multivariable-adjusted rate ratio for current use vs. remote use was 1.03 (95% CI: 0.86\u20131.24) and for new use vs. remote use was 1.02 (95% CI: 0.82\u20131.28), both including 1 and showing no statistically significant increase in risk. The conclusion explicitly states that current or new use \"was not associated with an increased risk of serious cardiovascular events\" compared with remote use. This finding directly contradicts the claim that such use increases risk.\n\nCONTRADICTS",
+  "input_tokens": 874,
+  "output_tokens": 1423,
+  "seconds": 4.1,
+  "attempts": 1
+ },
+ "1052": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on local dengue transmission dynamics\u2014cluster characteristics, mosquito density, and water access\u2014in Thai villages. It contains no mention of rising temperatures, global warming, or any climate-related risk factors. Therefore, it does not directly address or provide evidence for the claim about temperature-driven dengue risk.\n\nNOT_ENOUGH",
+  "input_tokens": 790,
+  "output_tokens": 798,
+  "seconds": 1.8,
+  "attempts": 1
+ },
+ "229": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on HNF4A mutations in the context of macrosomia, birthweight, and neonatal insulin secretion, but contains no information about diabetes risk, incidence, or whether carriers are at reduced risk for diabetes. Since it does not directly address or settle the claim, it provides insufficient evidence.\n\nNOT_ENOUGH",
+  "input_tokens": 293,
+  "output_tokens": 1143,
+  "seconds": 3.7,
+  "attempts": 1
+ },
+ "455": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses \"mRNA-processing factors\" broadly, which encompasses many steps beyond pre-mRNA splicing. It does not specifically mention or address genes involved in pre-mRNA splicing, nor does it directly link that specific category to genome stability as the claim requires. Therefore, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 330,
+  "output_tokens": 1660,
+  "seconds": 6.0,
+  "attempts": 1
+ },
+ "1101": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract states that on a stiff hydrogel matrix, hESCs show elevated integrin-dependent GSK3 and Src activity that promotes \u03b2-catenin degradation and inhibits differentiation. This directly contradicts the claim that stiff substrates encourage mesodermal differentiation by degrading \u03b2-catenin, as the abstract indicates that \u03b2-catenin degradation under stiff conditions suppresses, rather than promotes, differentiation.\n\nCONTRADICTS",
+  "input_tokens": 355,
+  "output_tokens": 1121,
+  "seconds": 3.5,
+  "attempts": 1
+ },
+ "855": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract evaluates NIV as a treatment for acute respiratory failure already present in solid organ transplant recipients, focusing on outcomes like intubation rates and mortality. It provides no data on whether NIV predicts the onset or development of acute respiratory failure post-transplant. Since the claim concerns prediction of the condition itself and the abstract does not address this, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 620,
+  "output_tokens": 1276,
+  "seconds": 4.0,
+  "attempts": 1
+ },
+ "1003": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses RAD52 in the context of DNA replication stress (DRS) and mentions break-induced replication (BIR) as a pathway cancer cells depend on. It shows RAD52 localizes to DRS foci, its depletion compromises collapsed fork restart, and it proposes RAD52 facilitates repair of collapsed forks in cancer cells. However, the abstract does not explicitly state or directly demonstrate that RAD52 functions specifically in break-induced DNA replication (BIR); it addresses fork repair under DRS, with BIR referenced only as one of several relevant pathways (\"such as BIR\"). The claim\u2019s exact relationship is not directly settled by the provided text.\n\nNOT_ENOUGH",
+  "input_tokens": 340,
+  "output_tokens": 2389,
+  "seconds": 3.5,
+  "attempts": 1
+ },
+ "153": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses integrin \u03b1v\u03b23 recruiting KRAS and RalB to mediate erlotinib resistance and shows that targeting this pathway reverses resistance. It does not mention B3-Galectin, nor does it describe a mechanism where a galectin engages the KRAS-RalB complex downstream of EGFR to decrease TKI resistance. Therefore, the abstract does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 389,
+  "output_tokens": 2433,
+  "seconds": 8.1,
+  "attempts": 1
+ },
+ "585": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract provides no information about gender differences in drowning rates among children in the UK. It does not mention boys, girls, or any comparison of drowning effects by sex, so it cannot support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 334,
+  "output_tokens": 816,
+  "seconds": 2.5,
+  "attempts": 1
+ },
+ "448": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract reports a significantly higher prevalence of H. pylori antibodies in gastric cancer cases (69%) versus controls (47%), a median IgG concentration difference, an odds ratio of 2.77 (95% CI 1.04\u20137.97, p=0.039), and concludes that H. pylori infection may be an important cause of gastric cancer. This directly supports the claim that gastric infection with H. pylori increases risk of gastric cancer in humans.\n\nSUPPORTS",
+  "input_tokens": 461,
+  "output_tokens": 3711,
+  "seconds": 10.0,
+  "attempts": 1
+ },
+ "120": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses specifically on tricyclic antidepressants and reports outcomes like reduced frequency of migraine attacks and reduced headache intensity (by at least 50%), but it does not directly address the general claim that \"antidepressants reduce the severity of migraines.\" The claim is broader in scope (all antidepressants vs. tricyclics specifically) and uses the term \"severity,\" whereas the abstract discusses frequency, days with headache, and intensity reduction as secondary metrics. Additionally, the abstract compares tricyclics to SSRIs and placebo but does not settle the general claim as stated. Therefore, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 751,
+  "output_tokens": 1624,
+  "seconds": 3.0,
+  "attempts": 1
+ },
+ "486": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses histone regulation, degradation of excess histones via Rad53 and ubiquitylation, and mentions H3 Tyr99, but it does not mention H4 G94P proteins, chromatin assembly inhibition, or any mechanism linking a G94P variant to decreased free histones. Since the abstract contains no information that directly supports or contradicts the specific claim, it does not provide enough evidence to settle it.\n\nNOT_ENOUGH",
+  "input_tokens": 378,
+  "output_tokens": 1623,
+  "seconds": 4.1,
+  "attempts": 1
+ },
+ "853": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract reports that EILV/CHIKV produced in mosquito cells elicited neutralizing antibodies in mice and \"rapid and robust immunity\" in nonhuman primates, but it does not explicitly state whether nonhuman primates produced neutralizing antibodies. Since the claim specifically addresses nonhuman primates' capacity to produce neutralizing antibodies, and the abstract does not directly confirm or deny this, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 476,
+  "output_tokens": 2011,
+  "seconds": 3.5,
+  "attempts": 1
+ },
+ "1168": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses HSV-2 lesion biology, immune cell persistence, and their relationship to HIV acquisition, but makes no mention of whether HSV-2 infection is typically asymptomatic or symptomatic. It does not provide evidence that directly addresses the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 359,
+  "output_tokens": 1092,
+  "seconds": 2.0,
+  "attempts": 1
+ },
+ "962": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly supports the claim. It explicitly identifies \"mitochondrial RNA granules\" as the structures where primary mitochondrial RNA transcripts are processed, describing their composition (nascent RNA and RNase P), their role in processing both classical and tRNA-less RNA precursors, and their necessity for proper post-transcriptional handling. The findings directly establish that these granules are the sites of post-transcriptional processing of mitochondrial transcripts.\n\nSUPPORTS",
+  "input_tokens": 335,
+  "output_tokens": 737,
+  "seconds": 1.3,
+  "attempts": 1
+ },
+ "621": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract studies older adults with subjective memory impairment who do not meet criteria for dementia, not individuals with Alzheimer\u2019s disease as specified in the claim. Additionally, the 18\u2011month cognitive change (0.73 points on ADAS\u2011Cog, 95% CI \u20131.27 to 0.03) is not statistically significant, and the confidence interval includes zero. The abstract does not directly address the claim\u2019s population or provide conclusive evidence for Alzheimer\u2019s patients. Therefore, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 734,
+  "output_tokens": 1578,
+  "seconds": 2.5,
+  "attempts": 1
+ },
+ "998": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract states that pyridostatin (PDS) \"reduces proliferation of HR-defective cells by inducing DSB accumulation,\" directly opposing the claim that PDS \"prevents double-strand breaks accumulation.\" Since the abstract explicitly describes PDS as causing, not preventing, DSB accumulation, the claim contradicts the provided text.\n\nCONTRADICTS",
+  "input_tokens": 376,
+  "output_tokens": 675,
+  "seconds": 2.6,
+  "attempts": 1
+ },
+ "21": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract does not contain the statistic about 70% of burn patients being admitted for hospitalization. It only references \"70%\" in describing the severity of burns for one specific child, which is unrelated to the claim's proportion of admitted patients. Since the abstract does not directly address or settle the claim, it provides not enough evidence.\n\nNOT_ENOUGH",
+  "input_tokens": 374,
+  "output_tokens": 938,
+  "seconds": 2.8,
+  "attempts": 1
+ },
+ "1111": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses sudden death in the context of familial amyloid polyneuropathy and autonomic denervation, but it does not address \"complex ventricular arrhythmias\" as stated in the claim. There is no direct evidence linking the two, so the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 536,
+  "output_tokens": 1278,
+  "seconds": 2.3,
+  "attempts": 1
+ },
+ "1056": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly compares a specific exercise strategy targeting the rotator cuff and scapula stabilisers to unspecific (general) exercise therapy. It reports significantly greater improvement in shoulder function and pain (Constant-Murley score: 24 vs 9 points, mean difference 15) for the specific group. This directly supports the claim that rotator cuff-focused exercises are more effective than general exercise therapy for reducing pain and improving shoulder function.\n\nSUPPORTS",
+  "input_tokens": 761,
+  "output_tokens": 1506,
+  "seconds": 2.4,
+  "attempts": 1
+ },
+ "1214": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses precise control of myeloid cell activation, the need to prevent uncontrolled inflammation, and KLF2 as a tonic repressor of myeloid activation in infection models. However, it does not directly address whether deregulated and prolonged monocyte activation improves inflammatory disease outcomes, nor does it make any statement about the beneficial or harmful effects of such deregulation. Therefore, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 317,
+  "output_tokens": 1660,
+  "seconds": 2.8,
+  "attempts": 1
+ },
+ "220": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract explicitly states that beige fat controls whole-body energy homeostasis via Ca\u00b2\u207a cycling, directly matching the claim. No contradiction or ambiguity is present.\n\nSUPPORTS",
+  "input_tokens": 402,
+  "output_tokens": 853,
+  "seconds": 1.6,
+  "attempts": 1
+ },
+ "1293": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract explicitly states that \"little is known about the risk of hypospadias in boys born to women who have used clomifene to induce ovulation\" and provides no direct evidence regarding whether clomiphene increases or does not increase hypospadias risk. It does not settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 365,
+  "output_tokens": 1469,
+  "seconds": 2.1,
+  "attempts": 1
+ },
+ "186": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on height as a variable related to bullying and notes that study groups were matched for sex, but it provides no data, results, or even mention of bullying rates compared between female and male students, let alone specifically British students. It does not address the claim's central comparison, so it does not directly settle it.\n\nNOT_ENOUGH",
+  "input_tokens": 366,
+  "output_tokens": 1591,
+  "seconds": 5.1,
+  "attempts": 1
+ },
+ "686": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses autophagy-mediated degradation of nuclear lamina components (specifically lamin B1) and has no mention of mitochondrial membranes, inner membrane localization of lamins, or any cellular distribution of lamins relative to mitochondria. Therefore, it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 378,
+  "output_tokens": 1171,
+  "seconds": 3.6,
+  "attempts": 1
+ },
+ "976": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on inter-individual variation in cytokine responses to pathogens, genetic QTLs, and pathogen-specific organization of cytokine profiles. It does not mention, describe, or provide evidence for the suppressive relationship between primary pro-inflammatory cytokines and secondary pro- and anti-inflammatory mediators claimed. Therefore, it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 385,
+  "output_tokens": 1269,
+  "seconds": 2.0,
+  "attempts": 1
+ },
+ "908": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "",
+  "input_tokens": 250,
+  "output_tokens": 4000,
+  "seconds": 11.6,
+  "attempts": 1
+ },
+ "366": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract describes an ERAP1 SNP association that exists independently of HLA-B*27 and also in HLA-B*40:01 carriers, but it does not address or test the concept of epistasis\u2014whether the effect of ERAP1 SNPs depends on HLA alleles. Therefore, it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 367,
+  "output_tokens": 1506,
+  "seconds": 4.7,
+  "attempts": 1
+ },
+ "400": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract reports a significant association between exposure to fine particulate matter (PM2.5) and increased odds of high anxiety symptoms, with the conclusion stating that PM2.5 exposure was associated with high symptoms of anxiety. This directly contradicts the claim that such exposure is unrelated to anxiety prevalence.\n\nCONTRADICTS",
+  "input_tokens": 637,
+  "output_tokens": 1536,
+  "seconds": 2.3,
+  "attempts": 1
+ },
+ "730": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract does not mention KDM5A or provide any specific data on JIB-04's activity against it; it only states that JIB-04 broadly inhibits the Jumonji family of histone demethylases. Since the claim's specificity about KDM5A is not addressed, the abstract does not directly support or contradict it.\n\nNOT_ENOUGH",
+  "input_tokens": 361,
+  "output_tokens": 1280,
+  "seconds": 2.5,
+  "attempts": 1
+ },
+ "565": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly demonstrates that deficiency in RNA surveillance pathways (Rnt1p, Rrp6p, Xrn1p, Rat1p) in *S. cerevisiae* leads to hypersensitivity to high iron conditions, confirming the claim's core assertion. No contradiction or gap in evidence is present.\n\nSUPPORTS",
+  "input_tokens": 338,
+  "output_tokens": 1119,
+  "seconds": 1.8,
+  "attempts": 1
+ },
+ "1182": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly describes Snf1's role in regulating carbon and energy metabolism in *Saccharomyces cerevisiae*, explicitly stating that Snf1 has a far more extensive function in controlling energy metabolism and serves as a low-energy checkpoint in yeast. This directly confirms and supports the claim.\n\nSUPPORTS",
+  "input_tokens": 383,
+  "output_tokens": 879,
+  "seconds": 3.4,
+  "attempts": 1
+ },
+ "1249": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses distal forearm fractures in children and adolescents, reporting that peak incidence occurs between ages 8 and 14 years during pubertal growth spurts. It does not mention toddlers (typically aged 1\u20133 years) or provide any data on fracture incidence in that age group. Therefore, the abstract does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 780,
+  "output_tokens": 1250,
+  "seconds": 1.9,
+  "attempts": 1
+ },
+ "245": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract reports on a study of activated charcoal hemoperfusion in paraquat poisoning, noting outcomes like survival rates and renal failure, and concludes that hemoperfusion \"had little effect on avoiding acute kidney injury in patients with severe PQ poisoning.\" It does not directly state or settle whether charcoal is an effective treatment for acute paraquat poisoning as a broad claim; the evidence provided is focused on specific mechanistic and outcome measures, and the conclusion actually limits the perceived benefit rather than confirming overall efficacy. Therefore, the abstract does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 433,
+  "output_tokens": 2541,
+  "seconds": 7.7,
+  "attempts": 1
+ },
+ "227": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract explicitly states that all patients who initially benefit from EGFR-targeted therapies eventually develop resistance, and it highlights the number and complexity of resistance mechanisms. This directly aligns with and supports the claim that cancers later become refractory through several mechanisms.\n\nSUPPORTS",
+  "input_tokens": 266,
+  "output_tokens": 968,
+  "seconds": 3.7,
+  "attempts": 1
+ },
+ "1351": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract only describes the effects of dynein loss-of-function in Drosophila neurons, finding that without dynein, axons contain both plus- and minus-end distal microtubules. It does not mention dynein upregulation, nor does it provide any evidence about how increasing dynein levels affects the number of microtubule plus-ends growing toward the cell body. Therefore, the abstract does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 340,
+  "output_tokens": 1908,
+  "seconds": 6.5,
+  "attempts": 1
+ },
+ "798": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract mentions that mitochondria participate in calcium signaling as one of their functions, but it does not address whether this role is trivial or significant, nor does it directly evaluate the claim's assertion about a \"trivial role in calcium homeostasis.\" Since the abstract does not directly settle the claim, the appropriate answer is NOT_ENOUGH.\n\nNOT_ENOUGH",
+  "input_tokens": 249,
+  "output_tokens": 2042,
+  "seconds": 3.1,
+  "attempts": 1
+ },
+ "694": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract states that protection correlates with SIV-specific, effector-differentiated T cells in the lymph node, and that their magnitude and function there (but not in blood) are linked to LAV efficacy. However, it does not explicitly state or directly settle that the vaccines \"induce a stronger antigen-specific T cell response in lymph node cells\" as claimed; it provides correlational evidence about protection, not a direct confirmation of the claim's specific assertion about response strength. Therefore, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 354,
+  "output_tokens": 2643,
+  "seconds": 7.5,
+  "attempts": 1
+ },
+ "778": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly states that mice lacking SIRT1 in SF1 neurons are hypersensitive to dietary obesity and have increased susceptibility to insulin resistance, which is the opposite of the claim that they are immune to these conditions. Therefore, the abstract contradicts the claim.\n\nCONTRADICTS",
+  "input_tokens": 328,
+  "output_tokens": 645,
+  "seconds": 1.6,
+  "attempts": 1
+ },
+ "1081": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract studies adults aged 65 and over with depression but does not specify menopausal status or restrict the analysis to women. While it reports increased mortality risks associated with antidepressant use, it does not directly address the claim's specific population or its assertion that side effects do not represent a mortality risk to postmenopausal women. Therefore, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 1057,
+  "output_tokens": 2097,
+  "seconds": 3.3,
+  "attempts": 1
+ },
+ "1091": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract does not mention \"Sn\" or provide any direct evidence about its presence on mature DCs during inflammation. It discusses Siglec-1, sialic acid, and HIV-1 trans-infection in activated tissues, but these do not directly address or settle the claim. Therefore, the abstract does not offer enough evidence to support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 384,
+  "output_tokens": 1762,
+  "seconds": 5.9,
+  "attempts": 1
+ },
+ "494": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract's conclusion explicitly states that the method \"may not be appropriate for patients who present less than three hours after symptom onset,\" which directly aligns with and supports the claim that HSCT-T dosage may not be diagnostic when symptom onset occurs less than 3 hours before AMI. The abstract addresses the same timing constraint and its impact on diagnostic reliability.\n\nSUPPORTS",
+  "input_tokens": 838,
+  "output_tokens": 1124,
+  "seconds": 2.1,
+  "attempts": 1
+ },
+ "965": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract reports a randomized controlled trial showing that prescribed aerobic exercise training led to statistically significant and sustained improvements in a patient-reported health status measure (KCCQ), which assesses quality of life. This directly supports the claim that prescribed exercise training improves quality of life.\n\nSUPPORTS",
+  "input_tokens": 658,
+  "output_tokens": 2179,
+  "seconds": 3.4,
+  "attempts": 1
+ },
+ "940": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract reports that pharmacist attendance on rounds was associated with a 66% decrease in preventable adverse drug events, directly opposing the claim that it increases adverse events. \n\nCONTRADICTS",
+  "input_tokens": 740,
+  "output_tokens": 1480,
+  "seconds": 4.8,
+  "attempts": 1
+ },
+ "159": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract explicitly identifies breast cancer cluster regions (BCCRs) and an ovarian cancer cluster region (OCCR) in BRCA1 mutation carriers, with hazard ratios that vary by specific nucleotide position. This directly demonstrates that breast and ovarian cancer risk in BRCA1 carriers depends on where the mutation is located, which matches and supports the claim.\n\nSUPPORTS",
+  "input_tokens": 1161,
+  "output_tokens": 1078,
+  "seconds": 1.7,
+  "attempts": 1
+ },
+ "822": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly demonstrates that N348I decreases susceptibility to nevirapine (7.4-fold) and is significantly associated with nevirapine-containing treatment regimens, providing experimental and clinical evidence that N348I mutations cause resistance to nevirapine.\n\nSUPPORTS",
+  "input_tokens": 840,
+  "output_tokens": 2250,
+  "seconds": 5.3,
+  "attempts": 1
+ },
+ "41": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract describes an association between homozygous alpha(+)-thalassemia, increased erythrocyte count/microcytosis, and a reduced risk of severe malarial anemia (relative risk 0.52), but the 95% confidence interval (0.24\u20131.12) includes 1 and the p-value (0.09) indicates the result is not statistically significant. The conclusion uses qualifiers like \"may contribute substantially\" and \"may reduce the risk,\" meaning the abstract does not definitively establish or directly settle the claim that a high microerythrocyte count protects against severe anemia in these subjects.\n\nNOT_ENOUGH",
+  "input_tokens": 723,
+  "output_tokens": 2997,
+  "seconds": 4.3,
+  "attempts": 1
+ },
+ "332": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that Th17 depletion during SIV infection **decreases** Salmonella dissemination, but the abstract directly states that Th17 depletion in SIV-infected macaques results in **increased** bacterial dissemination and impairs mucosal barrier function preventing systemic spread. The abstract directly contradicts the claim's direction of effect.\n\nCONTRADICTS",
+  "input_tokens": 412,
+  "output_tokens": 1726,
+  "seconds": 4.4,
+  "attempts": 1
+ },
+ "890": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on human population density and water supply as factors influencing dengue outbreak risk in Vietnam, with no mention of GDP, air traffic shipments, or DENV-1 diffusion via shipments. It does not address the claim's specific relationship between origin GDP and dengue diffusion in air cargo. Therefore, the abstract does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 483,
+  "output_tokens": 907,
+  "seconds": 1.5,
+  "attempts": 1
+ },
+ "62": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on WFS1 and ER stress in pancreatic \u03b2-cells but does not mention ATF4 at all. Therefore, it provides no direct evidence to support or contradict the claim that ATF4 is a general ER stress marker. Since the claim is not directly settled by the abstract, the answer is NOT_ENOUGH.  \nNOT_ENOUGH",
+  "input_tokens": 376,
+  "output_tokens": 844,
+  "seconds": 1.6,
+  "attempts": 1
+ },
+ "28": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that a Th2 environment impedes (i.e., hinders or protects against) SLE disease development. The abstract, however, describes that Th2 cell differentiation is promoted by basophil activation and that this pathway enhances self-reactive antibody production and is associated with increased disease activity and active lupus nephritis in both mice and human SLE patients. This directly opposes the claim\u2019s assertion that Th2 environments impede disease, as the abstract presents evidence that Th2-related mechanisms promote or worsen SLE pathology.\n\nCONTRADICTS",
+  "input_tokens": 393,
+  "output_tokens": 1793,
+  "seconds": 2.9,
+  "attempts": 1
+ },
+ "570": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly states that the elimination of factors required for myoepithelial cell differentiation resulted in loss of myoepithelial cells and progression to invasion. This establishes a clear link between loss of myoepithelial cells and the DCIS-to-invasive transition, supporting the claim.\n\nSUPPORTS",
+  "input_tokens": 288,
+  "output_tokens": 785,
+  "seconds": 1.4,
+  "attempts": 1
+ },
+ "173": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract does not mention Bcp1, Rpl23, or any chaperone relationship between them, so it provides no direct evidence to support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 411,
+  "output_tokens": 853,
+  "seconds": 2.5,
+  "attempts": 1
+ },
+ "250": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract states that CDCA treatment \"resulted in increased BAT activity\" and identifies bile acids as a target to \"activate BAT in humans.\" This directly opposes the claim that chenodeoxycholic acid treatment decreases brown adipose tissue activity. The abstract provides clear, unambiguous evidence that contradicts the claim.\n\nCONTRADICTS",
+  "input_tokens": 340,
+  "output_tokens": 2057,
+  "seconds": 5.0,
+  "attempts": 1
+ },
+ "953": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract reports that ever use of pioglitazone was associated with an increased risk of pancreatic cancer (HR 1.41; 95% CI, 1.16\u20131.71), which directly indicates a statistically significant association. This finding supports the claim that pioglitazone use is significantly associated with an increased risk of pancreatic cancer.\n\nSUPPORTS",
+  "input_tokens": 877,
+  "output_tokens": 3599,
+  "seconds": 5.3,
+  "attempts": 1
+ },
+ "1347": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract states that memory CD4+ T cells enhance production of multiple innate inflammatory chemokines in the lung during influenza infection, directly opposing the claim that they greatly diminish such chemokine production. The two positions are mutually exclusive.\n\nCONTRADICTS",
+  "input_tokens": 335,
+  "output_tokens": 1171,
+  "seconds": 3.0,
+  "attempts": 1
+ },
+ "1205": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly contradicts the claim. It states that adding CRP (at >30 mg/L) to a clinical prediction model that already included physical examination findings (such as breathlessness, crackles, diminished breath sounds, tachycardia, and fever) increased the ROC area from 0.70 to 0.77 and improved diagnostic classification (net reclassification improvement 28%). This shows the combination does improve accuracy, opposing the claim that it does not.\n\nCONTRADICTS",
+  "input_tokens": 820,
+  "output_tokens": 1138,
+  "seconds": 2.0,
+  "attempts": 1
+ },
+ "1246": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract reports early neonatal mortality of 69 per 1,000 live births for girls and 29 for boys, and concludes that the results raise concern over the one-child policy's impact. However, it does not directly address, evaluate, or settle the specific claim that the one-child policy created a \"hospitable environment\" for female infants. The data and conclusion are related but do not directly confirm or refute the claim's causal or environmental characterization.\n\nNOT_ENOUGH",
+  "input_tokens": 501,
+  "output_tokens": 2156,
+  "seconds": 5.0,
+  "attempts": 1
+ },
+ "90": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract states that most adult tissue macrophages originate during embryonic development and not from circulating monocytes, and mentions a composition of embryonically derived and adult-derived macrophages. However, it does not specifically mention the yolk sac or fetal liver, which are the exact embryonic sources named in the claim. Since the abstract does not directly address or settle the claim's specific reference to yolk sac and fetal liver origin, it does not provide enough evidence to support or contradict the claim directly.\n\nNOT_ENOUGH",
+  "input_tokens": 329,
+  "output_tokens": 1362,
+  "seconds": 2.3,
+  "attempts": 1
+ },
+ "1237": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract explicitly states that \"mild to moderate gastrointestinal events were most common\" among adverse events, which directly contradicts the claim that the most prevalent adverse events to semaglutide are cardiovascular. Based solely on the abstract, the claim is settled by contradiction.\n\nCONTRADICTS",
+  "input_tokens": 1021,
+  "output_tokens": 2273,
+  "seconds": 5.6,
+  "attempts": 1
+ },
+ "379": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that enhanced early production of inflammatory chemokines damages viral control in the lung. The abstract describes that memory CD4+ T cell\u2013induced enhancement of inflammatory cytokines and chemokines in the lung leads to early control of virus and enhances immune protection, directly contradicting the claim's assertion of damage.\n\nCONTRADICTS",
+  "input_tokens": 324,
+  "output_tokens": 2233,
+  "seconds": 5.2,
+  "attempts": 1
+ },
+ "863": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract describes Jagged1 from tumor cells activating Notch in endothelial cells, which are a key stromal component, directly demonstrating Notch signaling between tumor cells and stromal cells. This supports the claim.\n\nSUPPORTS",
+  "input_tokens": 291,
+  "output_tokens": 1587,
+  "seconds": 3.6,
+  "attempts": 1
+ },
+ "927": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly states that \"Patients from deprived areas... were more likely to be admitted as emergencies,\" which is the opposite of the claim that such patients are \"less likely\" to have an emergency first admission. The abstract therefore contradicts the claim.\n\nCONTRADICTS",
+  "input_tokens": 734,
+  "output_tokens": 1408,
+  "seconds": 3.8,
+  "attempts": 1
+ },
+ "949": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract details structural and mechanistic insights into transglutaminase 2, focusing on its conformation, catalysis, and role in celiac sprue, but it contains no mention of \"physical injury\" or any effect of injury on transglutaminase activity. Since the claim's topic is entirely absent from the abstract, it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 406,
+  "output_tokens": 1104,
+  "seconds": 2.9,
+  "attempts": 1
+ },
+ "1355": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that V-9302 inhibits antitumor responses by decreasing cell death and oxidative stress. The abstract directly states that V-9302 increases cell death, increases oxidative stress, and contributes to antitumor responses in vitro and in vivo. The abstract and claim are directly opposed on all key points.\n\nCONTRADICTS",
+  "input_tokens": 339,
+  "output_tokens": 702,
+  "seconds": 1.3,
+  "attempts": 1
+ },
+ "1390": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract explicitly states that the wobble modification mcm(5)s(2)U is required for the proper decoding of NNR codons in eukaryotes, directly matching the claim. Therefore, the abstract provides clear support.\n\nSUPPORTS",
+  "input_tokens": 528,
+  "output_tokens": 960,
+  "seconds": 2.5,
+  "attempts": 1
+ },
+ "900": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on glycolysis and mitochondrial ATP production in the context of fast axonal transport of vesicles. It does not address, classify, or make any general claim about oxidative phosphorylation being a primary glycometabolic pathway in cells. Therefore, it does not directly settle the given claim.\n\nNOT_ENOUGH",
+  "input_tokens": 327,
+  "output_tokens": 1488,
+  "seconds": 5.9,
+  "attempts": 1
+ },
+ "970": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract describes hPrimpol1's primase and polymerase activities and its role in responding to replication stress and stalled forks, but it does not mention \"short DNA replication intermediates,\" the \"leading strand,\" or directly address the specific claim. Therefore, the abstract does not provide enough evidence to support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 318,
+  "output_tokens": 1227,
+  "seconds": 4.2,
+  "attempts": 1
+ },
+ "390": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses genetic and metabolic mechanisms of ethanol tolerance in *E. coli* via fitness profiling and computational analysis, but it does not mention PSP or any data on its expression in response to ethanol stress. Therefore, it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 356,
+  "output_tokens": 1031,
+  "seconds": 3.5,
+  "attempts": 1
+ },
+ "542": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that IFI16 impedes STING phosphorylation and translocation, leading to reduced STING activation. The abstract directly states that IFI16 cooperates with cGAS, is required for full activation, and *promotes* STING phosphorylation and translocation. These statements are opposite in direction and effect, so the abstract contradicts the claim.\n\nCONTRADICTS",
+  "input_tokens": 340,
+  "output_tokens": 1481,
+  "seconds": 5.1,
+  "attempts": 1
+ },
+ "901": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract explicitly states that alirocumab, a PCSK9 inhibitor, reduced plasma Lp(a) by 18.7% and attributes this effect to an increased fractional clearance rate of apo(a), consistent with enhanced LDL receptor\u2013mediated clearance. This directly demonstrates that PCSK9 inhibition decreases plasma Lp(a) levels in humans, providing clear experimental support for the claim.\n\nSUPPORTS",
+  "input_tokens": 759,
+  "output_tokens": 977,
+  "seconds": 3.6,
+  "attempts": 1
+ },
+ "98": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract states: \"The FCR of apo(a) tended to increase (24.6%) without any change in apo(a) PR.\" This directly opposes the claim that alirocumab \"reduces apo(a) fractional clearance rate.\" The abstract provides clear evidence that the fractional clearance rate increased, not decreased.\n\nCONTRADICTS",
+  "input_tokens": 761,
+  "output_tokens": 953,
+  "seconds": 1.7,
+  "attempts": 1
+ },
+ "19": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses age-related memory and learning decline in *C. elegans*, including effects of longevity mutants and CREB regulation, but it does not mention the specific comparison between 7-day-old and 1-day-old adults or provide any quantitative data like \u201capproximately 5%\u201d of learning capacity. Therefore, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 377,
+  "output_tokens": 1049,
+  "seconds": 1.7,
+  "attempts": 1
+ },
+ "458": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract explicitly states that genetically induced mast cell deficiency reduces body weight gain in mice on a Western diet, which is a diet-induced obesity model. This directly matches and supports the claim without contradiction.\n\nSUPPORTS",
+  "input_tokens": 395,
+  "output_tokens": 1108,
+  "seconds": 3.8,
+  "attempts": 1
+ },
+ "287": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract states that converting ApoE4 to ApoE3 by gene editing \"rescued these phenotypes,\" meaning it improved or reversed the pathology, which directly contradicts the claim that such conversion worsens pathology.\n\nCONTRADICTS",
+  "input_tokens": 399,
+  "output_tokens": 1168,
+  "seconds": 1.8,
+  "attempts": 1
+ },
+ "670": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "",
+  "input_tokens": 452,
+  "output_tokens": 4000,
+  "seconds": 6.5,
+  "attempts": 1
+ },
+ "406": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on PDGF-BB secreted by preosteoclasts, CD31hiEmcnhi vessels, and bone formation in osteoporosis models. It makes no mention of F4/80+ macrophages or mature osteoblast maintenance, so it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 419,
+  "output_tokens": 1221,
+  "seconds": 2.1,
+  "attempts": 1
+ },
+ "1314": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses elongation rate and processivity in terms of nucleotide additions per minute and per initiation event, but it does not provide, imply, or reference any specific range of transcription rates in kb/min for *S. cerevisiae*. The claim's quantitative range (0.7\u20132 kb/min) is entirely absent from the abstract, so it neither supports nor contradicts it.\n\nNOT_ENOUGH",
+  "input_tokens": 346,
+  "output_tokens": 1087,
+  "seconds": 3.4,
+  "attempts": 1
+ },
+ "1401": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract focuses on critically ill patients admitted to intensive care units, not emergency department patients, and evaluates qSOFA in relation to in-hospital mortality and ICU length of stay \u22653 days. It provides no data or evidence about qSOFA scores and length of stay in emergency department settings. Therefore, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 1048,
+  "output_tokens": 1005,
+  "seconds": 3.4,
+  "attempts": 1
+ },
+ "1212": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses KLF2 as a regulator of myeloid cell activation and its role in infection outcomes, but it does not explicitly state or directly evidence the claim that deregulated and prolonged monocyte activation has deleterious effects in chronic infectious conditions. It addresses regulation, repression, and acute infection models without making the specific claim about deleterious effects in chronic settings. Therefore, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 319,
+  "output_tokens": 1678,
+  "seconds": 2.5,
+  "attempts": 1
+ },
+ "657": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses RHBDL4, a rhomboid-family intramembrane protease, but does not mention \"signal peptide peptidase\" at all. Since the claim specifically refers to signal peptide peptidase, the abstract does not directly address or settle whether that specific enzyme aids in the degradation of proteins with complex membrane orientation. Therefore, it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 325,
+  "output_tokens": 1125,
+  "seconds": 1.8,
+  "attempts": 1
+ },
+ "407": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract details FACT's H2A-H2B binding mechanism, structural stoichiometry, and general similarities to other H2A-H2B chaperones, but it does not address\u2014or provide evidence for\u2014the specific claim that FACT and other histone chaperones compensate for H2A-H2B dimer eviction during the histone exchange process. The abstract's scope is limited to binding properties, mutation effects, and mechanistic similarities, which do not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 405,
+  "output_tokens": 1577,
+  "seconds": 2.6,
+  "attempts": 1
+ },
+ "1304": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract does not mention Tirasemtiv or cardiac muscle; it describes CK-2017357 and fast-skeletal-troponin activation in skeletal muscle. Therefore, it does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 400,
+  "output_tokens": 1448,
+  "seconds": 2.6,
+  "attempts": 1
+ },
+ "856": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses NSAID use in relation to colorectal cancer *prevention* (chemoprevention) and risk reduction, but it does not address whether NSAIDs are effective as *cancer treatments* for existing disease. The claim is about treatment efficacy, which is outside the scope of the abstract's findings. Therefore, the abstract does not directly settle the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 925,
+  "output_tokens": 1295,
+  "seconds": 2.4,
+  "attempts": 1
+ },
+ "161": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract describes the capsid structure and RNA packaging of bacteriophage MS2 but makes no mention of Q\u03b2 or the taxonomic family Leviviridae. Since it does not directly address the claim's statement about membership in that family, it provides insufficient evidence to support or contradict it.\n\nNOT_ENOUGH",
+  "input_tokens": 289,
+  "output_tokens": 876,
+  "seconds": 3.1,
+  "attempts": 1
+ },
+ "277": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "",
+  "input_tokens": 526,
+  "output_tokens": 4000,
+  "seconds": 12.1,
+  "attempts": 1
+ },
+ "899": {
+  "verdict": "NOT_ENOUGH",
+  "reply": "The abstract discusses oxidative DNA damage as a damage-associated molecular pattern that potentiates cytosolic immune recognition and type I interferon responses, but it never mentions STING signalling. Since the claim specifically concerns STING inhibition and the abstract provides no information on STING, it does not directly support or contradict the claim.\n\nNOT_ENOUGH",
+  "input_tokens": 346,
+  "output_tokens": 639,
+  "seconds": 2.8,
+  "attempts": 1
+ },
+ "290": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly compares cost-effectiveness evaluations based on RCT data (e.g., VIGOR and CLASS yielding $16k\u2013$20k) with those based on actual clinical practice data from the UK General Practice Research Database (GPRD), which show much higher costs ($104k average, ranging to $182k) and vary over calendar time. It explicitly concludes that published cost-effectiveness analyses based on RCT data \"lacked external validity, did not represent patients in actual clinical practice, and should not have been used to inform prescribing policies.\" This finding directly contradicts the claim that such evaluations accurately reflect prices for patients in actual clinical practice.\n\nCONTRADICTS",
+  "input_tokens": 649,
+  "output_tokens": 1904,
+  "seconds": 5.9,
+  "attempts": 1
+ },
+ "306": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly reports that DUSP4 overexpression increased chemotherapy-induced apoptosis, while depletion dampened the response to chemotherapy. This finding is the opposite of the claim that DUSP4 decreases apoptosis, providing clear contradictory evidence from the text.\n\nCONTRADICTS",
+  "input_tokens": 401,
+  "output_tokens": 1592,
+  "seconds": 4.9,
+  "attempts": 1
+ },
+ "1239": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that the myocardial lineage originates from cardiac progenitors of exclusively endodermal origin. The abstract, however, explicitly states that the functional heart comprises mesoderm-derived lineages, including cardiomyocytes, and that these develop from a common cardiovascular progenitor representing one of the earliest stages in mesoderm specification. This directly contradicts the claim's assertion of an exclusively endodermal origin.\n\nCONTRADICTS",
+  "input_tokens": 486,
+  "output_tokens": 998,
+  "seconds": 1.6,
+  "attempts": 1
+ },
+ "1050": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract reports that risedronate significantly reduced the cumulative incidence of new vertebral fractures by 41% and non-vertebral fractures by 39% compared to placebo. It directly states fracture reductions, not increases, which contradicts the claim that risedronate increases fracture risk.\n\nCONTRADICTS",
+  "input_tokens": 799,
+  "output_tokens": 1599,
+  "seconds": 5.0,
+  "attempts": 1
+ },
+ "772": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly states that a single dose of a CHIKV structural protein virus produced in mosquito cells elicited neutralizing antibodies in mouse models, explicitly showing mice are capable of such a response. This directly contradicts the claim that mice are incapable of producing neutralizing antibodies to CHIKV produced in mosquitos.\n\nCONTRADICTS",
+  "input_tokens": 476,
+  "output_tokens": 1720,
+  "seconds": 4.9,
+  "attempts": 1
+ },
+ "600": {
+  "verdict": "CONTRADICTS",
+  "reply": "The abstract directly measures the effect of including pharmacists in rounding teams on ADEs. It reports a 66% reduction in preventable adverse drug events caused by ordering errors after the pharmacist rounding intervention, while the control unit showed no significant change. The conclusion explicitly states the presence of a pharmacist on rounds was associated with a substantially lower rate of ADEs. This finding directly contradicts the claim that including pharmacists in rounding teams does not alter the incidence of ADEs.\n\nCONTRADICTS",
+  "input_tokens": 749,
+  "output_tokens": 1539,
+  "seconds": 4.9,
+  "attempts": 1
+ },
+ "669": {
+  "verdict": "CONTRADICTS",
+  "reply": "The claim states that Klf4 is not required for proper myeloid cell differentiation. The abstract, however, demonstrates that KLF4 is essential for differentiation of inflammatory monocytes and involved in resident monocyte differentiation, and that its loss leads to myeloid cell defects while its gain stimulates monocytic differentiation. This directly contradicts the claim\u2019s assertion that Klf4 is not required.\n\nCONTRADICTS",
+  "input_tokens": 502,
+  "output_tokens": 1974,
+  "seconds": 3.0,
+  "attempts": 1
+ },
+ "626": {
+  "verdict": "SUPPORTS",
+  "reply": "The abstract directly states that induction of uPAR signaling in podocytes leads to foot process effacement and urinary protein loss, with supporting mechanistic and experimental evidence. This matches the claim's assertion that such induction causes foot process effacement and proteinuria. No contradiction is present, and the abstract provides sufficient direct evidence to settle the claim.\n\nSUPPORTS",
+  "input_tokens": 371,
+  "output_tokens": 1225,
+  "seconds": 1.9,
+  "attempts": 1
+ }
+}
